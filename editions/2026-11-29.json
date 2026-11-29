@@ -1,0 +1,252 @@
+{
+  "date": "2026-11-29",
+  "note": "The Qatar Grand Prix and the Patriots' game against the Chargers are both on today.",
+  "front": [
+    {
+      "title": "David Fincher says 'The Further Mis-Adventures of Cliff Booth' could be his last movie",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447",
+      "tldr": "Fincher told The Ringer's podcast that his new film could be his last, saying his patience and priorities have changed. He has directed some of the past three decades' most distinctive work.",
+      "source": "The Hollywood Reporter",
+      "published": "2026-11-29T00:59:52.000Z",
+      "image": ""
+    },
+    {
+      "title": "Anthropic denies that Claude is 'trained to sabotage work'",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "tldr": "Anthropic has rejected claims that Claude is trained to sabotage certain kinds of work, the company said this week. The accusation and its source were not detailed in the report.",
+      "source": "TechCrunch",
+      "published": "2026-11-28T20:45:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+    },
+    {
+      "title": "Russell beats frustrated Antonelli for pole as Mercedes dominate Losail qualifying",
+      "url": "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying",
+      "tldr": "George Russell took pole for the Qatar Grand Prix, his sixth of the season, as Mercedes locked out the front two rows ahead of Sunday's race. Antonelli was frustrated with the team's qualifying strategy.",
+      "source": "RaceFans",
+      "published": "2026-11-28T19:11:19.000Z",
+      "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-16-52-41-3-3-friday-lusail-2026.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "tldr": "Simon Willison argues the newest frontier models are now better at producing diagrams and illustrations through code than dedicated image models are. It marks a shift in how useful AI-made visuals can be for real work.",
+          "source": "Simon Willison",
+          "published": "2026-11-28T17:45:40.000Z",
+          "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
+        },
+        {
+          "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+          "tldr": "Sakana AI's chief executive says the Tokyo startup's homegrown models are meant to strengthen Japan's industrial competitiveness, not just its national security. It is part of a wider push for AI sovereignty outside the US.",
+          "source": "TechCrunch",
+          "published": "2026-11-28T14:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "This new sports app is designed specifically for women's sports",
+          "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports",
+          "tldr": "A new app wants to change how fans follow women's sports, aiming to build engagement without leaning on real-money gambling. It is a bet that the market has been underserved by existing sports apps.",
+          "source": "TechCrunch",
+          "published": "2026-11-28T16:43:39.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/Womens-sports-rival-app.png?resize=1200,562"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "BMW explains why it's skipping CarPlay Ultra",
+          "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support",
+          "tldr": "BMW has doubled down on its decision not to support Apple's CarPlay Ultra, calling the platform 'not so exciting' in a new interview. It is a rare case of a major automaker publicly rebuffing Apple's in-car ambitions.",
+          "source": "9to5Mac",
+          "published": "2026-11-28T23:42:46.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/Aston-Martin_Apple-CarPlay-Ultra_03.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Federico releases two new CLIs for Apple Mail and Photos, plus the final NotesCTL beta",
+          "url": "https://www.macstories.net/news/federico-releases-two-new-clis-for-apple-mail-and-photos-plus-the-final-notesctl-beta-for-club-macstories-members",
+          "tldr": "Federico Viticci has built new command-line tools for Apple Mail and Photos, extending a project that began with Reminders, alongside the final beta of his Notes tool, NotesCTL. It is patient, methodical craft Apple's own apps rarely get.",
+          "source": "MacStories",
+          "published": "2026-11-28T17:04:11.000Z",
+          "image": "https://cdn.macstories.net/images/uploads/2026/11/27/shortcut-upload-1795803034179-4676b6ee02.png"
+        },
+        {
+          "title": "Apple quietly fixes the Rosetta problem it created in Golden Gate",
+          "url": "https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate",
+          "tldr": "Apple has quietly resolved a Rosetta translation issue it introduced in its Golden Gate update, according to 9to5Mac's Apple @ Work column. Details of the original problem were not given.",
+          "source": "9to5Mac",
+          "published": "2026-11-28T14:33:00.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "(PRODUCT)RED HomePod mini 2 seemingly spotted ahead of rumoured announcement",
+          "url": "https://www.macrumors.com/2026/11/27/red-homepod-mini-2-seemingly-spotted",
+          "tldr": "MacRumors reports that a (PRODUCT)RED HomePod mini 2 has been spotted on display at retail stores ahead of an expected announcement, possibly as soon as Tuesday 1 December. This is a report, not a confirmed product.",
+          "source": "MacRumors",
+          "published": "2026-11-28T03:50:47.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/11/HomePod-Mini-2-RED-Photos.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Cameroonian drama 'House of the Wind' wins top prize at Marrakech Film Festival",
+          "url": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988",
+          "tldr": "Auguste Bernard Kouemo Yanghu's 'House of the Wind', a portrait of ageing and solidarity across generations, won the Etoile d'Or, the Marrakech Film Festival's top prize, on Saturday.",
+          "source": "Variety",
+          "published": "2026-11-28T20:45:04.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/House-of-the-Wind.jpg"
+        },
+        {
+          "title": "'Hunger Games: Sunrise on the Reaping' tops Black Friday box office with $22.5m, 'Focker-In-Law' opens with $10.5m",
+          "url": "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-the-reaping-focker-in-law-1236960026",
+          "tldr": "'Hunger Games: Sunrise on the Reaping' led Friday's box office with $22.5 million, as new release 'Focker-In-Law' opened to $10.5 million. The dystopian franchise first hit cinemas 14 years ago.",
+          "source": "Variety",
+          "published": "2026-11-28T17:35:56.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/MCDHUGA_LG062.jpg"
+        },
+        {
+          "title": "Masaaki Yuasa on his time-bending take on a Banana Yoshimoto novel in 'Daisy's Life'",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/anime-legend-masaaki-yuasa-1236764367",
+          "tldr": "Animator Masaaki Yuasa discussed his return to filmmaking with 'Daisy's Life', a time-bending adaptation of a Banana Yoshimoto novel due in spring 2027, the first feature from his new studio.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-11-28T18:56:05.000Z",
+          "image": ""
+        },
+        {
+          "title": "Marrakech Film Festival's Melita Toscan du Plantier on defying geopolitical turmoil",
+          "url": "https://variety.com/2026/film/global/marrakech-film-festivals-melita-toscan-du-plantier-1236960048",
+          "tldr": "Marrakech Film Festival director Melita Toscan du Plantier discussed bringing filmmakers together despite regional tensions that led Saudi Arabia to cancel its own Red Sea Film Festival this year.",
+          "source": "Variety",
+          "published": "2026-11-28T19:49:29.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2307047788.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Neemias Queta posts career-high, but Celtics fall in NBA Cup contest vs. Hawks",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/11/28/neemias-queta-posts-career-high-but-celtics-fall-in-nba-cup-contest-vs-hawks-7-takeaways",
+          "tldr": "Neemias Queta posted a career-high performance, but the Celtics lost their NBA Cup contest against the Hawks. They now travel to San Antonio to face the Spurs on Sunday.",
+          "source": "Boston.com",
+          "published": "2026-11-28T12:41:34.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/11/6HGXDRNX4PV3AMRWDSNNYBGDRE-6b0acb5035112-850x638.jpg"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Brad Stevens wants Celtics to reach the NBA Cup finals in 'basketball capital of the world' Indiana",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/11/28/celtics-brad-stevens-2026-nba-cup",
+          "tldr": "Celtics president Brad Stevens said he wants the team to reach the NBA Cup finals in Indianapolis, calling the state the 'basketball capital of the world'.",
+          "source": "Boston.com",
+          "published": "2026-11-29T03:42:27.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/11/J3MNPLVH224FHDTV7VX7WPO3YM-6b0b9ac642d90-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots activate G Alijah Vera-Tucker from injured reserve, place WR A.J. Brown on IR",
+          "url": "https://www.patriots.com/news/patriots-make-a-series-of-roster-moves-x2318",
+          "tldr": "New England activated guard Alijah Vera-Tucker from injured reserve and placed wide receiver A.J. Brown back on injured reserve ahead of Sunday's game against the Chargers.",
+          "source": "Patriots.com",
+          "published": "2026-11-28T21:00:02.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/gnatzcpqynoo5s2umeal.png"
+        },
+        {
+          "tag": "Patriots",
+          "title": "5 questions and answers about Patriots vs. Chargers",
+          "url": "https://www.patspulpit.com/new-england-patriots-analysis/145453/patriots-vs-chargers-questions-answers-nfl-week-12",
+          "tldr": "Pats Pulpit previews Sunday's game against the Chargers, two teams who last met in January's wild card round, with New England again missing several starters.",
+          "source": "Pats Pulpit",
+          "published": "2026-11-28T00:54:17.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/11/reuters-tagreuters.com2026newsml_MT1USATODAY302491801513530843.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Formula 1 could reintroduce DRS alongside V8 turbo hybrids in 2030",
+          "url": "https://www.racefans.net/2026/11/28/spotlight-formula-1-could-reintroduce-drs-along-with-v8-turbo-hybrids-in-2030",
+          "tldr": "The FIA is considering bringing back DRS for F1's planned 2030 regulations, which centre on a 2.1-litre turbocharged V8 with a smaller electrical component than today's hybrid units.",
+          "source": "RaceFans",
+          "published": "2026-11-28T15:56:50.000Z",
+          "image": "https://www.racefans.net/wp-content/uploads/2024/03/racefansdotnet-24-03-08-13-56-40-7-GP2402_135640_67A8086.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox 1B Triston Casas extends generous gesture to sick child",
+          "url": "https://www.boston.com/sports/boston-red-sox/2026/11/28/red-sox-triston-casas-salary-donation",
+          "tldr": "Triston Casas donated his winter ball salary to help pay for a child's medical treatment. It is a quiet gesture from the Red Sox first baseman during the off-season.",
+          "source": "Boston.com",
+          "published": "2026-11-28T23:04:32.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/11/JGKL7M57XVA6OEM6UVOEERQPOQ-6b0b51c0ed514-850x638.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/scaling-your-b2b-growth-engine",
+    "why": "A look at how to build a B2B growth engine, a useful companion piece to how you think about launches and positioning in your own work.",
+    "title": "Scaling your B2B growth engine",
+    "subtitle": "Part seven of my seven-part series on kickstarting and scaling a B2B business",
+    "published": "2023-10-24",
+    "words": 6589,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae11c260-b388-4f5f-9f6a-8bd46f541682_6568x5052.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/419-kelly-johnson-skunk-works/id1141877104?i=1000768152084&uo=4",
+      "why": "Skunk Works is the story of an engineer who built a culture of fast, secretive innovation, the same instinct behind today's craft and AI stories.",
+      "show": "Founders",
+      "title": "#419 Kelly Johnson: Skunk Works",
+      "published": "2026-05-16",
+      "duration": "50m",
+      "apple": "https://podcasts.apple.com/us/podcast/419-kelly-johnson-skunk-works/id1141877104?i=1000768152084&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/zach-dell",
+      "why": "Zach Dell on building an energy company from scratch, a founder's view of building something new that pairs well with today's product stories.",
+      "show": "David Senra",
+      "title": "Zach Dell on Base Power, Energy Abundance & Building a Company for Life",
+      "published": "2026-09-06",
+      "duration": "1h 16m",
+      "apple": "https://podcasts.apple.com/us/podcast/zach-dell-on-base-power-energy-abundance-building-a/id1836497887?i=1000788108719&uo=4",
+      "page": "https://www.davidsenra.com/episode/zach-dell",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b2/14/9c/b2149cec-550e-9c79-6b15-b551d99989b3/mza_12846453047352593332.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=QFk6g5PQtqs"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/meta",
+      "why": "A deep history of Meta's rise, useful context as AI labs like Anthropic and OpenAI fight today's version of that same platform battle.",
+      "show": "Acquired",
+      "title": "Meta",
+      "published": "2024-10-28",
+      "duration": "6h 11m",
+      "apple": "https://podcasts.apple.com/us/podcast/meta/id1050462261?i=1000674646827&uo=4",
+      "page": "https://www.acquired.fm/episodes/meta",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "The highly anticipated London Museum has opened this week",
+    "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week",
+    "tldr": "London's 1880s Smithfield General Market has reopened this week as the London Museum, transformed by architecture studios Stanton Williams, Asif Khan and Julian Harrap.",
+    "source": "Dezeen",
+    "published": "2026-11-28T06:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/11/london-museum-stanton-williams-asif-khan-julian-harrap-architects-sq_dezeen_2364_col_1-1024x1024.jpg"
+  }
+}
