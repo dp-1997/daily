@@ -1,0 +1,274 @@
+{
+  "date": "2026-11-30",
+  "front": [
+    {
+      "title": "Ladybird Is Now in Alpha",
+      "url": "https://ladybird.org/posts/alpha",
+      "tldr": "Andreas Kling's independent browser, built without Chromium or WebKit code, is downloadable in alpha for macOS and Linux, years into an effort to show a browser engine can still be built from scratch.",
+      "source": "Daring Fireball",
+      "published": "2026-11-29T18:00:05.000Z",
+      "image": "https://ladybird.org/assets/img/logo-new.webp"
+    },
+    {
+      "title": "Rhamondre Stevenson Joins Randy Moss and Jonas Gray on Patriots' Four-Touchdown List in 35-10 Win Over Chargers",
+      "url": "https://www.boston.com/new-england-patriots/live/patriots-chargers-live-coverage-tommy-devito-comments",
+      "tldr": "Rhamondre Stevenson scored four touchdowns in New England's 35-10 win over the Chargers, joining Randy Moss and Jonas Gray as the only Patriots to do so. Tommy DeVito won his first start at quarterback in Drake Maye's absence.",
+      "source": "Boston.com",
+      "published": "2026-11-29T20:24:06.000Z",
+      "image": "https://www.boston.com/wp-content/uploads/2026/11/Patriots_Chargers_Football_2_381-6b0cb992f421f-850x638.jpg"
+    },
+    {
+      "title": "India's Astrobase Raises $75M to Build SpaceX-Style Reusable Rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+      "tldr": "Bengaluru-based Astrobase has raised $75 million to build reusable rockets powered by an engine using the same combustion cycle as SpaceX's Raptor, targeting its first orbital launch in 2029.",
+      "source": "TechCrunch",
+      "published": "2026-11-30T00:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Simon Willison Discusses What Comes After AI Solves Coding, on Lenny's Podcast",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+          "tldr": "Simon Willison returned to Lenny Rachitsky's podcast to discuss what happens once AI can reliably write code, in a conversation recorded on 16 November.",
+          "source": "Simon Willison",
+          "published": "2026-11-29T23:58:09.000Z",
+          "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
+        },
+        {
+          "title": "Rocket, an Indian Rival to Lovable and Replit, Is Shutting Down",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+          "tldr": "Rocket, an Indian AI coding startup backed by Accel and Salesforce Ventures, is shutting down after investors cancelled a planned funding round, leaving it with only months of runway.",
+          "source": "TechCrunch",
+          "published": "2026-11-29T15:36:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "TechCrunch Mobility: Uber and Nuro Enter Waymo's Turf",
+          "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf",
+          "tldr": "Uber and Nuro are moving into robotaxi territory that Waymo has largely had to itself, this week's TechCrunch Mobility newsletter reports, as the self-driving race opens up to more players.",
+          "source": "TechCrunch",
+          "published": "2026-11-29T17:06:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/uber-nuro-Driverless-Image-.jpg?resize=1200,675"
+        },
+        {
+          "title": "From Smart Contact Lenses to Smart Bandages, Tech Is Getting Closer to the Human Body",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+          "tldr": "Two startups are putting electronics directly onto the human eye and skin, pushing wearable technology from wrist-worn devices toward smart contact lenses and smart bandages.",
+          "source": "TechCrunch",
+          "published": "2026-11-29T21:54:57.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675"
+        },
+        {
+          "title": "The Newsletter Business May Be Slowing Down",
+          "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+          "tldr": "Newsletter platforms including Substack and Beehiiv are navigating crowded inboxes and a maturing market, TechCrunch reports, as AI reshapes how people find and read written content.",
+          "source": "TechCrunch",
+          "published": "2026-11-29T20:20:12.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/03/mailbox-letters-Getty.jpg?resize=1200,800"
+        },
+        {
+          "title": "QuietOn 4 Noise-Cancelling Buds Work Well in India's Loud Surroundings, but Have One Big Gripe",
+          "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe",
+          "tldr": "TechCrunch's hands-on review found the QuietOn 4 earbuds handle India's noisy streets well, though at over $300 they come with one significant drawback.",
+          "source": "TechCrunch",
+          "published": "2026-11-29T18:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/QuietOn-4-case-and-earbuds.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "iPod Nano Can Finally Run iOS",
+          "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios",
+          "tldr": "An unofficial software project lets Apple's seventh-generation iPod nano run iOS and classic iPhone apps, despite the device never having run anything beyond its own built-in software.",
+          "source": "MacRumors",
+          "published": "2026-11-29T18:10:38.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/11/ipod-nano-7-ios-project-scaled.jpeg"
+        },
+        {
+          "title": "These US States Recently Said 'No' to Apple Wallet Driver's Licences",
+          "url": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses",
+          "tldr": "Apple Wallet driver's licences keep expanding to more US states, but two states have recently said they will not launch support, at least for now.",
+          "source": "9to5Mac",
+          "published": "2026-11-29T16:27:12.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-wallet-ios-27-blue.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens",
+          "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen",
+          "tldr": "Apple will now repair rather than replace iPhone Duo units affected by the inner display cracking issue, a change from its earlier approach of swapping devices outright.",
+          "source": "MacRumors",
+          "published": "2026-11-28T23:50:03.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Display-Cracking.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "'Hunger Games: Sunrise on the Reaping' Hits $419M Globally, Beating Predecessor's Entire Run in Just 10 Days",
+          "url": "https://variety.com/2026/film/box-office/hunger-games-box-office-sunrise-on-the-reaping-beats-ballad-of-songbirds-and-snakes-1236960397",
+          "tldr": "'The Hunger Games: Sunrise on the Reaping' has taken $419 million worldwide in under two weeks, already surpassing the entire box-office run of 2023's 'Ballad of Songbirds and Snakes'.",
+          "source": "Variety",
+          "published": "2026-11-29T18:56:18.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/MCDHUGA_LG062.jpg"
+        },
+        {
+          "title": "Box Office: 'Hexed' Bombs With $32 Million, Continuing Disney's Original Animation Struggles",
+          "url": "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372",
+          "tldr": "Disney's original animated film 'Hexed' opened to just $32 million, the latest in a run of original-animation flops for the studio after 'Wish' and 'Elio'.",
+          "source": "IndieWire",
+          "published": "2026-11-29T16:18:36.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDHEXE_WD016.jpg?w=650"
+        },
+        {
+          "title": "Judi Dench on the 'Huge Responsibility' of Being the First Female M in James Bond",
+          "url": "https://variety.com/2026/film/news/judi-dench-female-m-james-bond-franchise-1236960506",
+          "tldr": "Judi Dench says she put herself under a lot of pressure as the first woman to play M, James Bond's MI6 boss, across eight films in the franchise.",
+          "source": "Variety",
+          "published": "2026-11-29T22:05:44.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/MCDGOLD_EC013.jpg"
+        },
+        {
+          "title": "Denis Villeneuve on Why 'Dune: Part Three' Is Too Free an Adaptation to Be Called 'Dune Messiah'",
+          "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-book-adaptation-1236960403",
+          "tldr": "Denis Villeneuve says his adaptation departs so far from 'Dune Messiah' that using its title would have felt dishonest, telling Time that adapting a story means changing it.",
+          "source": "Variety",
+          "published": "2026-11-29T18:07:25.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/MCDDUPA_WB082_e2ff8f.jpg"
+        },
+        {
+          "title": "How SICA Helped Turn Ivorian Literary Classic 'Ebinto' Into a Homegrown Film Success Story",
+          "url": "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398",
+          "tldr": "Ivory Coast's International Salon for Audiovisual Content helped bring the literary classic 'Ebinto' to the screen, part of a push to build homegrown distribution for African cinema.",
+          "source": "Variety",
+          "published": "2026-11-29T18:18:33.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/Ebinto-Still.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics Fall, 126-105, to Spurs After Another Second-Half Struggle",
+          "url": "https://www.celticsblog.com/celtics-scores-results/151241/celtics-spurs-recap-jayson-tatum-victor-wembanyama-joe-mazzulla",
+          "tldr": "Boston lost 126-105 to San Antonio, fading again after the break as Victor Wembanyama's 40 points, 10 rebounds and seven blocks led the Spurs.",
+          "source": "CelticsBlog",
+          "published": "2026-11-29T23:34:01.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/11/gettyimages-2306954095.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots Playoff Picture 2026: Where New England Stands After Week 12",
+          "url": "https://www.patspulpit.com/new-england-patriots-nfl-playoffs/145317/patriots-playoff-picture-2026-afc-east-standings-week-12",
+          "tldr": "After two blowout losses, the Patriots turned the tables with a dominant 35-10 win over the Chargers, a result that reshapes New England's playoff picture heading into the season's final stretch.",
+          "source": "Pats Pulpit",
+          "published": "2026-11-30T00:22:56.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/11/gettyimages-2307432456.jpg?quality=90&strip=all&crop=0,0,91.91435546875,100"
+        },
+        {
+          "tag": "F1",
+          "title": "F1 Qatar GP: Antonelli Wins After Russell Sustains Mercedes Car Damage",
+          "url": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111",
+          "tldr": "Kimi Antonelli won the Qatar Grand Prix after team-mate George Russell lost time to car damage from debris, with Max Verstappen taking second for Red Bull.",
+          "source": "Autosport",
+          "published": "2026-11-29T17:44:44.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0qgKamyY/s6/andrea-kimi-antonelli-mercedes-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen Reveals Red Bull Damage at Qatar GP: 'Half My Car Was Full of Holes'",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-red-bull-damage-at-qatar-gp-half-my-car-was-full-of-holes/10879198",
+          "tldr": "Verstappen said his car was \"full of holes\" on one side after team-mate Isack Hadjar went off the track in front of him on the opening lap, finishing fourth despite the damage.",
+          "source": "Motorsport.com",
+          "published": "2026-11-29T19:07:03.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10879198-b707-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Hamilton and Leclerc Explain Qatar Issues Amid 'Painful' Run",
+          "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc",
+          "tldr": "Hamilton and Leclerc finished sixth and seventh in Qatar, a result that nonetheless secured Ferrari second place in this year's constructors' championship.",
+          "source": "Formula1.com",
+          "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Qatar/HamiltonLeclercQatarSunday.webp"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Will the Red Sox Sign Any Last-Minute Free Agent Pitchers Before the Lockout?",
+          "url": "https://www.overthemonster.com/red-sox-analysis/111809/will-the-red-sox-sign-any-last-minute-free-agent-pitchers-before-the-lockout",
+          "tldr": "With a lockout expected within 24 hours, Boston faces a closing window to sign free-agent pitching before Major League Baseball's off-season business grinds to a halt.",
+          "source": "Over the Monster",
+          "published": "2026-11-29T11:41:33.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/11/gettyimages-2301973087.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-to-know-if-youve-got-productmarket",
+    "why": "A classic grounding in what product-market fit actually looks like, apt today as an AI coding startup, Rocket, shuts down after running out of runway.",
+    "title": "How to know if you've got product-market fit",
+    "subtitle": "Insights from Marc Andreessen, Elad Gil, Steve Blank, Andy Rachleff, Michael Seibel, and many more",
+    "published": "2020-01-28",
+    "words": 1614,
+    "image": "https://cdn.substack.com/image/upload/w_728,c_limit/rjfxmqt4aocmcw0aczm8",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/435-mark-zuckerbergs-empire/id1141877104?i=1000791983762&uo=4",
+      "why": "A look at how Zuckerberg built Meta's empire, useful background on the day's AI and tech industry news.",
+      "show": "Founders",
+      "title": "#435 Mark Zuckerberg's Empire",
+      "published": "2026-09-28",
+      "duration": "41m",
+      "apple": "https://podcasts.apple.com/us/podcast/435-mark-zuckerbergs-empire/id1141877104?i=1000791983762&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/carl-pei",
+      "why": "David Senra's new conversation with Nothing's Carl Pei on building a cult following, a founder story squarely in Damian's interests.",
+      "show": "David Senra",
+      "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
+      "published": "2026-11-29",
+      "duration": "1h 08m",
+      "apple": "https://podcasts.apple.com/us/podcast/taking-on-apple-building-a-cult-following-carl-pei-nothing/id1836497887?i=1000804650228&uo=4",
+      "page": "https://www.davidsenra.com/episode/carl-pei",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5c/d8/d4/5cd8d46e-e6d1-06e0-0cde-8ff22fc525bc/mza_14313758572216821388.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=pm3fH88zpMQ"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/mars-inc-the-chocolate-story",
+      "why": "The story of Mars, Incorporated, a reminder that some of the best-run companies are also the quietest.",
+      "show": "Acquired",
+      "title": "Mars Inc. (the chocolate story)",
+      "published": "2024-12-16",
+      "duration": "3h 44m",
+      "apple": "https://podcasts.apple.com/us/podcast/mars-inc-the-chocolate-story/id1050462261?i=1000680482245&uo=4",
+      "page": "https://www.acquired.fm/episodes/mars-inc-the-chocolate-story",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a5/84/73/a5847328-c157-e89b-07a3-0d1c9c205412/mza_1062711820519981459.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Recycled Plastic Shingles Cover Dutch Swimming Centre by Slangen+Koenis Architects",
+    "url": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects",
+    "tldr": "A new National Swimming Centre in the Netherlands is clad in more than 30,000 recycled plastic shingles, designed by Slangen+Koenis Architects to give the building its textured skin.",
+    "source": "Dezeen",
+    "published": "2026-11-29T11:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/11/tongelreep-slangen-koenis-architects-swimming-pool-architecture-netherlands-burg_dezeen_2364_sq-1024x1024.jpg"
+  }
+}
