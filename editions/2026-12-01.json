@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-01",
+  "front": [
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "tldr": "Anthropic has pushed back pretraining of its next model by six weeks as Dario Amodei calls for laws to slow the AI race, though critics point to the company's own lobbying and a leaked draft bill.",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:59:45.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675"
+    },
+    {
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+      "tldr": "Apple has struck partnerships with major media brands and local outlets to feed news into Siri AI, forging deals rather than the lawsuits other AI companies face over using news content.",
+      "source": "TechCrunch",
+      "published": "2026-11-30T15:05:53.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648"
+    },
+    {
+      "title": "Gotham Film Awards: 'The Invite' Wins Best Feature",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145",
+      "tldr": "'The Invite' won Best Feature at the Gotham Film Awards in a night filled with ties, with Penelope Cruz sharing the supporting performance prize and 'Possible Love' taking two awards including best international feature.",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-01T03:27:34.000Z",
+      "image": ""
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+          "tldr": "Hours after Anthropic proposed laws to slow AI development, OpenAI's Sam Altman and Greg Brockman echoed calls to limit superintelligence, but named no government role or way to enforce it.",
+          "source": "TechCrunch",
+          "published": "2026-11-30T21:17:40.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024"
+        },
+        {
+          "title": "OpenAI's latest model cracked a historical mystery. That's a warning for the future.",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+          "tldr": "OpenAI's newest model identified the obscure French nobleman behind an anonymous 1808 sketchbook, a small but telling sign of how capable these systems are becoming at historical detective work.",
+          "source": "TechCrunch",
+          "published": "2026-11-30T20:09:28.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
+        },
+        {
+          "title": "New AI-driven chemistry discovery points the way to 'alien science'",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+          "tldr": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, pointing to automated laboratories that could reshape drug discovery and materials science.",
+          "source": "TechCrunch",
+          "published": "2026-11-30T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800"
+        },
+        {
+          "title": "How agents are reshaping software engineering",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+          "tldr": "Google Antigravity lead Varun Mohan explains how autonomous agents built on Gemini 4 are changing day-to-day software engineering work.",
+          "source": "Google",
+          "published": "2026-11-30T17:00:00.000Z",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Cursor has been officially Grok-ified",
+          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+          "tldr": "Cursor has rebranded as Grok Build while keeping the agent harness that made it popular, a reminder of how fast the ground keeps shifting under AI coding tools.",
+          "source": "Engadget",
+          "published": "2026-11-30T22:01:43.000Z",
+          "image": "https://www.engadget.com/img/gallery/cursor-has-been-officially-grok-ified/l-intro-1796076026.jpg"
+        },
+        {
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+          "tldr": "Amazon has launched AI-native Docs, Sheets and Slides under AWS, with agents called Quick built to play an active role inside the documents rather than sit on the side.",
+          "source": "TechCrunch",
+          "published": "2026-11-30T13:47:50.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600"
+        },
+        {
+          "title": "Google is adding a new way to opt out of its AI training programs",
+          "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs",
+          "tldr": "Google is rolling out a new setting that lets you keep your Search Services History switched on while opting that activity out of training its generative AI models.",
+          "source": "Engadget",
+          "published": "2026-11-30T20:57:05.000Z",
+          "image": "https://www.engadget.com/img/gallery/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/l-intro-1796072158.jpg"
+        },
+        {
+          "title": "Google to roll out SMS verification to resolve automated account locks",
+          "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks",
+          "tldr": "Google is expanding SMS-based verification to help people who were wrongly locked out of their accounts by automated security systems get back in faster.",
+          "source": "TechCrunch",
+          "published": "2026-11-30T14:07:49.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/06/google-logo.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3",
+          "url": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3",
+          "tldr": "HomePod mini 2 finally gets Siri AI with the iOS 27.3 and audioOS 27.3 beta 3 update, over a month after the speaker went on sale without it.",
+          "source": "9to5Mac",
+          "published": "2026-11-30T22:39:33.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-lineup-fi.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Apple unveils all-new (RED) collection of products",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products",
+          "tldr": "Apple marked 20 years of its (RED) partnership and World AIDS Day with a new product collection, continuing its support for the fight against AIDS.",
+          "source": "Apple Newsroom",
+          "published": "2026-11-30T12:59:11.580Z",
+          "image": "https://www.apple.com/newsroom/images/2026/11/apple-unveils-all-new-red-collection-of-products/tile/Apple-RED-product-lineup-lp.jpg.og.jpg?202611301739"
+        },
+        {
+          "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view",
+          "tldr": "Apple Music's Replay '26 is out, with a redesigned highlight reel, a new All Time view spanning a listener's whole history, and the 2026 year-end charts.",
+          "source": "Apple Newsroom",
+          "published": "2026-11-30T15:29:05.869Z",
+          "image": "https://www.apple.com/newsroom/images/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/tile/Apple-Music-Replay-26-redesign-lp.jpg.og.jpg?202611301739"
+        },
+        {
+          "title": "Spyware disguised as network test app hid in App Store for months",
+          "url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue",
+          "tldr": "Surveillance software from Italian vendor Robco hid inside an App Store app disguised as a network test tool for six months, according to a 404 Media report.",
+          "source": "MacRumors",
+          "published": "2026-11-30T23:24:56.000Z",
+          "image": "https://images.macrumors.com/article-new/2025/12/Liquid-Glass-App-Store-Feature.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Brad Bird on Finally Realizing His Dream of 'Ray Gunn,' Passing on 'Star Wars' and His Future at Pixar",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/brad-bird-interview-ray-gunn-star-wars-pixar-1236764492",
+          "tldr": "In a talk at Chapman University, Brad Bird discussed his firing from Disney, the family tragedy behind 'The Iron Giant,' voicing Edna Mode, and finally making his long-held dream project 'Ray Gunn.'",
+          "source": "The Hollywood Reporter",
+          "published": "2026-11-30T21:43:51.000Z",
+          "image": ""
+        },
+        {
+          "title": "Watch the 'Spider-Man: Brand New Day' VFX Supervisor Explain Why You Sometimes Have to Shoot Footage You Know You Won't Use",
+          "url": "https://www.indiewire.com/features/craft/spider-man-brand-new-day-vfx-craft-roundtables-1235231648",
+          "tldr": "Spider-Man: Brand New Day VFX supervisor Jerome Chen says keeping every department aligned on set often matters more than squeezing out maximum efficiency.",
+          "source": "IndieWire",
+          "published": "2026-11-30T23:30:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/11/RP_B9507.jpg?w=650"
+        },
+        {
+          "title": "Quentin Tarantino Admits His Last Film Probably Won't Be His Last",
+          "url": "https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331",
+          "tldr": "Quentin Tarantino, who said his next film would be his last, now says even he isn't sure that's true, adding he will probably end up making what he calls 'old man movies.'",
+          "source": "Deadline",
+          "published": "2026-12-01T01:10:44.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2025/08/P10LF08.jpg"
+        },
+        {
+          "title": "'La Bola Negra' Costume Designer Crafted Distinct Looks for Three Periods, From a Soldier Uniform to Penelope Cruz's Feathers",
+          "url": "https://variety.com/2026/artisans/news/la-bola-negra-costume-soldier-uniform-penelope-cruz-1236961416",
+          "tldr": "The costume designer on Javier Calvo and Javier Ambrossi's 'La Bola Negra,' inspired by poet Federico Garcia Lorca, built distinct looks across the film's three different time periods.",
+          "source": "Variety",
+          "published": "2026-12-01T02:45:57.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/052_LBN_20251010_065_juliacarballada_R.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics dominate Mavericks 125-101",
+          "url": "https://www.celticsblog.com/celtics-scores-results/151352/celtics-dominate-mavericks-125-101",
+          "tldr": "Boston beat Dallas 125-101, with Jayson Tatum posting 22 points and 10 assists, closing out their fifth and final back-to-back of November.",
+          "source": "CelticsBlog",
+          "published": "2026-12-01T03:39:19.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/11/gettyimages-2307618245.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots News: Turnovers spark Pats, drain Chargers 35-10",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/145751/patriots-news-turnovers-spark-pats-drain-chargers-35-10",
+          "tldr": "New England beat the Chargers 35-10 on the road, as turnovers swung the game New England's way during Tommy DeVito's first start of the season at quarterback.",
+          "source": "Pats Pulpit",
+          "published": "2026-11-30T15:16:29.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/11/gettyimages-2307424949.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Was stunning Mercedes pace in Qatar a one-off?",
+          "url": "https://www.skysports.com/f1/news/12433/13618327/qatar-grand-prix-was-mercedes-dominance-a-one-off-or-have-silver-arrows-reset-the-threshold-ahead-of-2027-season",
+          "tldr": "Kimi Antonelli won the Qatar Grand Prix by over half a minute as Mercedes produced an utterly dominant weekend at the Lusail circuit, raising the question of whether the pace carries into 2027.",
+          "source": "Sky Sports",
+          "published": "2026-11-30T14:45:00.000Z",
+          "image": "https://e2.365dm.com/26/11/1920x1080/skysports-f1-kimi-antonelli_7420491.jpg?20261130122522"
+        },
+        {
+          "tag": "F1",
+          "title": "Antonelli giving away a win would've been a 2026 low",
+          "url": "https://www.the-race.com/formula-1/antonelli-giving-f1-win-to-russell-would-have-been-2026-low",
+          "tldr": "Kimi Antonelli chose not to hand his Qatar GP win to George Russell, a decision that, however generous it might have looked, would have been a blemish on his title-winning season.",
+          "source": "The Race",
+          "published": "2026-11-30T14:03:56.000Z",
+          "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/11/XPB_1458189_HiRes.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Every team's longest home run of 2026",
+          "url": "https://www.mlb.com/redsox/news/longest-home-run-for-each-mlb-team-in-2026",
+          "tldr": "MLB rounded up the longest home run hit by every team in 2026, including the Red Sox's biggest shot of the year.",
+          "source": "MLB.com",
+          "published": "2026-11-30T01:00:00.000Z",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/z9ch3f6zqwd3pox4li1d.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/product-led-marketing",
+    "title": "Product-led marketing",
+    "why": "A free playbook on getting traffic and users for near-zero CAC straight from the product itself, the kind of launch thinking Damian lives in.",
+    "subtitle": "How to get traffic and users for your product at a near-$0 CAC",
+    "published": "2023-03-28",
+    "words": 3049,
+    "image": "https://substackcdn.com/image/fetch/$s_!aU4g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd89355d6-b033-4fa0-bb08-d8816fd1593d_8000x4000.png",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://www.founderspodcast.com/episodes/416-the-relentless-missionary-creating-agi-demis-hassabis",
+      "title": "Founders #416: The Relentless Missionary Creating AGI: Demis Hassabis",
+      "why": "With Anthropic and OpenAI both talking about pacing AI today, Senra's profile of DeepMind's Demis Hassabis is a timely look at the person building toward AGI.",
+      "show": "Founders",
+      "published": "2026-04-01",
+      "duration": "55m",
+      "apple": "https://podcasts.apple.com/us/podcast/416-the-relentless-missionary-creating-agi-demis-hassabis/id1141877104?i=1000758557794&uo=4",
+      "page": "https://www.founderspodcast.com/episodes/416-the-relentless-missionary-creating-agi-demis-hassabis",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://davidsenra.com/episode/ronnie-fieg",
+      "title": "David Senra: Building the Streetwear Empire Kith | Ronnie Fieg",
+      "why": "A brand built on taste and story rather than scale, the kind of craft-first building Damian studies in Apple and Disney.",
+      "show": "David Senra",
+      "published": "2026-09-27",
+      "duration": "1h 30m",
+      "apple": "https://podcasts.apple.com/us/podcast/building-the-streetwear-empire-kith-ronnie-fieg/id1836497887?i=1000791842256&uo=4",
+      "page": "https://davidsenra.com/episode/ronnie-fieg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c1/6b/da/c16bdaee-42c1-42d2-0467-a63c32ee2263/mza_8354939668545325068.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=X_vTHe_23dc"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/the-mark-zuckerberg-interview",
+      "title": "Acquired: The Mark Zuckerberg Interview",
+      "why": "Worth revisiting with Meta and AI dominating today's tech headlines, this is Acquired's long interview with Zuckerberg on how he actually runs the company.",
+      "show": "Acquired",
+      "published": "2024-09-18",
+      "duration": "1h 21m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-mark-zuckerberg-interview/id1050462261?i=1000669898852&uo=4",
+      "page": "https://www.acquired.fm/episodes/the-mark-zuckerberg-interview",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6e/9f/db/6e9fdbed-3b21-6741-7341-5d4be08806b2/mza_6904905442447600024.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Omens and Otherworldly Phenomena Fill the 16th-Century 'Book of Miracles'",
+    "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch",
+    "tldr": "The 'Augsburger Wunderzeichenbuch,' a 16th-century manuscript of omens and strange phenomena, was rediscovered in Munich in 2007 though its illustrations date back to the 1550s.",
+    "source": "Colossal",
+    "published": "2026-11-30T16:17:23.000Z",
+    "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/miracles-1.jpg"
+  }
+}
