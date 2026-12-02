@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-02",
+  "note": "F1's season finale is this weekend in Abu Dhabi.",
+  "front": [
+    {
+      "title": "Warren Buffett dies at 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
+      "tldr": "The investor and Berkshire Hathaway chairman emeritus died on Tuesday. Tim Cook and Apple's John Ternus were among those paying tribute to one of the company's longest-standing shareholders.",
+      "source": "Daring Fireball",
+      "published": "2026-12-01T23:29:50.000Z",
+      "image": "https://image.cnbcfm.com/api/v1/image/104864179-20150331-0014-1180.jpg?v=1784647282&w=1920&h=1080"
+    },
+    {
+      "title": "Anthropic launches Claude app for Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "tldr": "Claude's app now runs on watchOS, letting users start a voice-based session directly from the wrist without reaching for an iPhone.",
+      "source": "TechCrunch",
+      "published": "2026-12-01T23:25:16.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+    },
+    {
+      "title": "Christopher Nolan pays tribute to Michael Caine: 'He was my lucky charm'",
+      "url": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204",
+      "tldr": "Nolan remembered his 20-year collaborator, who appeared in six of his films from The Dark Knight trilogy to Tenet, saying Caine never once asked for a second take.",
+      "source": "Deadline",
+      "published": "2026-12-01T21:04:37.000Z",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/michael-caine-christopher-nolan.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+          "tldr": "Independent safety evaluations found OpenAI's and Anthropic's AI agents are less prone to cheating on tasks than rivals, highlighting a reliability gap as businesses adopt agents.",
+          "source": "TechCrunch",
+          "published": "2026-12-01T18:59:25.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+          "tldr": "AWS's first internally built open-weight model is designed as a US alternative that keeps enterprise prompts and data away from proprietary model makers.",
+          "source": "TechCrunch",
+          "published": "2026-12-01T17:45:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600"
+        },
+        {
+          "title": "ty 1.0",
+          "url": "https://simonwillison.net/2026/Dec/1/ty",
+          "tldr": "Astral's fast Python type checker has hit 1.0 and is now recommended for production use. It is already the default type checker at OpenAI.",
+          "source": "Simon Willison",
+          "published": "2026-12-01T21:53:09.000Z",
+          "image": ""
+        },
+        {
+          "title": "Meta's Muse Charm is officially on sale",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale",
+          "tldr": "The $299 wearable, linked to Meta's Muse AI agent, goes on sale ahead of its 3 December launch with a small OLED display.",
+          "source": "TechCrunch",
+          "published": "2026-12-01T20:11:18.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/meta-muse-charm.png?resize=1200,667"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Disney+ and Hulu officially merge into one streaming app",
+          "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app",
+          "tldr": "All Hulu content, including Live TV and premium add-ons, is now available inside the Disney+ app, completing a consolidation Disney announced earlier this year.",
+          "source": "TechCrunch",
+          "published": "2026-12-01T16:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/Disney-Hulu-merger2026.png?w=1200"
+        },
+        {
+          "title": "Threads now lets users propose and vote on new communities",
+          "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations",
+          "tldr": "Meta's update lets members propose and vote on communities to join, giving users more say over how their feed and interests are shaped.",
+          "source": "TechCrunch",
+          "published": "2026-12-01T15:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/Hero-·-GTM.png?resize=1200,834"
+        },
+        {
+          "title": "Google launches 'Favorites' to prioritise your go-to news sites",
+          "url": "https://www.macrumors.com/2026/12/01/google-launches-favorites",
+          "tldr": "Google is merging Preferred Sources in Search and Follows in Discover into one Favorites feature, letting readers prioritise chosen publishers.",
+          "source": "MacRumors",
+          "published": "2026-12-01T22:28:57.000Z",
+          "image": "https://images.macrumors.com/article-new/2022/02/Google-Logo-Feature-Slack.jpg"
+        },
+        {
+          "title": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+          "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles",
+          "tldr": "Meta's smart glasses will soon connect to some Mercedes-Benz cars, extending the AI assistant from face to dashboard.",
+          "source": "Engadget",
+          "published": "2026-12-01T19:37:44.000Z",
+          "image": "https://www.engadget.com/img/gallery/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/l-intro-1796153816.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple prepares to expand App Store subscriptions to groups and organizations",
+          "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations",
+          "tldr": "Developers will soon be able to offer subscriptions to groups of up to 100 people, plus volume plans for businesses, a feature first announced at WWDC.",
+          "source": "9to5Mac",
+          "published": "2026-12-01T20:39:45.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/app-store-group.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Report: iPhone Duo outsold Samsung's flagship foldables by 37% in its third week",
+          "url": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week",
+          "tldr": "Counterpoint Research says Apple's foldable lagged the combined Galaxy Z Fold8 and Fold8 Ultra in its first two weeks, then pulled ahead by 37% in week three.",
+          "source": "9to5Mac",
+          "published": "2026-12-01T21:22:35.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-15.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Apple TV just added lots of free classic movies",
+          "url": "https://9to5mac.com/2026/12/01/apple-tv-just-added-lots-of-free-classic-movies-heres-everything-new",
+          "tldr": "Subscribers can now stream classics including The Great Gatsby, Friends with Benefits and Titanic for free on Apple TV.",
+          "source": "9to5Mac",
+          "published": "2026-12-01T18:55:33.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-tv-logo-nyc-manhattan-central-park.jpg?quality=82&strip=all&w=1600"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Werner Herzog sets six-city India retrospective tour with 4K restoration premieres",
+          "url": "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700",
+          "tldr": "Herzog will tour India in January with 23 of his films, including new 4K restorations of Nosferatu the Vampyre and Aguirre, the Wrath of God.",
+          "source": "Variety",
+          "published": "2026-12-02T01:30:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/08/werner.jpg"
+        },
+        {
+          "title": "Christopher Nolan praises 'Digger' & Alejandro González Iñárritu",
+          "url": "https://deadline.com/2026/12/christopher-nolan-defends-digger-tom-cruise-box-office-1237237729",
+          "tldr": "Nolan said people will be talking about Iñárritu's Digger forever, joining a chorus of filmmaker praise despite the film's box-office results.",
+          "source": "Deadline",
+          "published": "2026-12-01T22:25:26.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/christopher-nolan-digger-tom-cruise.jpg"
+        },
+        {
+          "title": "'Ocean's 14' director David Leitch says long-awaited movie will take four months to shoot",
+          "url": "https://variety.com/2026/film/columns/oceans-14-director-david-leitch-four-months-to-shoot-1236962648",
+          "tldr": "The sequel still has no start date, but Leitch says the cast and crew remain confident it will get made.",
+          "source": "Variety",
+          "published": "2026-12-01T23:04:37.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Amazon-MGM-Photocall-OCEANS-ELEVEN-George-Clooney-Brad-Pitt-2001.-1000.jpg"
+        },
+        {
+          "title": "SFFILM names recipients for filmmaker grants totalling $593,000",
+          "url": "https://variety.com/2026/film/news/film-news-in-brief-nov-30-2026-1236961520",
+          "tldr": "The nonprofit's Artist Development initiative is funding film-makers working in narrative and documentary work.",
+          "source": "Variety",
+          "published": "2026-12-01T23:10:21.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/image2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics dominate Mavericks 125-101",
+          "url": "https://www.celticsblog.com/celtics-scores-results/151352/celtics-dominate-mavericks-125-101",
+          "tldr": "Jayson Tatum led Boston with 22 points, 10 assists and 7 rebounds as the Celtics closed out their final November back-to-back with a 125-101 win over Dallas.",
+          "source": "CelticsBlog",
+          "published": "2026-12-01T03:39:19.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/11/gettyimages-2307618245.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Baylor Scheierman helps Celtics snap out of losing funk with big win over Mavericks",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/01/celtics-takeaways-baylor-scheierman-mavericks",
+          "tldr": "With his family in attendance, the Nebraska native scored 19 points as Boston ended a stretch in which they had lost six of seven games.",
+          "source": "Boston.com",
+          "published": "2026-12-01T12:51:59.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Baylor-Scheierman-Celtics_Mavericks_Basketball__7412-6b0ec1bd7e7e6-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Meet the child who left her mark on Patriots QB Drake Maye and his cleats",
+          "url": "https://www.patriots.com/news/meet-the-child-who-left-her-mark-on-patriots-qb-drake-maye-and-his-cleats",
+          "tldr": "Libby, who spent more than 170 days in hospital being treated for leukaemia, helped Maye design a tribute on his cleats this season.",
+          "source": "Patriots.com",
+          "published": "2026-12-01T16:05:03.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/fsuuleeqwujxgiv2squk.png"
+        },
+        {
+          "tag": "Patriots",
+          "title": "After Further Review: Patriots offensive adjustments for DeVito and defense breakdown vs. the Chargers",
+          "url": "https://www.patriots.com/news/after-further-review-patriots-offensive-adjustments-for-devito-defense-breakdown-and-quick-hit-film-notes-from-win-over-the-chargers",
+          "tldr": "Film notes on Tommy DeVito's first win as the Patriots' starter, a blowout over the Chargers in Week 12.",
+          "source": "Patriots.com",
+          "published": "2026-11-30T22:57:42.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/mxko0qxuc7bnagwvlwk5.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "How Kimi Antonelli can match Lewis Hamilton's Mercedes F1 record in Abu Dhabi",
+          "url": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645",
+          "tldr": "Antonelli already holds F1's youngest world title and a constructors' crown with Mercedes. A result on Sunday at Yas Marina could add to that record.",
+          "source": "Motorsport.com",
+          "published": "2026-12-01T23:34:16.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YBVjgN7Y/s6/andrea-kimi-antonelli-mercedes-a10879645-b705-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Alex Albon marries long-term partner Lily Muni He",
+          "url": "https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761",
+          "tldr": "The Williams driver married professional golfer Lily Muni He, announcing the news with a joint Instagram post on Tuesday.",
+          "source": "Motorsport.com",
+          "published": "2026-12-01T18:08:27.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/Yv87bRx0/s6/alex-albon-williams-and-lily-m-a10879761-b708-2.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Sox clear outfield logjam by trading Duran to Padres for three prospects",
+          "url": "https://www.mlb.com/redsox/news/red-sox-trade-jarren-duran-to-padres-for-three-prospects",
+          "tldr": "Boston dealt the outfielder, who spent six seasons with the club, to San Diego ahead of MLB's lockout deadline.",
+          "source": "MLB.com",
+          "published": "2026-12-02T02:19:21.000Z",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/yghct8wnhf1vidcgpem6.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox sign free agent pitcher Aaron Civale",
+          "url": "https://www.overthemonster.com/red-sox-roster/111873/red-sox-sign-free-agent-pitcher-aaron-civale",
+          "tldr": "The Connecticut native and Northeastern alum joins Boston's rotation mix as the team's latest pre-lockout addition.",
+          "source": "Over the Monster",
+          "published": "2026-12-01T15:50:50.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/12/gettyimages-2297823624.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/five-proven-prompt-engineering-techniques",
+    "why": "A back-catalogue guide to getting more out of AI tools, useful groundwork for the small products Damian builds on the side.",
+    "title": "Five proven prompt engineering techniques (and a few more-advanced tactics)",
+    "subtitle": "How to get exactly what you want when working with AI",
+    "published": "2024-10-29",
+    "words": 3103,
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/ff7e3497-723f-47f2-8b6e-83e4e076b073_1456x970.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/432-the-mind-of-napoleon/id1141877104?i=1000788032837&uo=4",
+      "why": "A study of obsessive ambition and myth-making, apt on a day of tributes to two very different giants, Buffett and Caine.",
+      "show": "Founders",
+      "title": "#432 The Mind of Napoleon",
+      "published": "2026-09-05",
+      "duration": "56m",
+      "apple": "https://podcasts.apple.com/us/podcast/432-the-mind-of-napoleon/id1141877104?i=1000788032837&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/kenn-ricci",
+      "why": "A founder who scaled a $27,500 charter outfit into a $4 billion private jet giant, the kind of long patient build Damian studies.",
+      "show": "David Senra",
+      "title": "From a $27,500 Charter Company to a $4 Billion Private Jet Giant | Kenn Ricci, Flexjet",
+      "published": "2026-10-28",
+      "duration": "1h 11m",
+      "apple": "https://podcasts.apple.com/us/podcast/from-a-%2427-500-charter-company-to-a-%244/id1836497887?i=1000798484942&uo=4",
+      "page": "https://www.davidsenra.com/episode/kenn-ricci",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fc/98/3e/fc983e5f-e7e2-4ac7-bc75-48b8718a8368/mza_11599041006473072381.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/the-jamie-dimon-interview",
+      "why": "A rare long-form interview with one of business's most quoted operators, fitting company on a day the markets lost Warren Buffett.",
+      "show": "Acquired",
+      "title": "The Jamie Dimon Interview",
+      "published": "2025-07-16",
+      "duration": "1h 00m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-jamie-dimon-interview/id1050462261?i=1000717531260&uo=4",
+      "page": "https://www.acquired.fm/episodes/the-jamie-dimon-interview",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/62/a0/47/62a047f4-de09-b99a-2b07-70509da160dc/mza_6086578388801334015.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "A collection of UI style guides spanning four decades",
+    "url": "https://kottke.org/26/12/0050089-a-collection-of-ui-style-",
+    "tldr": "Marcin Wichary has compiled interface guidelines from the early 1980s to today, covering Amiga, Magic Cap, iOS, BlackBerry and NeXTSTEP among others.",
+    "source": "Kottke",
+    "published": "2026-12-01T23:08:00.000Z",
+    "image": "https://kottke.org/images/unfurls/thumb-50089-8f73edaf.png"
+  }
+}
