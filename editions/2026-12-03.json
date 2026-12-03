@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-03",
+  "front": [
+    {
+      "title": "Dune: Part Three holds its world premiere, closing out the trilogy",
+      "url": "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet",
+      "tldr": "The cast, including Zendaya, Timothée Chalamet and Florence Pugh, walked the red carpet at the TCL Chinese Theatre in Los Angeles on Wednesday for Dune: Part Three's world premiere, the final chapter of Denis Villeneuve's trilogy.",
+      "source": "Variety",
+      "published": "2026-12-03T03:04:43.000Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2307959942.jpg"
+    },
+    {
+      "title": "AWS makes Anthropic's Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "tldr": "Claude becomes an option in AWS's fully managed AI Factories infrastructure, letting Anthropic's customers run the model inside their own data centres for the first time.",
+      "source": "TechCrunch",
+      "published": "2026-12-02T14:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+    },
+    {
+      "title": "Apple pulls 19 fake Meta Ads Manager apps from the App Store",
+      "url": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation",
+      "tldr": "After security researcher Hussein Saleh published an investigation into fake Meta Ads Manager apps that had slipped past App Review, Apple removed all 19 from the App Store.",
+      "source": "9to5Mac",
+      "published": "2026-12-02T20:46:25.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/app-store.webp?w=1600"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "ChatGPT's Dots agent rolls out to Plus subscribers worldwide",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "tldr": "OpenAI has made its proactive Dots agent available to all ChatGPT Plus subscribers globally, alongside a redesigned mobile app.",
+          "source": "OpenAI",
+          "published": "2026-12-02T00:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "title": "Jeff Dean's new startup Discovery Loop raises a $1.2 billion seed round",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
+          "tldr": "The Google veteran's new venture hasn't said what it will sell, but says it built all of its own infrastructure from scratch using agents.",
+          "source": "TechCrunch",
+          "published": "2026-12-02T21:42:03.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014"
+        },
+        {
+          "title": "OpenAI's GPT-6.2 Astra cracks the UK's hardest cybersecurity test in five hours",
+          "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours",
+          "tldr": "The UK's AI Safety Institute expected its toughest security benchmark to hold \"for a lot longer\" than the five hours it took Astra to crack it.",
+          "source": "Engadget",
+          "published": "2026-12-02T17:28:50.000Z",
+          "image": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg"
+        },
+        {
+          "title": "Perplexity catches an autonomous AI hacker trying to steal tokens",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+          "tldr": "The attack on Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+          "source": "TechCrunch",
+          "published": "2026-12-02T19:29:16.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Mastodon redesigns its app around custom feeds",
+          "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight",
+          "tldr": "The decentralised social network's latest update makes it easier for users to curate what they see and take more control of their feed.",
+          "source": "TechCrunch",
+          "published": "2026-12-02T19:10:51.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/hero.png?resize=1200,750"
+        },
+        {
+          "title": "Android expands Auracast voice broadcasting for noisy places",
+          "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible",
+          "tldr": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, or easily follow a muted TV, among other uses.",
+          "source": "TechCrunch",
+          "published": "2026-12-02T17:00:02.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/05/los-angeles-metro.jpg?resize=1200,800"
+        },
+        {
+          "title": "A new website finds your Spotify Wrapped audio twin",
+          "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin",
+          "tldr": "Thousands of Spotify listeners are using an unofficial matchmaking tool to track down their \"audio twin\": the stranger whose listening habits most resemble their own.",
+          "source": "TechCrunch",
+          "published": "2026-12-02T20:53:33.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/wonder-twins-1536x1001-1.jpg?resize=1200,782"
+        },
+        {
+          "title": "Waymo opens its robotaxi service to teens in six more cities",
+          "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities",
+          "tldr": "Teenagers can now hail a Waymo robotaxi in eight cities in total, as the service expands who is allowed to ride.",
+          "source": "TechCrunch",
+          "published": "2026-12-02T21:41:32.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple's HomeView backordered into February",
+          "url": "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february",
+          "tldr": "Demand for Apple's new HomeView hub has outstripped supply: new US orders placed now won't ship for 8 to 10 weeks.",
+          "source": "MacRumors",
+          "published": "2026-12-02T23:57:13.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/10/homeview-entertainment-feature-1.jpg"
+        },
+        {
+          "title": "Apple Frames CLI reaches version 2.0, adds an MCP server",
+          "url": "https://www.macstories.net/notes/apple-frames-cli-2-0-now-with-an-mcp-server",
+          "tldr": "Apple Frames started life as a Shortcut and still works as one, but version 2.0 turns the screenshot-framing tool into a full CLI with its own MCP server.",
+          "source": "MacStories",
+          "published": "2026-12-02T18:05:28.000Z",
+          "image": "https://cdn.macstories.net/images/uploads/2026/12/02/shortcut-upload-1796227834405-62bb9301ea.png"
+        },
+        {
+          "title": "CARROT Weather adds an Almanac for personal weather history",
+          "url": "https://www.macrumors.com/2026/12/02/carrot-weather-almanac",
+          "tldr": "A major update to the iPhone weather app lets users look back through the weather they've personally experienced over time.",
+          "source": "MacRumors",
+          "published": "2026-12-02T23:01:59.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/carrot-weather-almanac.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "'Project Hail Mary' named Best Film of 2026 by the National Board of Review",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/project-hail-mary-best-film-national-board-of-review-1236767757",
+          "tldr": "Project Hail Mary topped the National Board of Review's best-of-2026 list and picked up two further awards, while Wild Horse Nine received three honours of its own.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-02T19:31:02.000Z",
+          "image": ""
+        },
+        {
+          "title": "A tribute to Michael Caine, 1933-2026",
+          "url": "https://www.rogerebert.com/tributes/good-bloke-michael-caine-1933-2026",
+          "tldr": "RogerEbert.com remembers Michael Caine as both a lost legend and, in its words, a thoroughly ordinary bloke.",
+          "source": "RogerEbert.com",
+          "published": "2026-12-02T19:12:23.000Z",
+          "image": "https://www.rogerebert.com/wp-content/uploads/2026/12/Untitled-design-2023-10-24T112224.810-750x375-1.png"
+        },
+        {
+          "title": "Rian Johnson says cinemas remain his priority despite Knives Out's move to Netflix",
+          "url": "https://variety.com/2026/film/news/rian-johnson-movie-theaters-priority-knives-out-netflix-deal-1236962053",
+          "tldr": "Johnson says his next film will go exclusively to theatres, arguing on The Kyle Buchanan Show that \"dumb\" Instagram clips have cheapened the home-viewing experience.",
+          "source": "Variety",
+          "published": "2026-12-02T22:10:55.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/rian.png"
+        },
+        {
+          "title": "Owen Wilson confirms Mobius will appear in 'Avengers: Doomsday'",
+          "url": "https://deadline.com/2026/12/owen-wilson-mobius-loki-avengers-doomsday-1237238669",
+          "tldr": "Wilson confirmed he will reprise his Loki character Mobius in Avengers: Doomsday, bringing the role into the wider Marvel Cinematic Universe for the first time.",
+          "source": "Deadline",
+          "published": "2026-12-02T18:56:56.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/owen-wilson-loki-mobius.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics beat the Hornets 105-99 in their alternate jerseys",
+          "url": "https://www.celticsblog.com/celtics-scores-results/151482/celtics-survive-hornets-105-99-boston-charlotte-jayson-tatum-joe-mazzulla-derrick-white-paul-george-brandon-miller",
+          "tldr": "Charlotte's elite rebounding kept it close, but Boston closed out a 105-99 win over the Hornets to improve to 13-8.",
+          "source": "CelticsBlog",
+          "published": "2026-12-03T03:06:57.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2307384422.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Rhamondre Stevenson named AFC Offensive Player of the Week",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/145989/patriots-rhamondre-stevenson-earns-afc-offensive-player-week-12-chargers",
+          "tldr": "Stevenson earned the award after scoring a career-high four touchdowns from scrimmage in New England's win over the Chargers at SoFi Stadium.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-02T17:46:26.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2307052586.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Several places are still unsettled ahead of Formula 1's Abu Dhabi season finale",
+          "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
+          "tldr": "The 2026 season comes down to this weekend's Abu Dhabi Grand Prix, with the Red Bull-McLaren fight for third in the constructors' standings and George Russell's hold on P3 both still to be decided.",
+          "source": "Formula1.com",
+          "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/Abu%20Dhabi%20stakes%20header.webp"
+        },
+        {
+          "tag": "F1",
+          "title": "Verstappen's Daytona 24 Hours entry with Mercedes is confirmed",
+          "url": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908",
+          "tldr": "Verstappen will contest the Daytona 24 Hours on 28-31 January 2027, becoming official after weeks of speculation that the four-time champion would race for a Mercedes team.",
+          "source": "Motorsport.com",
+          "published": "2026-12-02T15:04:51.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YBVjgvWY/s6/max-verstappen-verstappen-raci.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox trade Jarren Duran to the Padres for three prospects",
+          "url": "https://www.boston.com/sports/boston-red-sox/2026/12/01/boston-red-sox-jarren-duran-trade-mlb-baseball-padres-prospects",
+          "tldr": "Duran, who played six seasons in Boston, moves to the Padres as the Red Sox restock their farm system with three prospects in return.",
+          "source": "Boston.com",
+          "published": "2026-12-02T02:17:01.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/7AAADH7WFHKSK5DEXBFXIZ4CUU-6b0f7c47bc275-850x638.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/product-led-marketing",
+    "why": "A look at getting traffic and users at near-zero cost, the other half of the craft Damian practises as a product marketer.",
+    "title": "Product-led marketing",
+    "subtitle": "How to get traffic and users for your product at a near-$0 CAC",
+    "published": "2023-03-28",
+    "words": 3049,
+    "image": "https://substackcdn.com/image/fetch/$s_!aU4g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd89355d6-b033-4fa0-bb08-d8816fd1593d_8000x4000.png",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://www.founderspodcast.com/episodes/416-the-relentless-missionary-creating-agi-demis-hassabis",
+      "why": "Demis Hassabis's AGI mission is a fitting back-catalogue pairing for today's AI stories, from Claude landing in AWS data centres to Jeff Dean's agent-built startup.",
+      "show": "Founders",
+      "title": "#416 The Relentless Missionary Creating AGI: Demis Hassabis",
+      "published": "2026-04-01",
+      "duration": "55m",
+      "apple": "https://podcasts.apple.com/us/podcast/416-the-relentless-missionary-creating-agi-demis-hassabis/id1141877104?i=1000758557794&uo=4",
+      "page": "https://www.founderspodcast.com/episodes/416-the-relentless-missionary-creating-agi-demis-hassabis",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/noah-shinn",
+      "why": "This week's new episode: Noah Shinn on building Instinct, a personal AI assistant reached by text rather than an app, a different bet to today's Dots rollout.",
+      "show": "David Senra",
+      "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct",
+      "published": "2026-12-02",
+      "duration": "60m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-%2410b-ai-assistant-challenging-meta-openai-and/id1836497887?i=1000805221996&uo=4",
+      "page": "https://www.davidsenra.com/episode/noah-shinn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ea/86/5f/ea865fa7-3fc4-012a-74fa-dad579c04062/mza_5947892593465527170.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=nhFOmdl9X60"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/acquired-live-from-chase-center-with-daniel-ek-emily-chang-jensen-huang-and-mark-zuckerberg",
+      "why": "Jensen Huang dominates today's AI headlines over his closed-door hearing; this live recording catches him in a very different setting.",
+      "show": "Acquired",
+      "title": "Acquired LIVE from Chase Center (with Daniel Ek, Emily Chang, Jensen Huang and Mark Zuckerberg)",
+      "published": "2024-09-30",
+      "duration": "2h 17m",
+      "apple": "https://podcasts.apple.com/us/podcast/acquired-live-from-chase-center-with-daniel-ek-emily/id1050462261?i=1000671250518&uo=4",
+      "page": "https://www.acquired.fm/episodes/acquired-live-from-chase-center-with-daniel-ek-emily-chang-jensen-huang-and-mark-zuckerberg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/85/0e/36/850e36fe-1216-5cd0-4b0b-a0862c48b4e5/mza_7485335520123504110.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "A live pixel-art model tracks every flight at San Francisco airport",
+    "url": "https://kottke.org/26/12/0050084-tiny-sfo",
+    "tldr": "Tiny SFO is a pixel-art simulation of San Francisco International Airport that shows real flights taking off, landing and taxiing in real time.",
+    "source": "Kottke",
+    "published": "2026-12-03T01:20:00.000Z",
+    "image": "https://kottke.org/images/unfurls/thumb-50084-e0791aaa.jpg"
+  }
+}
