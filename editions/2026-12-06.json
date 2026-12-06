@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-06",
+  "note": "F1's season finale in Abu Dhabi and the Patriots' home game against the Bills are both today.",
+  "front": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities are not an immediate threat",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "tldr": "OpenAI and Anthropic found weaknesses in cryptography that protects the internet while testing unreleased models, then issued a joint statement. They say NIST's post-quantum standards are unaffected and want faster adoption of them, not panic.",
+      "source": "TechCrunch",
+      "published": "2026-12-05T20:22:40.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
+    },
+    {
+      "title": "What's coming from Apple early next year, after a year of iPhone Duo and MacBook Neo",
+      "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year",
+      "tldr": "Apple's 2026 line-up included iPhone Duo, PROLED XDR MacBook Pros, HomeView and MacBook Neo. 9to5Mac rounds up what it expects early next year, including further hardware refreshes.",
+      "source": "9to5Mac",
+      "published": "2026-12-05T18:53:27.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-iphone-duo-introduction.jpg?quality=82&strip=all&w=1600"
+    },
+    {
+      "title": "Hadjar claims maiden F1 pole at Abu Dhabi GP",
+      "url": "https://www.skysports.com/f1/news/12433/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale",
+      "tldr": "Isack Hadjar claimed his first Formula 1 pole position at the Abu Dhabi Grand Prix, out-qualifying Red Bull team-mate Max Verstappen at the season finale.",
+      "source": "Sky Sports",
+      "published": "2026-12-05T15:10:00.000Z",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-isack-hadjar-red-bull_7425121.jpg?20261205152831"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "YouTube cuts 'fully AI' tracks from subscription payouts",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+          "tldr": "YouTube will stop paying subscription revenue to tracks it decides are fully AI-generated, though it stopped short of removing or fully demonetising such music otherwise.",
+          "source": "TechCrunch",
+          "published": "2026-12-05T18:51:03.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+        },
+        {
+          "title": "TSMC adds $100 billion to its Arizona chip factory",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+          "tldr": "TSMC is investing a further $100 billion in its Arizona factory, on top of its existing commitment, as demand for advanced chips continues to outstrip supply.",
+          "source": "TechCrunch",
+          "published": "2026-12-04T22:07:35.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
+        },
+        {
+          "title": "Datasette Agent: an AI assistant for analysing data in SQLite",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+          "tldr": "Simon Willison introduced Datasette Agent, a new AI assistant for Datasette that helps explore and analyse data stored in SQLite, part of his Datasette Advent series.",
+          "source": "Simon Willison",
+          "published": "2026-12-05T23:57:34.000Z",
+          "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Pebble's $75 ring puts AI agents at your fingertips",
+          "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
+          "tldr": "Pebble's new Index 01 ring costs $75 and can take notes and set reminders using AI agents, working as a basic organiser even without AI switched on.",
+          "source": "TechCrunch",
+          "published": "2026-12-05T16:15:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
+        },
+        {
+          "title": "XGIMI Elfin Flip 4K projector review: impressive picture in a compact package",
+          "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package",
+          "tldr": "TechCrunch reviewed XGIMI's Elfin Flip 4K projector, a triple-laser model cheaper than most rivals, making it a good entry point for a first laser projector.",
+          "source": "TechCrunch",
+          "published": "2026-12-05T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902"
+        },
+        {
+          "title": "Yo, the one-word messenger app, is back",
+          "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun",
+          "tldr": "Yo, the viral one-word messaging app from 2014, has relaunched with end-to-end encryption and widgets, a decade after its first run.",
+          "source": "TechCrunch",
+          "published": "2026-12-04T22:22:13.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "OpenAI is retiring the ChatGPT Classic app at the end of January",
+          "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app",
+          "tldr": "OpenAI will retire the ChatGPT Classic app at the end of January, combining its chat and work tabs into a single new app.",
+          "source": "Daring Fireball",
+          "published": "2026-12-05T18:20:23.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/chatgpt-blue.webp?resize=1200,628"
+        },
+        {
+          "title": "Apple Wallet driver's licences are coming to more US states",
+          "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states",
+          "tldr": "Starting next year, Connecticut residents will be able to add their driver's licence or state ID to Apple Wallet on iPhone and Apple Watch, joining other states already supported.",
+          "source": "MacRumors",
+          "published": "2026-12-05T16:20:00.000Z",
+          "image": "https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg"
+        },
+        {
+          "title": "Claris brings AI agents to FileMaker",
+          "url": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker",
+          "tldr": "Claris, which makes FileMaker for Apple, is adding AI agents to the platform, the kind of practical, low-profile use 9to5Mac says most businesses will actually adopt.",
+          "source": "9to5Mac",
+          "published": "2026-12-05T14:10:16.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/FileMaker.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Apple TV earns 15 Critics Choice Awards nominations",
+          "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way",
+          "tldr": "Apple TV picked up 15 nominations at the 32nd Critics Choice Awards, with Margo's Got Money Troubles, Shrinking and Widow's Bay accounting for ten of them.",
+          "source": "9to5Mac",
+          "published": "2026-12-05T01:29:02.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&w=1600"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "'Road House 2' reveals release date",
+          "url": "https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411",
+          "tldr": "Road House 2 will launch worldwide on 31 March 2027, Amazon MGM announced. Jake Gyllenhaal returns as ex-UFC fighter turned bouncer Dalton in the sequel to the 2024 film.",
+          "source": "Variety",
+          "published": "2026-12-05T22:05:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2024/02/MCDROHO_ZU002.jpg"
+        },
+        {
+          "title": "Denis Villeneuve considered changing Dune: Part Three's release date to avoid clashing with Avengers: Doomsday",
+          "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578",
+          "tldr": "Denis Villeneuve says he considered changing Dune: Part Three's release date after Avengers: Doomsday was set for the same day, 18 December, dubbed 'Dunesday' by fans.",
+          "source": "Variety",
+          "published": "2026-12-05T17:34:37.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/MCDDUPA_WB088.jpg"
+        },
+        {
+          "title": "Box office: Hunger Games: Sunrise on the Reaping stays No. 1 as Violent Night 2 opens to $3 million",
+          "url": "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561",
+          "tldr": "The Hunger Games: Sunrise on the Reaping remained box office number one with $6.42 million, as Violent Night 2 opened in third place with $3 million on Friday.",
+          "source": "Variety",
+          "published": "2026-12-05T16:38:12.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/solstice-unit-250924-00408rc3-crop.jpg"
+        },
+        {
+          "title": "Mike Leigh breaks down the bedside singalong scene in Tender Loving Care",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/mike-leigh-bedside-singalong-scene-tender-loving-care-1236766696",
+          "tldr": "At 83, Mike Leigh explains how he built a quiet family bedside singalong scene in Tender Loving Care through his usual unscripted, improvisational process.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-05T20:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "Laurence Rosenthal, composer on Becket and Man of La Mancha, dies at 100",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107",
+          "tldr": "Composer Laurence Rosenthal, a seven-time Emmy winner and two-time Oscar nominee who scored Becket, Man of La Mancha and Fantasy Island, has died at 100.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-05T20:07:59.000Z",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics beat Pistons to advance to NBA Cup Semi-Finals",
+          "url": "https://www.celticsblog.com/boston-celtics-news/151632/celtics-pistons-nba-cup-semi-finals",
+          "tldr": "Boston beat the Detroit Pistons 117-103 on Saturday to reach the NBA Cup semi-finals, pulling away with a big third quarter.",
+          "source": "CelticsBlog",
+          "published": "2026-12-06T03:11:25.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2301378619.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots activate WR Romeo Doubs to the 53-man roster",
+          "url": "https://www.patriots.com/news/patriots-activate-wr-romeo-doubs-to-the-53-man-roster-announce-additional-roster-moves",
+          "tldr": "New England activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's game against the Buffalo Bills, and released offensive lineman Greg Van Roten to make room.",
+          "source": "Patriots.com",
+          "published": "2026-12-05T21:00:00.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/rl5iqirjpccp51taioa7.png"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Bill Belichick's NFL return called a 'very real possibility'",
+          "url": "https://www.patspulpit.com/new-england-patriots-rumors/146180/bill-belichick-return-nfl-very-real-possibility",
+          "tldr": "NFL insider Tom Pelissero reports that a return to the NFL for Bill Belichick, now in his second season at North Carolina, is a real possibility this offseason.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-05T19:45:39.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2307301798.jpg?quality=90&strip=all&crop=0,5.7485419986409,77.795300292969,94.251458001359"
+        },
+        {
+          "tag": "F1",
+          "title": "Hadjar aims to convert pole position into a maiden F1 victory at Abu Dhabi",
+          "url": "https://www.skysports.com/f1/news/12433/13620182/abu-dhabi-gp-will-isack-hadjar-convert-pole-position-into-maiden-formula-1-victory-at-yas-marina-circuit",
+          "tldr": "Isack Hadjar starts Sunday's Abu Dhabi Grand Prix, the F1 season finale, from pole for the first time, hoping for what he called a fun, clean fight for his maiden win.",
+          "source": "Sky Sports",
+          "published": "2026-12-05T17:43:00.000Z",
+          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-f1-kimi-antonelli_7425463.jpg?20261205180045"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/gtm-motions",
+    "why": "A look back at the go-to-market motions of 30 B2B SaaS companies, the kind of positioning and launch groundwork behind product marketing work.",
+    "title": "GTM motions of 30 B2B SaaS companies",
+    "subtitle": "Market segments, target personas, and sales motions—then and now",
+    "published": "2021-08-24",
+    "words": 2430,
+    "image": "https://substackcdn.com/image/fetch/$s_!ddVS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2774061-76f6-487f-a7f2-1cb6974cb040_2400x9912.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/439-how-eiichiro-oda-works/id1141877104?i=1000799859746&uo=4",
+      "why": "Oda's decades of sustained, obsessive craft on One Piece is a good lens for anyone who makes things for a living.",
+      "show": "Founders",
+      "title": "#439 How Eiichiro Oda Works",
+      "published": "2026-11-04",
+      "duration": "33m",
+      "apple": "https://podcasts.apple.com/us/podcast/439-how-eiichiro-oda-works/id1141877104?i=1000799859746&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/scott-kupor",
+      "why": "Kupor on a16z's early days and venture capital is useful context for today's AI and chip investment stories.",
+      "show": "David Senra",
+      "title": "a16z's First Employee on the History of a16z, Venture Capital & Fixing the Government | Scott Kupor",
+      "published": "2026-11-04",
+      "duration": "58m",
+      "apple": "https://podcasts.apple.com/us/podcast/a16zs-first-employee-on-the-history-of-a16z/id1836497887?i=1000799775972&uo=4",
+      "page": "https://www.davidsenra.com/episode/scott-kupor",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/a8/95/73a8955a-71eb-53fe-258d-020fbe9b96ad/mza_9901957986354320026.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=yTzH8GOpjmw"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/the-mark-zuckerberg-interview",
+      "why": "The Zuckerberg interview is useful background on Meta's AI ambitions as OpenAI and Anthropic make headlines today.",
+      "show": "Acquired",
+      "title": "The Mark Zuckerberg Interview",
+      "published": "2024-09-18",
+      "duration": "1h 21m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-mark-zuckerberg-interview/id1050462261?i=1000669898852&uo=4",
+      "page": "https://www.acquired.fm/episodes/the-mark-zuckerberg-interview",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6e/9f/db/6e9fdbed-3b21-6741-7341-5d4be08806b2/mza_6904905442447600024.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Kengo Kuma's pyramidal bathhouse opens on Copenhagen's waterfront",
+    "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2",
+    "tldr": "Japanese studio Kengo Kuma & Associates has completed the Kai Water Culture House, a pyramidal bathhouse on an artificial island in Copenhagen's harbour.",
+    "source": "Dezeen",
+    "published": "2026-12-05T11:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/kengo-kumakai-water-culture-house-copenhagen_dezeen_2364_sq_6-1024x1024.jpg"
+  }
+}
