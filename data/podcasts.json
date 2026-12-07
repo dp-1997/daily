@@ -1,5 +1,31 @@
 [
  {
+  "show": "Acquired",
+  "title": "LEGO",
+  "url": "https://www.acquired.fm/episodes/lego",
+  "page": "https://www.acquired.fm/episodes/lego",
+  "apple": "",
+  "artwork": "https://img.transistorcdn.com/mptAxXW11wxifZ7N83IHDU4s-gFewg6I3i_7XFSg6jM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lYWIx/MmU5NmU1Yjk3N2E3/NDFmMmE0YmM4YmQ5/MWZhNS5qcGc.jpg",
+  "guid": "e64dae75-e910-4ac1-995d-d2766fcd27a2",
+  "date": "2026-12-07",
+  "duration": "4h 01m",
+  "summary": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential platform for…",
+  "youtube": ""
+ },
+ {
+  "show": "David Senra",
+  "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition",
+  "url": "https://www.davidsenra.com/episode/scott-wu-2",
+  "page": "https://www.davidsenra.com/episode/scott-wu-2",
+  "apple": "https://podcasts.apple.com/us/podcast/why-capital-is-critical-in-the-age-of-ai-scott-wu-cognition/id1836497887?i=1000805978309&uo=4",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e3/39/d4/e339d4bb-c9ae-4bda-c504-4b0865f9bb93/mza_9007865088689956548.jpg/600x600bb.jpg",
+  "guid": "c234f946-f125-11f1-8a70-03207dfa4f8b",
+  "date": "2026-12-06",
+  "duration": "59m",
+  "summary": "Scott Wu is the co-founder and CEO of Cognition, the company behind Devin, the AI software engineer. We recorded on the day Cognition announced it had raised about $3 billion at a $78 billion post-money valuation. Cognition made its first dollar of revenue in September 2024, crossed a $1 billion…",
+  "youtube": "https://www.youtube.com/watch?v=y-Z2YeXnMWw"
+ },
+ {
   "show": "David Senra",
   "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct",
   "url": "https://www.davidsenra.com/episode/noah-shinn",

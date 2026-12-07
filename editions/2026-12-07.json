@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-07",
+  "front": [
+    {
+      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
+      "url": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "tldr": "Max Verstappen passed Oscar Piastri on the penultimate lap to win the season-ending Abu Dhabi Grand Prix, his sixth win there, and dedicated it to his late uncle. McLaren lost third in the constructors' championship to Red Bull after a post-race penalty for Lando Norris.",
+      "source": "Sky Sports",
+      "published": "2026-12-06T15:00:00.000Z",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-max-verstappen_7426158.jpg?20261206145434"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "tldr": "OpenAI and Anthropic said their researchers independently found weaknesses in some cryptography protecting the internet while testing unreleased models, and are backing faster adoption of NIST's post-quantum standards, which they say are unaffected.",
+      "source": "OpenAI",
+      "published": "2026-12-05T09:00:00.000Z",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios",
+      "tldr": "Bloomberg's Mark Gurman reports that Apple software chief Craig Federighi has pushed back on calls to fundamentally rebuild iOS to address the emerging world of AI agents.",
+      "source": "MacRumors",
+      "published": "2026-12-07T01:20:18.000Z",
+      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27-on-iPhones.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Datasette Apps: build custom HTML+JS apps against your data in Datasette",
+          "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+          "tldr": "Simon Willison's Datasette Advent continues with Datasette Apps, HTML and JavaScript applications that run inside Datasette in a sandbox and work directly against your own data.",
+          "source": "Simon Willison",
+          "published": "2026-12-06T21:40:29.000Z",
+          "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg"
+        },
+        {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+          "tldr": "Vibe-coding startup Anything is shutting down its AI app builder a year after reaching a $100 million valuation, and is telling customers to migrate to rival Replit.",
+          "source": "TechCrunch",
+          "published": "2026-12-06T21:42:49.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+        },
+        {
+          "title": "Pangram CEO says we should 'not pretend' its AI detector is 'infallible'",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+          "tldr": "Pangram's CEO Max Spero says it would be a mistake to treat his own startup's AI-detection tool as infallible, a rare admission of its limits.",
+          "source": "TechCrunch",
+          "published": "2026-12-06T16:32:36.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis",
+          "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
+          "tldr": "TechCrunch's Mobility newsletter talks to Motional's CEO about rival Zoox, AI's growing role in autonomous driving, and Hyundai's part in scaling robotaxis.",
+          "source": "TechCrunch",
+          "published": "2026-12-06T17:05:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800"
+        },
+        {
+          "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+          "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute",
+          "tldr": "A new open-source upscaler and frame-generation tool is emerging as a rival to Nvidia's DLSS, long considered the standard for AI-powered upscaling in PC gaming.",
+          "source": "Engadget",
+          "published": "2026-12-07T00:00:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg"
+        },
+        {
+          "title": "iOS vs. Android: How their security approaches differ",
+          "url": "https://www.engadget.com/2335031/ios-vs-android-security-differences",
+          "tldr": "Apple's iOS and Google's Android take different approaches to security, a gap that affects what users can expect from their phone, including how long it keeps getting updates.",
+          "source": "Engadget",
+          "published": "2026-12-06T23:30:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/ios-vs-android-how-their-security-approaches-differ/l-intro-1796317952.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
+          "url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement",
+          "tldr": "Mark Gurman reports Apple is developing a new material to replace its TechWoven iPhone cases, after the fabric that itself replaced 'FineWoven' following scratching and staining complaints in 2023.",
+          "source": "MacRumors",
+          "published": "2026-12-06T17:49:42.000Z",
+          "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-pro-max-techwoven.jpeg"
+        },
+        {
+          "title": "Indie App Spotlight: 'Streamlined' adds the missing widgets you'd like to see on iPhone",
+          "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone",
+          "tldr": "9to5Mac's Indie App Spotlight this week is 'Streamlined', an iPhone app that adds home screen widgets Apple's own widget library is missing.",
+          "source": "9to5Mac",
+          "published": "2026-12-05T20:30:00.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Product-Spread-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "HomeView is great, but its widgets have room for improvement",
+          "url": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions",
+          "tldr": "Apple's first smart home display, HomeView, is good overall but its modular face widgets could use more variety and refinement after a few weeks of daily use, 9to5Mac finds.",
+          "source": "9to5Mac",
+          "published": "2026-12-05T20:06:09.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04430-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "'I See Buildings Fall Like Lightning' Wins Top Prize at British Independent Film Awards",
+          "url": "https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556",
+          "tldr": "Clio Barnard's 'I See Buildings Fall Like Lightning' won five prizes at the British Independent Film Awards, including best director and three craft awards, as newcomer Jonathan Jules took best lead performance.",
+          "source": "IndieWire",
+          "published": "2026-12-06T22:45:34.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/05/film_banner_i-see-buildings-fall-like-lightning_o_1jn9kou59lspj9av6m9v1emo1i.jpg?w=650"
+        },
+        {
+          "title": "'Possible Love' Wins Best Film from Los Angeles Film Critics Association",
+          "url": "https://www.indiewire.com/awards/results/possible-love-wins-best-film-lafca-1235233575",
+          "tldr": "Lee Chang-dong's Korean drama 'Possible Love' won Best Film from the Los Angeles Film Critics Association, also taking best screenplay and best lead performance for Jeon Do-yeon, an early signal for awards season.",
+          "source": "IndieWire",
+          "published": "2026-12-06T23:55:13.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/07/POSSIBLE-love.jpg?w=650"
+        },
+        {
+          "title": "Netflix Unveils First Look at Antarctic Romance 'Shiver,' Starring Olivia De Jonge and Xavier Samuel",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/netflix-first-look-antarctic-romance-shiver-olivia-de-jonge-xavier-samuel-1236770451",
+          "tldr": "Netflix revealed first-look images from 'Shiver,' a romance directed by Robert Connolly and starring Olivia De Jonge and Xavier Samuel, billed as the first Australian narrative feature filmed in Antarctica, due in 2027.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-07T00:30:57.000Z",
+          "image": ""
+        },
+        {
+          "title": "'Project Hail Mary' Team Shares the Credit for Its Scene-Stealing Alien: 'We Play Rocky'",
+          "url": "https://www.indiewire.com/news/events/project-hail-mary-team-rocky-indiewire-honors-speech-1235233388",
+          "tldr": "Paul Lambert, Mag Sarnowska, Neal Scanlan and James Ortiz used their IndieWire Honors Innovation Award to recognise the wider team of artists who brought 'Project Hail Mary's' alien character Rocky to life.",
+          "source": "IndieWire",
+          "published": "2026-12-06T19:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P108ZXSC-e1796420277547.jpg?w=650"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "10 Takeaways from the Celtics Big Time NBA Cup Win vs. Pistons",
+          "url": "https://www.celticsblog.com/celtics-analysis/151633/10-takeaways-from-the-celtics-big-time-nba-cup-win-vs-pistons",
+          "tldr": "Boston beat Detroit 117-103 in the NBA Cup quarterfinals, advancing to the semifinals for the first time in franchise history.",
+          "source": "CelticsBlog",
+          "published": "2026-12-06T12:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2307887764.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Payton Pritchard delivered when the Celtics needed him most",
+          "url": "https://www.celticsblog.com/boston-celtics-news/151635/payton-pritchard-best-game-came-when-the-boston-celtics-needed-it-nba-cup-quarterfinals-detriot-pistons",
+          "tldr": "Payton Pritchard, who had shot just 40% from the field this season after shooting 47% over the past two years, delivered his best game of the season in the win over the Pistons.",
+          "source": "CelticsBlog",
+          "published": "2026-12-06T11:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2307881315.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots 26, Bills 24: New England takes down Buffalo, Josh Allen with goal-line stand",
+          "url": "https://www.boston.com/new-england-patriots/live/patriots-vs-bills-live-coverage-can-tommy-devito-lead-a-new-england-upset-against-buffalo",
+          "tldr": "New England held off Buffalo 26-24 with a late goal-line stand, completing their first season sweep of the Bills since 2019 and moving to 7-5.",
+          "source": "Boston.com",
+          "published": "2026-12-06T20:11:04.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Patriots-Goal-Line-Stand-Bills-6b16024376b80-850x638.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
+          "url": "https://www.skysports.com/f1/news/12433/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
+          "tldr": "A post-race five-second penalty for Lando Norris cost McLaren third place in the constructors' championship, handing it to Red Bull on the final day of the season.",
+          "source": "Sky Sports",
+          "published": "2026-12-06T17:50:00.000Z",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426331.jpg?20261206164025"
+        },
+        {
+          "tag": "F1",
+          "title": "Why Hadjar fell from pole to eighth",
+          "url": "https://www.the-race.com/formula-1/isack-hadjar-abu-dhabi-gp-f1-slump-explained",
+          "tldr": "Isack Hadjar fell from pole position to eighth at the Abu Dhabi Grand Prix after what he called a Red Bull issue, a sour end to a promising rookie season.",
+          "source": "The Race",
+          "published": "2026-12-06T17:29:06.000Z",
+          "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202612060374.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/the-magic-loop",
+    "why": "A framework for engineering rapid career growth, worth revisiting as you weigh the next move in product marketing.",
+    "title": "The Magic Loop",
+    "subtitle": "A framework for rapid career growth",
+    "published": "2023-09-19",
+    "words": 5029,
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/d8bba9a2-f8dc-4945-90a8-bb429aa6b333_1456x970.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/436-ari-emanuels-autobiography/id1141877104?i=1000793225392&uo=4",
+      "why": "Ari Emanuel's story of building WME into a Hollywood power player pairs well with today's wave of film-awards news.",
+      "show": "Founders",
+      "title": "#436 Ari Emanuel's Autobiography",
+      "published": "2026-10-05",
+      "duration": "1h 10m",
+      "apple": "https://podcasts.apple.com/us/podcast/436-ari-emanuels-autobiography/id1141877104?i=1000793225392&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/scott-wu-2",
+      "why": "Cognition's Scott Wu on raising $3 billion at a $78 billion valuation right after first revenue, a sharp companion to today's AI stories.",
+      "show": "David Senra",
+      "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition",
+      "published": "2026-12-06",
+      "duration": "59m",
+      "apple": "https://podcasts.apple.com/us/podcast/why-capital-is-critical-in-the-age-of-ai-scott-wu-cognition/id1836497887?i=1000805978309&uo=4",
+      "page": "https://www.davidsenra.com/episode/scott-wu-2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e3/39/d4/e339d4bb-c9ae-4bda-c504-4b0865f9bb93/mza_9007865088689956548.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=y-Z2YeXnMWw"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/lego",
+      "why": "LEGO's genius as a company that isn't really a product but an entire system is close to how Damian thinks about products.",
+      "show": "Acquired",
+      "title": "LEGO",
+      "published": "2026-12-07",
+      "duration": "4h 01m",
+      "page": "https://www.acquired.fm/episodes/lego",
+      "artwork": "https://img.transistorcdn.com/mptAxXW11wxifZ7N83IHDU4s-gFewg6I3i_7XFSg6jM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lYWIx/MmU5NmU1Yjk3N2E3/NDFmMmE0YmM4YmQ5/MWZhNS5qcGc.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Architecture for London introduces double-height living space into renovated London terrace",
+    "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london",
+    "tldr": "Architecture for London has renovated and extended a Hammersmith terrace house, adding a double-height living space finished in concrete, terrazzo, marble and ash timber.",
+    "source": "Dezeen",
+    "published": "2026-12-06T11:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-sq_dezeen_2364_col_0-1024x1024.jpg"
+  }
+}
