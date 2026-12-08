@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-08",
+  "note": "The Celtics play Atlanta in the NBA Cup semi-final and F1 holds its post-season test at Yas Marina, both today.",
+  "front": [
+    {
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m",
+      "tldr": "The New York Times has agreed to buy Letterboxd, the film-tracking app beloved by cinephiles, for $330 million. The platform will stay free to browse, with paid subscription tiers continuing as before.",
+      "source": "TechCrunch",
+      "published": "2026-12-07T14:35:25.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572_7937f4.jpg?resize=1200,800"
+    },
+    {
+      "title": "Bezos' Blue Origin raises $10B from a who's who of Silicon Valley and Wall Street",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street",
+      "tldr": "Blue Origin closed its first outside funding round, $10 billion from Bezos, Coatue, Nvidia, OpenAI and major banks. It is the clearest sign yet that investors see a real space economy beyond SpaceX.",
+      "source": "TechCrunch",
+      "published": "2026-12-07T18:37:57.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941"
+    },
+    {
+      "title": "8 takeaways from the Patriots' upset win over the Bills in Week 13",
+      "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-upset-win-over-the-bills-in-week-13",
+      "tldr": "New England beat Buffalo 26-24 on Sunday to sweep the season series for the first time since 2019, backed by quarterback Tommy DeVito and a goal-line stand that sealed the win for Mike Vrabel's side.",
+      "source": "Patriots.com",
+      "published": "2026-12-07T03:27:43.000Z",
+      "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/c8wyd7zhm0xd6iqtk9gs.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+          "tldr": "Instinct and DoorDash have partnered to let an AI agent place and manage food orders on a user's behalf, extending automation deeper into food delivery.",
+          "source": "TechCrunch",
+          "published": "2026-12-07T23:21:34.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
+        },
+        {
+          "title": "Cohere updates its open source transcription model, launches a nano version",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+          "tldr": "Cohere released Transcribe 2, a speech-to-text family under the Apache 2.0 licence with full and nano variants, including a mode that cleans speech for dictation.",
+          "source": "TechCrunch",
+          "published": "2026-12-07T14:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800"
+        },
+        {
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+          "tldr": "Simon Willison built and shipped a live transcription web app on Cohere's new Transcribe 2 models the same day they launched, with help from Claude Opus 5.5.",
+          "source": "Simon Willison",
+          "published": "2026-12-07T21:46:56.000Z",
+          "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp"
+        },
+        {
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+          "tldr": "Suno has launched a new label for its tracks, but the badge does not confirm how much AI, if any, went into making them, raising questions about what it actually certifies.",
+          "source": "TechCrunch",
+          "published": "2026-12-07T20:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+          "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream",
+          "tldr": "Alphabet's Wing and DoorDash are expanding their drone delivery partnership to 50 US communities across 10 metro areas in 2027, a sign the technology is moving from novelty to routine.",
+          "source": "TechCrunch",
+          "published": "2026-12-07T18:39:09.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801"
+        },
+        {
+          "title": "Amazon is beta testing Author Notes in the Kindle app",
+          "url": "https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app",
+          "tldr": "Amazon is testing Author Notes, a director's-commentary-style feature for Kindle books. Colleen Hoover is among the authors already adding insights to their work for readers.",
+          "source": "Engadget",
+          "published": "2026-12-07T21:34:05.000Z",
+          "image": "https://www.engadget.com/img/gallery/amazon-is-beta-testing-author-notes-in-the-kindle-app/l-intro-1796679095.jpg"
+        },
+        {
+          "title": "Meet the quantum diamond microscope: it could soon peer inside your brain",
+          "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain",
+          "tldr": "Lucid Matter is developing a quantum diamond microscope that can detect electrical signals inside the brain with unprecedented speed, aiming to give researchers a new window into brain activity.",
+          "source": "TechCrunch",
+          "published": "2026-12-07T19:56:22.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
+          "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps",
+          "tldr": "iOS 27.3 will let HomeView host third-party AI apps including ChatGPT and Claude, according to code shared by a developer and confirmed by MacRumors, widening Apple's smart-home AI options beyond Siri.",
+          "source": "MacRumors",
+          "published": "2026-12-07T19:09:16.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/10/Apple-HomeView-lineup-feature1.jpg"
+        },
+        {
+          "title": "Former Apple executive named CEO of Laurene Powell Jobs's climate foundation",
+          "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation",
+          "tldr": "Lisa Jackson, Apple's former vice president of Environment, Policy and Social Initiatives, will become CEO of Laurene Powell Jobs's Waverley Street climate foundation, the New York Times reports.",
+          "source": "9to5Mac",
+          "published": "2026-12-08T01:41:02.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/lisa-jackson.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "watchOS Can Now Run on the iPod Nano",
+          "url": "https://www.macrumors.com/2026/12/07/watchos-ipod-nano",
+          "tldr": "Developer Aaron Lau has ported watchOS to run on an iPod Nano, the latest entry in a small hobbyist tradition of squeezing modern Apple software onto old hardware.",
+          "source": "MacRumors",
+          "published": "2026-12-07T21:35:48.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/ipod-nano-watchos.jpg"
+        },
+        {
+          "title": "iPadOS 27.3 Adds Apple Pencil Shortcut for Visual Intelligence",
+          "url": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence",
+          "tldr": "The iPadOS 27.3 release candidate lets users double-tap the Apple Pencil to ask Siri's Visual Intelligence about whatever is on screen, a small but useful new shortcut.",
+          "source": "MacRumors",
+          "published": "2026-12-07T22:26:06.000Z",
+          "image": "https://images.macrumors.com/article-new/2024/10/apple-pencil-pro-blue.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Zendaya, Hannah Einbinder, Sandra Hüller and More Earn Multiple Golden Globe Nominations",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-golden-globe-nominees-actors-multiple-nominations-1236771188",
+          "tldr": "Monday's 2027 Golden Globe nominations included multiple nods each for Zendaya, Hannah Einbinder and Sandra Hüller, among others, as the awards season field narrows.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-07T21:53:32.000Z",
+          "image": ""
+        },
+        {
+          "title": "The Creators of 'Wildwood' Built a Gorgeous Epic One Frame at a Time",
+          "url": "https://www.indiewire.com/features/craft/wildwood-production-design-cinematography-1235233483",
+          "tldr": "Cinematographer Caleb Deschanel and production designer Nelson Lowry describe building Laika's stop-motion film Wildwood frame by frame, the painstaking craft behind its world.",
+          "source": "IndieWire",
+          "published": "2026-12-08T00:32:09.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2025/06/empire_002_2000.0140.jpeg?w=650"
+        },
+        {
+          "title": "No One Makes Films the Way Mike Leigh Does: They're Kinder and Better for It",
+          "url": "https://www.indiewire.com/features/interviews/tender-loving-care-mike-leigh-directing-interview-1235233868",
+          "tldr": "Veteran director Mike Leigh tells IndieWire how his collaborative, script-light approach to directing actors also shapes the storytelling behind the camera on his new film.",
+          "source": "IndieWire",
+          "published": "2026-12-07T22:17:26.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDTELO_EC002.jpg?w=650"
+        },
+        {
+          "title": "After 'Silent Friend,' Tony Leung Now Sees Plants as 'Sentient Beings,' the Same as Human Beings",
+          "url": "https://www.indiewire.com/features/interviews/tony-leung-silent-friend-interview-1235192843",
+          "tldr": "Tony Leung plays a neuroscientist studying a ginkgo tree's electromagnetic activity in Ildikó Enyedi's Silent Friend, and tells IndieWire the role changed how he sees plant life.",
+          "source": "IndieWire",
+          "published": "2026-12-07T19:47:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/05/GettyImages-2257121223.jpg?w=650"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Jordan Walsh is responding",
+          "url": "https://www.celticsblog.com/celtics-analysis/151699/jordan-walsh-is-responding",
+          "tldr": "The Celtics beat the Pistons 117-103 on the road to reach the NBA Cup semifinals, with Jayson Tatum leading the way and Payton Pritchard also standing out.",
+          "source": "CelticsBlog",
+          "published": "2026-12-07T11:09:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2307892209.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Hawks will be shorthanded in NBA Cup game vs Celtics",
+          "url": "https://www.celticsblog.com/boston-celtics-news/151734/hawks-injury-news-nba-cup-celtics-lu-dort",
+          "tldr": "Boston faces Atlanta in Tuesday's NBA Cup semifinal with an edge in the health department, as the Hawks go in shorthanded.",
+          "source": "CelticsBlog",
+          "published": "2026-12-07T16:51:17.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/11/gettyimages-2306661622.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Eli Raridon, wearing cleats in memory of late son, sparked Patriots to a win",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/07/eli-raridon-new-england-patriots-touchdown-nfl-football-cleats-son",
+          "tldr": "Patriots rookie Eli Raridon scored on the second play while wearing cleats honouring his late son and a related foundation, a personal moment amid Sunday's win over the Bills.",
+          "source": "Boston.com",
+          "published": "2026-12-07T12:34:59.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Bills_Patriots_Football_161_3-6b1659c1acd4d-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots add quarterback Brandon Allen, re-sign offensive lineman to practice squad",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/146570/patriots-sign-greg-van-roten-brandon-allen-practice-squad",
+          "tldr": "With Drake Maye out for the foreseeable future after fracturing his fibula, the Patriots added quarterback Brandon Allen to the practice squad behind Tommy DeVito and Behren Morten.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-07T23:24:26.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2254793518.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Tommy DeVito is ready for his toughest challenge yet as Patriots QB",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/07/tommy-devito-nfl-football-new-england-patriots-minnesota-vikings",
+          "tldr": "Tommy DeVito faces the Minnesota Vikings in Week 14 after out-dueling Josh Allen, saying point spreads mean nothing: the Patriots just need to go 1-0 each week.",
+          "source": "Boston.com",
+          "published": "2026-12-08T02:29:00.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Bills_Patriots_Football__1871-6b175d3fa26eb-850x638.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "F1's 2026 season ends with Kimi Antonelli crowned the sport's youngest-ever world champion",
+          "url": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
+          "tldr": "Formula 1's 2026 season has finished, with Mercedes driver Kimi Antonelli becoming the sport's youngest-ever world champion after dominating the campaign.",
+          "source": "Sky Sports",
+          "published": "2026-12-07T06:00:00.000Z",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426298.jpg?20261206160810"
+        },
+        {
+          "tag": "F1",
+          "title": "What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win?",
+          "url": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327",
+          "tldr": "Oscar Piastri finished the 2026 season with three straight podiums, but questions remain over whether a late McLaren pit call in Abu Dhabi cost him a final win.",
+          "source": "Motorsport.com",
+          "published": "2026-12-07T17:49:53.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-3.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Krack leaves Aston Martin, Wheatley expected to join",
+          "url": "https://www.the-race.com/formula-1/krack-leaves-aston-martin-wheatley-expected-to-join",
+          "tldr": "Mike Krack is leaving Aston Martin's F1 team after five seasons in senior roles, with former Audi boss Jonathan Wheatley expected to take over.",
+          "source": "The Race",
+          "published": "2026-12-07T11:34:44.000Z",
+          "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459356_HiRes.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
+          "url": "https://www.mlb.com/redsox/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
+          "tldr": "MLB held its first-ever live event in India, part of MLBx Mumbai, as the league pushes to grow baseball's audience beyond its traditional markets.",
+          "source": "MLB.com",
+          "published": "2026-12-07T22:44:00.000Z",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/sglwvhxk4xsjm7dwevow.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/building-community",
+    "why": "Letterboxd's community is exactly what The New York Times just paid $330 million for, and this is Lenny's take on what makes a product's community so valuable.",
+    "title": "A founder’s guide to community",
+    "subtitle": "When to invest in community, how to get started, setting goals, crafting a strategy, hiring, scaling, and much more—guest post by David Spinks",
+    "published": "2021-11-30",
+    "words": 6750,
+    "image": "https://cdn.substack.com/image/fetch/h_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fed8e5a3a-a4d7-4d5d-89ce-f7a44f2e4fed_2048x684.png",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/414-how-spacex-works/id1141877104?i=1000753892488&uo=4",
+      "why": "Blue Origin just raised $10 billion; here is Founders on how its biggest rival, SpaceX, actually works.",
+      "show": "Founders",
+      "title": "#414 How SpaceX Works",
+      "published": "2026-03-08",
+      "duration": "41m",
+      "apple": "https://podcasts.apple.com/us/podcast/414-how-spacex-works/id1141877104?i=1000753892488&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/scott-wu-2",
+      "why": "David Senra's newest episode, with Cognition's Scott Wu on why capital matters most in the age of AI, fits a day full of AI funding news.",
+      "show": "David Senra",
+      "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition",
+      "published": "2026-12-06",
+      "duration": "59m",
+      "apple": "https://podcasts.apple.com/us/podcast/why-capital-is-critical-in-the-age-of-ai-scott-wu-cognition/id1836497887?i=1000805978309&uo=4",
+      "page": "https://www.davidsenra.com/episode/scott-wu-2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e3/39/d4/e339d4bb-c9ae-4bda-c504-4b0865f9bb93/mza_9007865088689956548.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=y-Z2YeXnMWw"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/lego",
+      "why": "Acquired's new deep dive into how LEGO turned a single product into a system other creators build on, a masterclass in platform thinking.",
+      "show": "Acquired",
+      "title": "LEGO",
+      "published": "2026-12-07",
+      "duration": "4h 01m",
+      "apple": "https://podcasts.apple.com/us/podcast/lego/id1050462261?i=1000806095592&uo=4",
+      "page": "https://www.acquired.fm/episodes/lego",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6e/ee/39/6eee3940-7631-478f-e9b7-bd331d6861bd/mza_9579831693312905843.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "First Mind-Boggling Images From NASA's Nancy Grace Roman Space Telescope",
+    "url": "https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope",
+    "tldr": "NASA's Nancy Grace Roman Space Telescope has returned its first images, years earlier than the agency initially expected, surveying a slice of sky 100 times wider than Hubble at similar resolution.",
+    "source": "Kottke",
+    "published": "2026-12-07T22:20:00.000Z",
+    "image": "http://kottke.org/images/posts/01/editor-1796678327-80ea22c6.jpg"
+  }
+}

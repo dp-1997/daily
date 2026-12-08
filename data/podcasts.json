@@ -1,5 +1,31 @@
 [
  {
+  "show": "Acquired",
+  "title": "LEGO",
+  "url": "https://www.acquired.fm/episodes/lego",
+  "page": "https://www.acquired.fm/episodes/lego",
+  "apple": "https://podcasts.apple.com/us/podcast/lego/id1050462261?i=1000806095592&uo=4",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6e/ee/39/6eee3940-7631-478f-e9b7-bd331d6861bd/mza_9579831693312905843.jpg/600x600bb.jpg",
+  "guid": "e64dae75-e910-4ac1-995d-d2766fcd27a2",
+  "date": "2026-12-07",
+  "duration": "4h 01m",
+  "summary": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential platform for…",
+  "youtube": ""
+ },
+ {
+  "show": "David Senra",
+  "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition",
+  "url": "https://www.davidsenra.com/episode/scott-wu-2",
+  "page": "https://www.davidsenra.com/episode/scott-wu-2",
+  "apple": "https://podcasts.apple.com/us/podcast/why-capital-is-critical-in-the-age-of-ai-scott-wu-cognition/id1836497887?i=1000805978309&uo=4",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e3/39/d4/e339d4bb-c9ae-4bda-c504-4b0865f9bb93/mza_9007865088689956548.jpg/600x600bb.jpg",
+  "guid": "c234f946-f125-11f1-8a70-03207dfa4f8b",
+  "date": "2026-12-06",
+  "duration": "59m",
+  "summary": "Scott Wu is the co-founder and CEO of Cognition, the company behind Devin, the AI software engineer. We recorded on the day Cognition announced it had raised about $3 billion at a $78 billion post-money valuation. Cognition made its first dollar of revenue in September 2024, crossed a $1 billion…",
+  "youtube": "https://www.youtube.com/watch?v=y-Z2YeXnMWw"
+ },
+ {
   "show": "David Senra",
   "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct",
   "url": "https://www.davidsenra.com/episode/noah-shinn",
@@ -9427,7 +9453,7 @@
  {
   "show": "Acquired",
   "title": "Special: An Acquirer’s View into M&A with Taylor Barada, head of Corp Dev at Adobe",
-  "url": "https://podcasts.apple.com/us/podcast/special-an-acquirers-view-into-m-a-with-taylor/id1050462261?i=1000428067467&uo=4",
+  "url": "https://podcasts.apple.com/gb/podcast/acquired/id1050462261",
   "guid": "456e8967279ba511a9db49283cbb92d6",
   "date": "2016-08-22",
   "duration": "1h 04m",
