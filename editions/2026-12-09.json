@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-09",
+  "note": "The Celtics' NBA Cup final is Friday night in Indianapolis, and the Patriots host the Vikings on Thursday.",
+  "front": [
+    {
+      "title": "Apple's experimental AI model lets users interact with video as it is generated",
+      "url": "https://9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated",
+      "tldr": "Apple researchers have unveiled FastFrames, a family of AI models that let people interact with video while it is still being generated. It's a research project, not a shipped product, but shows where Apple's generative AI work is heading.",
+      "source": "9to5Mac",
+      "published": "2026-12-08T23:39:04.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fastframes-mac.jpg?quality=82&strip=all&w=1600"
+    },
+    {
+      "title": "Nathan Fielder named Time's 2026 Entertainer of the Year",
+      "url": "https://deadline.com/2026/12/nathan-fielder-time-entertainer-of-the-year-2026-1237245049",
+      "tldr": "Nathan Fielder closes out 2026 as Time's Entertainer of the Year, recognised after releasing his documentary You Can See Everything, which he co-directed and produced this year.",
+      "source": "Deadline",
+      "published": "2026-12-09T01:48:40.000Z",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/nathan-fielder-time-icon-of-the-year.jpg"
+    },
+    {
+      "title": "Tatum makes season-high 7 3s as Celtics beat Hawks 111-97 to reach NBA Cup final",
+      "url": "https://www.boston.com/sports/boston-celtics/2026/12/08/tatum-makes-season-high-7-3s-as-the-celtics-beat-the-hawks-111-97-to-reach-the-nba-cup-final",
+      "tldr": "Jayson Tatum hit a season-high seven threes as the Celtics beat the Hawks 111-97, their fourth straight win, to reach the NBA Cup final for the first time. They play Friday night in Indianapolis.",
+      "source": "Boston.com",
+      "published": "2026-12-09T03:09:11.000Z",
+      "image": "https://www.boston.com/wp-content/uploads/2026/12/Celtics-6b18c5e59bedf-850x638.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Google's Nano Banana 3 adds layers to take on pro image editing",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers",
+          "tldr": "Google's new Nano Banana 3 model can split an image into layers and handle edits across multiple turns, aimed at matching professional editing tools. It's already live in Google Search for creating and editing images.",
+          "source": "TechCrunch",
+          "published": "2026-12-08T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680"
+        },
+        {
+          "title": "Quiver debuts a newsreader that uses AI to organise articles by topic",
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic",
+          "tldr": "Quiver's new app pulls news, podcasts, videos and social posts into one timeline, using on-device AI to filter content by topic. It's aimed at people juggling too many separate feeds.",
+          "source": "TechCrunch",
+          "published": "2026-12-08T18:04:02.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733"
+        },
+        {
+          "title": "Earshot: speech to text that stays on your device",
+          "url": "https://simonwillison.net/2026/Dec/8/earshot",
+          "tldr": "Simon Willison built Earshot, a real-time speech-to-text tool for Mac that runs entirely on-device using Cohere's Transcript 2 Nano model, so nothing is sent to a server.",
+          "source": "Simon Willison",
+          "published": "2026-12-08T22:38:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+          "tldr": "Anthropic has updated its usage policy to stop people using Claude to develop new ways of breaking widely used cryptography, or to solve the maths such security relies on. A guardrail, not a sign one has been broken.",
+          "source": "TechCrunch",
+          "published": "2026-12-08T19:45:07.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+        },
+        {
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+          "tldr": "Concept has raised $18 million to help AI agents understand a company's mission, goals and their own role, the way a new human hire would. Today's agents can do tasks but don't yet act like teammates.",
+          "source": "TechCrunch",
+          "published": "2026-12-08T20:32:13.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Nothing's $199 notetaking earbuds are the company's first bet at AI productivity",
+          "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity",
+          "tldr": "Nothing has launched $199 notetaking earbuds, its first product built around AI productivity rather than pure audio. It picked earbuds as the form factor because people already carry them.",
+          "source": "TechCrunch",
+          "published": "2026-12-08T16:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+        },
+        {
+          "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+          "tldr": "Robotics startup Mecka has raised $126 million at a $1.4 billion valuation, just two months after its last round. It sells data to AI labs that helps them design robots.",
+          "source": "TechCrunch",
+          "published": "2026-12-08T22:54:27.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675"
+        },
+        {
+          "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users' devices",
+          "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices",
+          "tldr": "TeamViewer is urging users to update immediately after a bug let hackers take control of devices running its remote access software. It has made server-side fixes but says an update is still needed.",
+          "source": "TechCrunch",
+          "published": "2026-12-08T14:56:14.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802"
+        },
+        {
+          "title": "Vevo is shutting down in 2027",
+          "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027",
+          "tldr": "Vevo is shutting down in 2027. Artists' music videos will remain accessible through their own official YouTube channels, so nothing exclusive to Vevo disappears.",
+          "source": "TechCrunch",
+          "published": "2026-12-08T21:26:35.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2252885319.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "iOS 27 makes a great change to Apple Pay on iPhone",
+          "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards",
+          "tldr": "Apple has redesigned the Apple Pay checkout flow in iOS 27, making it easier to switch between cards and see order details while paying in apps and on websites.",
+          "source": "9to5Mac",
+          "published": "2026-12-09T01:21:21.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-pay-ios-27.jpeg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Apple TV lands 32 Emmy nominations for its kids and family programming",
+          "url": "https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming",
+          "tldr": "Apple TV picked up a record 32 nominations for the 5th Annual Children's & Family Emmy Awards, which take place in 2027 on a date yet to be announced.",
+          "source": "9to5Mac",
+          "published": "2026-12-09T00:28:49.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-tv-logo-black.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Firefox expands its free built-in VPN to iOS, no account required",
+          "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required",
+          "tldr": "Mozilla has started rolling out Firefox's free, built-in VPN to iOS, giving users 5GB of VPN browsing a month without requiring an account.",
+          "source": "9to5Mac",
+          "published": "2026-12-08T21:45:48.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/firefox-vpn.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "macOS 27.3's privacy warnings: two steps forward and an awkward shuffle back",
+          "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back",
+          "tldr": "John Gruber has written in detail about changes to macOS's security and privacy warnings arriving in the update, which has reached final-candidate stage and is therefore imminent. Six Colors calls it two steps forward and an awkward shuffle back.",
+          "source": "Six Colors",
+          "published": "2026-12-08T22:02:31.000Z",
+          "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Casting John Malkovich in 'Wild Horse Nine' Required a Lifetime's Worth of Research",
+          "url": "https://www.indiewire.com/features/craft/wild-horse-nine-casting-director-craft-roundtables-1235234217",
+          "tldr": "At IndieWire's Craft Roundtables, casting director Sarah Finn explained the process that led her to cast John Malkovich as the film's leading man. A rare look at how casting decisions actually get made.",
+          "source": "IndieWire",
+          "published": "2026-12-09T01:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7982.jpg?w=650"
+        },
+        {
+          "title": "How 'Elsinore' Built a National Theatre Stage for Andrew Scott to Play Hamlet",
+          "url": "https://www.indiewire.com/features/craft/elsinore-national-theatre-production-design-1235233476",
+          "tldr": "Production designer Helen Scott built a 3D puzzle of a stage to bring the National Theatre's 1989 Hamlet production to life on screen, for the documentary Elsinore, starring Andrew Scott.",
+          "source": "IndieWire",
+          "published": "2026-12-08T22:08:38.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDELSI_UC011.jpg?w=650"
+        },
+        {
+          "title": "'Coyote vs. Acme' Lands Streaming Date on Paramount+ Following Golden Globe Nomination",
+          "url": "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932",
+          "tldr": "Coyote vs. Acme, the Warner Bros film once shelved and then rescued by Ketchup Entertainment, will stream on Paramount+ from 18 December, following the film's Golden Globe nomination.",
+          "source": "Deadline",
+          "published": "2026-12-09T00:01:42.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/MCDCOVS_EC013.jpg"
+        },
+        {
+          "title": "Filmmaker Edward Burns Steers Micro-Budget Indie to DIY Platform Release",
+          "url": "https://variety.com/2026/film/news/edward-burns-beneath-blue-suburban-skies-christmas-nyc-1236969097",
+          "tldr": "Edward Burns, who came up through 1990s New York indie film, is self-distributing his new micro-budget feature Beneath the Blue Suburban Skies rather than going through a studio.",
+          "source": "Variety",
+          "published": "2026-12-08T22:51:36.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/image1_9f6c79.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Larry Bird is turning 70, and the stories about him are timeless",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/08/larry-bird-birthday-stories-teammates",
+          "tldr": "Larry Bird turns 70 this week, and Celtics teammates are still telling stories about just how good he was.",
+          "source": "Boston.com",
+          "published": "2026-12-08T14:22:58.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/7FXGE3GYD5GF7MEUHRNJ73DDME-6b1291d36118e-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "The Patriots' Week 14 game against the Vikings is key to their playoff odds",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/08/new-england-patriots-playoff-odds-standings-vikings-cleveland-browns-nfl-football",
+          "tldr": "The Patriots' playoff odds only rise to 65% even if their final two games, against the Jets and Dolphins, go their way, with Thursday's game against the Vikings looming large first.",
+          "source": "Boston.com",
+          "published": "2026-12-09T02:19:27.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/MFRH5ESCENPWMPTITGHM5YJLSE-1-6b189e72d2a42-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Vikings Lose Top Pass-Rusher to Season-Ending Injury Ahead of Matchup With Patriots",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/08/patriots-vikings-andrew-van-ginkel-season-ending-injury",
+          "tldr": "Vikings pass-rusher Andrew Van Ginkel, who leads the team with 10 sacks this season, is expected to have season-ending shoulder surgery ahead of Thursday's game against the Patriots.",
+          "source": "Boston.com",
+          "published": "2026-12-08T17:55:30.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Andrew-van-Ginkel-Panthers_Vikings_Football_42493-6b18421ff0336-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Rob Gronkowski Advances in Pro Football Hall of Fame Voting Process",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/146675/rob-gronkowski-pro-football-hall-of-fame-voting-process-rodney-harrison-vince-wilfok",
+          "tldr": "Former Patriots tight end Rob Gronkowski is one of 25 players still in the running for the Pro Football Hall of Fame after advancing in the voting process. Other former Patriots missed out at this stage.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-08T21:40:17.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2304182483.jpg?quality=90&strip=all&crop=2.8013336181641,0,97.198666381836,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen Shares Heartwarming Farewell Post to Gianpiero Lambiase",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462",
+          "tldr": "Max Verstappen posted a heartfelt farewell to Gianpiero Lambiase, his race engineer for 11 seasons, as one of F1's most recognisable pitwall partnerships comes to an end.",
+          "source": "Motorsport.com",
+          "published": "2026-12-08T15:53:12.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10881462-b707-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "McLaren requests review of Norris's penalty which cost team third in championship",
+          "url": "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship",
+          "tldr": "McLaren has formally asked Abu Dhabi Grand Prix stewards to review the five-second penalty given to Lando Norris, which cost the team third place in the constructors' championship.",
+          "source": "RaceFans",
+          "published": "2026-12-08T20:27:23.000Z",
+          "image": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-16-28-29-2-2308523331.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 test",
+          "url": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+          "tldr": "Red Bull's Isack Hadjar set the fastest time in Formula 1's Abu Dhabi post-season test, while Ferrari's Lewis Hamilton and Charles Leclerc had limited running after power unit problems. It closes out on-track action for 2026.",
+          "source": "Sky Sports",
+          "published": "2026-12-08T15:15:00.000Z",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-isack-hadjar_7427981.jpg?20261208151339"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "What Will Aaron Civale Bring to the Red Sox?",
+          "url": "https://www.overthemonster.com/red-sox-analysis/24480931/what-will-aaron-civale-bring-to-the-red-sox",
+          "tldr": "Over the Monster looks at what new Red Sox arm Aaron Civale might bring to the rotation, the first entry in its 12 days of Pitchmas series.",
+          "source": "Over the Monster",
+          "published": "2026-12-08T17:31:08.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/12/gettyimages-2296177334.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/-community-wisdom-improving-presentation",
+    "why": "A grab-bag of tactical advice that includes a segment on better storytelling, the skill at the centre of how Damian says he launches products.",
+    "title": "🤩 Community Wisdom: Improving presentation skills, taking a sabbatical, onboarding new employees, variable comp, keeping cross-functional teams updated, and better storytelling",
+    "subtitle": "Issue 29",
+    "published": "2021-04-02",
+    "words": 4076,
+    "image": "https://substackcdn.com/image/fetch/$s_!kQ80!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FExibjEvUYAALOFt.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/436-ari-emanuels-autobiography/id1141877104?i=1000793225392&uo=4",
+      "why": "Hollywood dealmaking fills today's Film pages, and Emanuel is the super-agent who built the machinery behind much of it.",
+      "show": "Founders",
+      "title": "#436 Ari Emanuel's Autobiography",
+      "published": "2026-10-05",
+      "duration": "1h 10m",
+      "apple": "https://podcasts.apple.com/us/podcast/436-ari-emanuels-autobiography/id1141877104?i=1000793225392&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/jeremy-stern",
+      "why": "Today's AI pages are full of founder-driven bets; this is about how today's most consequential founders actually think.",
+      "show": "David Senra",
+      "title": "How Mark Zuckerberg, Palmer Luckey, Josh Kushner & Scott Wu Think | Jeremy Stern",
+      "published": "2026-10-04",
+      "duration": "1h 08m",
+      "apple": "https://podcasts.apple.com/us/podcast/how-mark-zuckerberg-palmer-luckey-josh-kushner-scott/id1836497887?i=1000793064145&uo=4",
+      "page": "https://www.davidsenra.com/episode/jeremy-stern",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/92/39/28/923928c5-4713-5e34-fc52-1355cd98fae1/mza_12926593244052744497.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=cvmgnpxr-Lk"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/disney-the-renaissance-and-the-empire",
+      "why": "Damian studies Disney's playbook, and this is Acquired's deep dive on how the studio rebuilt itself.",
+      "show": "Acquired",
+      "title": "Disney: The Renaissance and the Empire",
+      "published": "2026-08-10",
+      "duration": "4h 33m",
+      "apple": "https://podcasts.apple.com/us/podcast/disney-the-renaissance-and-the-empire/id1050462261?i=1000781367915&uo=4",
+      "page": "https://www.acquired.fm/episodes/disney-the-renaissance-and-the-empire",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/47/b2/98/47b298fb-43e6-0472-a780-ea357b41f8d0/mza_16422622195578935624.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=01QR2tmxSD4"
+    }
+  ],
+  "finally": {
+    "title": "NASA's Nancy Grace Roman Telescope Unveils Its First Billion-Pixel Images of Space",
+    "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images",
+    "tldr": "NASA's Nancy Grace Roman Space Telescope, which set off on its mission in August, has sent back its first billion-pixel images of the universe at unprecedented resolution.",
+    "source": "Colossal",
+    "published": "2026-12-08T16:43:26.000Z",
+    "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/nancygraceroman-2.jpeg"
+  }
+}
