@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-10",
+  "note": "The Patriots host the Vikings tonight on Thursday Night Football, with Drake Maye still out.",
+  "front": [
+    {
+      "title": "Timothée Chalamet and Zendaya impress but Denis Villeneuve's trilogy capper favours spectacle over story",
+      "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979",
+      "tldr": "Critics praised Chalamet and Zendaya in the conclusion of Denis Villeneuve's Dune trilogy, adapted from Frank Herbert's saga, though several said the film favours spectacle over story. Jason Momoa, Florence Pugh, Anya Taylor-Joy and Robert Pattinson also star.",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-09T22:00:00.000Z",
+      "image": ""
+    },
+    {
+      "title": "Brutalism and the Walkman inform design of Nothing's first AI product",
+      "url": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman",
+      "tldr": "Nothing's first AI-led device, an upgraded Ear earbuds and microphone case, draws its design from brutalist architecture and the Sony Walkman rather than typical gadget styling.",
+      "source": "Dezeen",
+      "published": "2026-12-09T10:07:19.000Z",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_sq-1024x1024.jpg"
+    },
+    {
+      "title": "Jayson Tatum's huge night leads Celtics over Hawks into NBA Cup final",
+      "url": "https://www.boston.com/sports/boston-celtics/2026/12/09/celtics-takeaways-nba-cup-win-hawks-jayson-tatum",
+      "tldr": "Jayson Tatum had a big night as the Celtics beat the Hawks to reach the NBA Cup final for the first time. They get two days off before facing the Spurs at Hinkle Fieldhouse in Indiana.",
+      "source": "Boston.com",
+      "published": "2026-12-09T12:46:25.000Z",
+      "image": "https://www.boston.com/wp-content/uploads/2026/12/Jayson-Tatum-Celtics-Takeaways_Hawks_Basketball_93_16-6b19434368f7b-850x638.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Claude's new explore page will let you find artifacts created by your colleagues",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+          "tldr": "Anthropic has launched an Explore page inside Claude, where people can browse artifacts and tools their colleagues have built, alongside a curated page of public artifacts.",
+          "source": "TechCrunch",
+          "published": "2026-12-09T19:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675"
+        },
+        {
+          "title": "Google launches Gemini minis, small assistants including Dots and Muse",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work",
+          "tldr": "Google has introduced Gemini minis, a set of small AI assistants including Dots and Muse, designed to help with everyday work tasks inside its apps.",
+          "source": "TechCrunch",
+          "published": "2026-12-09T14:30:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752"
+        },
+        {
+          "title": "Running local LLMs like Qwen inside Datasette to analyse data and build custom apps",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+          "tldr": "Simon Willison details a new Datasette plugin, datasette-llama-server, that runs local models such as Qwen through a llama-server process, letting people query and build apps on their own data without a cloud API.",
+          "source": "Simon Willison",
+          "published": "2026-12-09T23:56:27.000Z",
+          "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg"
+        },
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "tldr": "Mazda and OpenAI are testing AI agents to simulate crash components and improve aerodynamics, part of a project called Astra meant to speed up and inform future car design.",
+          "source": "OpenAI",
+          "published": "2026-12-09T16:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Rivian owners can use Point to Point assisted driving as soon as next week",
+          "url": "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week",
+          "tldr": "Rivian is rolling out its Point to Point assisted driving feature to owners next week. The company also unveiled a robotaxi it is building for Uber.",
+          "source": "Engadget",
+          "published": "2026-12-09T18:25:58.000Z",
+          "image": "https://www.engadget.com/img/gallery/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/l-intro-1796840631.jpg"
+        },
+        {
+          "title": "The Italian Space Agency will build a habitat for NASA's Moon Base",
+          "url": "https://www.engadget.com/2341033/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base",
+          "tldr": "Italy's space agency will build a habitat for NASA's planned Moon Base, where humans could live for up to 30 days at a time by 2032.",
+          "source": "Engadget",
+          "published": "2026-12-09T17:16:11.000Z",
+          "image": "https://www.engadget.com/img/gallery/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base/l-intro-1796836519.jpg"
+        },
+        {
+          "title": "Americans have majorly soured on AI this year, Pew poll finds",
+          "url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds",
+          "tldr": "A new Pew survey finds Americans have grown more negative about AI over the past year, particularly about its effect on news and on human relationships.",
+          "source": "Engadget",
+          "published": "2026-12-09T19:07:34.000Z",
+          "image": "https://www.engadget.com/img/gallery/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/l-intro-1796843056.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "iOS 27.3 launches next week with several new features",
+          "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new",
+          "tldr": "Apple will release iOS 27.3 in about a week, described as the biggest update to iOS 27 so far, adding several new features to the iPhone.",
+          "source": "MacRumors",
+          "published": "2026-12-10T00:21:41.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/10/iOS-27.3-Feature.jpg"
+        },
+        {
+          "title": "Apple Maps expands Look Around and Flyover to more locations worldwide",
+          "url": "https://9to5mac.com/2026/12/09/apple-maps-expands-look-around-and-flyover-to-more-locations-worldwide",
+          "tldr": "Apple has significantly expanded Look Around and Flyover coverage in Apple Maps over the past few weeks, bringing the features to dozens of new locations across multiple countries.",
+          "source": "9to5Mac",
+          "published": "2026-12-10T00:32:53.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/apple-maps-ios-27-app-icon-colors.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "title": "Apple gives inside look at French iPhone camera sensor lab",
+          "url": "https://www.macrumors.com/2026/12/09/apple-camera-sensor-lab",
+          "tldr": "Apple shared a look inside its Grenoble Technology Center, where engineers develop future iPhone camera sensors, lenses and laser systems.",
+          "source": "MacRumors",
+          "published": "2026-12-10T00:08:19.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/apple-france-image-sensor-lab.jpg"
+        },
+        {
+          "title": "Apple is still protecting Jony Ive's all-glass iPhone vision",
+          "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone",
+          "tldr": "Apple has been granted another patent for seamless glass device enclosures, suggesting it is still pursuing an all-glass iPhone design associated with Jony Ive.",
+          "source": "MacRumors",
+          "published": "2026-12-09T09:47:58.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/03/All-Screen-iPhone-2030-Feature-Sans-Text.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Robert Pattinson on landing James Bond role: it's beyond my imagination",
+          "url": "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117",
+          "tldr": "Robert Pattinson said landing the role of James Bond, in the film directed by Denis Villeneuve, is beyond his imagination. He spoke while attending the London premiere of Dune: Part Three.",
+          "source": "Deadline",
+          "published": "2026-12-09T23:07:36.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/robert-pattinson-james-bond-reaction.jpg"
+        },
+        {
+          "title": "'The Odyssey' costume, hair and makeup team unpack Hades' dark sand beach",
+          "url": "https://deadline.com/video/the-odyssey-costume-makeup-hair-interview",
+          "tldr": "The costume, hair and makeup team behind Christopher Nolan's The Odyssey explain how they built the look of Hades' black sand beach for the film.",
+          "source": "Deadline",
+          "published": "2026-12-10T02:10:00.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/the-process_Odyssey_TSM_Thumbnail53.jpg"
+        },
+        {
+          "title": "Sundance's 2027 documentary lineup includes films on Julie Andrews, Calvin Klein and the Teletubbies",
+          "url": "https://deadline.com/2026/12/2027-sundance-film-festival-documentary-lineup-1237246381",
+          "tldr": "Next month's Sundance Film Festival will premiere documentaries on subjects including Julie Andrews, Calvin Klein and the Teletubbies, among others covering Hollywood, politics and fashion.",
+          "source": "Deadline",
+          "published": "2026-12-10T03:57:07.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/Sundance-Film-Festival-2027-Docs.jpg"
+        },
+        {
+          "title": "Damon Albarn had 'given up' on being a film composer until Luca Guadagnino offered him 'Artificial'",
+          "url": "https://www.indiewire.com/awards/consider-this/damon-albarn-interview-artificial-score-1235234933",
+          "tldr": "Damon Albarn says he had given up on film composing after a scoring experience that made him physically ill, until Luca Guadagnino asked him to score Artificial, which he now loves doing.",
+          "source": "IndieWire",
+          "published": "2026-12-09T23:30:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Damon-Albarn-NYFF-2-Photo-Credit-Michael-Loccisano.jpg?w=650"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "How Celtics, Spurs stack up entering NBA Cup Championship",
+          "url": "https://www.celticsblog.com/boston-celtics-news/151902/celtics-spurs-nba-cup-championship-preview",
+          "tldr": "The Celtics and Spurs meet again on Friday for the NBA Cup final, less than two weeks after San Antonio blew out Boston in a regular-season game.",
+          "source": "CelticsBlog",
+          "published": "2026-12-09T14:10:19.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2307125152.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Celtics are seeing a different Mitchell Robinson",
+          "url": "https://www.celticsblog.com/boston-celtics-news/151853/celtics-are-seeing-a-different-mitchell-robinson",
+          "tldr": "Mitchell Robinson's rocky start in Boston has turned around. He returned from a five-game absence and has looked like the player the Celtics signed for in the offseason.",
+          "source": "CelticsBlog",
+          "published": "2026-12-09T12:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2308391119.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Christian Gonzalez looking forward to Justin Jefferson matchup",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/146815/justin-jefferson-christian-gonzalez-patriots-vs-vikings-nfl-week-14",
+          "tldr": "Thursday night's Patriots-Vikings game features a marquee matchup between cornerback Christian Gonzalez and receiver Justin Jefferson, two of the NFL's best at their positions.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-10T00:24:44.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2308239903.jpg?quality=90&strip=all&crop=7.1580139160156,2.3001090795004,86.852227783203,97.6998909205"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots get good news on latest injury report, but Drake Maye's return is still 'quite a ways away'",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/09/patriots-get-good-news-on-latest-injury-report-but-drake-mayes-return-is-still-quite-a-ways-away",
+          "tldr": "New England got encouraging injury news ahead of Thursday's game against the Vikings, though quarterback Drake Maye remains out as he recovers from a broken fibula.",
+          "source": "Boston.com",
+          "published": "2026-12-09T23:59:58.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Patriots_Lions_Football_95231-6b19e66eda3e5-850x638.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "FIA sets date for McLaren's right of review on Lando Norris Abu Dhabi GP penalty",
+          "url": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848",
+          "tldr": "The FIA will hold a hearing on Friday into McLaren's petition to review Lando Norris's five-second penalty from the Abu Dhabi Grand Prix.",
+          "source": "Motorsport.com",
+          "published": "2026-12-09T17:24:05.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YE9E8oLY/s6/lando-norris-mclaren.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen unveils Rolex 24 at Daytona livery",
+          "url": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827",
+          "tldr": "Max Verstappen revealed the livery for his Mercedes-AMG GT3 at the 2027 Rolex 24 at Daytona, a week after confirming his entry for the race.",
+          "source": "Motorsport.com",
+          "published": "2026-12-09T16:18:21.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/si202612090012.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Can Brayan Bello's cutter get him back on track in the Red Sox rotation?",
+          "url": "https://www.overthemonster.com/red-sox-analysis/112071/can-brayan-bellos-cutter-get-him-back-on-track-and-back-in-the-red-sox-rotation",
+          "tldr": "Boston are weighing whether a reworked cutter can put Brayan Bello back in the Red Sox starting rotation after a difficult stretch.",
+          "source": "Over the Monster",
+          "published": "2026-12-09T13:13:34.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/12/gettyimages-2296129634.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/when-and-how-to-run-a-billboard-campaign",
+    "why": "A product marketer's guide to a bold, physical launch tactic, a useful counterpoint to today's splashier product stories from Nothing and Dune.",
+    "title": "When and how to run a billboard campaign",
+    "subtitle": "Is $20K for a spot on Highway 101 worth it?",
+    "published": "2024-06-18",
+    "words": 3629,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F817fa641-49f8-46c0-884e-e9cf6bf878f7_3000x3000.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/441-the-mind-of-warren-buffett/id1141877104?i=1000806667403&uo=4",
+      "why": "New this morning: Buffett's own words on long-term thinking, a fitting listen on a day full of launches and finals.",
+      "show": "Founders",
+      "title": "#441 The Mind of Warren Buffett",
+      "published": "2026-12-10",
+      "duration": "46m",
+      "apple": "https://podcasts.apple.com/us/podcast/441-the-mind-of-warren-buffett/id1141877104?i=1000806667403&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/alex-spiro",
+      "why": "New this morning: trial lawyer Alex Spiro on working with Musk, Jay-Z and Brady, a different angle on operating under pressure.",
+      "show": "David Senra",
+      "title": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro",
+      "published": "2026-12-09",
+      "duration": "1h 03m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-problem-solver-for-elon-musk-jay-z-tom-brady-alex-spiro/id1836497887?i=1000806527808&uo=4",
+      "page": "https://www.davidsenra.com/episode/alex-spiro",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3b/06/0f/3b060f60-da4d-9ffa-3263-4f55a9080c3d/mza_4034788644412656328.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=1mpBtSr36JE"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/formula-1",
+      "why": "With F1's season just finished and today's news full of penalty hearings and livery reveals, Acquired's deep dive on the sport's business is a good companion listen.",
+      "show": "Acquired",
+      "title": "Formula 1: The History and Business",
+      "published": "2026-03-02",
+      "duration": "4h 19m",
+      "apple": "https://podcasts.apple.com/us/podcast/formula-1-the-history-and-business/id1050462261?i=1000752750417&uo=4",
+      "page": "https://www.acquired.fm/episodes/formula-1",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/16/1f/f6/161ff697-59f0-9ae9-7e56-7cbaa435dae0/mza_5880707699337898631.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Wallpapers From the Incredible Roman Space Telescope Images",
+    "url": "https://kottke.org/26/12/wallpapers-from-the-incredible-roman-space-telescope-images",
+    "tldr": "NASA's newly operational Nancy Grace Roman Space Telescope returned its first images this month, and Kottke made a set of wallpapers from them worth grabbing.",
+    "source": "Kottke",
+    "published": "2026-12-09T16:48:00.000Z",
+    "image": "http://kottke.org/images/posts/01/editor-1796833906-8bd5019a.jpg"
+  }
+}
