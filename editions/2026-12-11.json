@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-11",
+  "front": [
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "tldr": "DeepMind's AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species, giving researchers a new tool to study cellular communication.",
+      "source": "Google DeepMind",
+      "published": "2026-12-10T13:59:25.000Z",
+      "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
+    },
+    {
+      "title": "Apple, apps, iOS, and the agentic AI threat",
+      "url": "https://sixcolors.com/post/2026/12/apple-apps-ios-and-the-agentic-ai-threat",
+      "tldr": "Six Colors responds to the stir around Mark Gurman's newsletter on Apple rethinking iOS for agentic AI, after its original headline, \"Apple needs to kill iOS,\" was softened.",
+      "source": "Six Colors",
+      "published": "2026-12-10T23:37:37.000Z",
+      "image": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/12/meta-muse-6c.jpeg?ssl=1&w=1380&quality=90"
+    },
+    {
+      "title": "Enjoy the Celtics' push for their first-ever NBA Cup",
+      "url": "https://www.celticsblog.com/celtics-analysis/151913/enjoy-the-celtics-push-for-their-first-ever-nba-cup",
+      "tldr": "The Celtics beat the Atlanta Hawks to reach the NBA Cup final, avenging an earlier loss and continuing a Cup run that already included their first knockout win in franchise history.",
+      "source": "CelticsBlog",
+      "published": "2026-12-10T12:00:00.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2308926533.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+          "tldr": "DeepMind has shared new research on transcription built to stay accurate on real-world audio, extending its speech AI work.",
+          "source": "Google DeepMind",
+          "published": "2026-12-10T17:06:40.000Z",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+        },
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "tldr": "OpenAI and Ligo Biosciences built CryoAnalysisBench, a 100-task benchmark for cryo-EM structures, on which GPT-6.2 Astra matched expert-level results on some of the simpler cases.",
+          "source": "OpenAI",
+          "published": "2026-12-10T08:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+          "tldr": "Chrome can now apply saved Gemini \"skills\" automatically, and users can chat with Gemini to build a new skill and attach reference files to it.",
+          "source": "TechCrunch",
+          "published": "2026-12-10T18:49:39.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800"
+        },
+        {
+          "title": "New updates to SynthID Detector",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+          "tldr": "Google has updated SynthID Detector to check C2PA content credentials too, and launched a new Verify AI API for checking whether content was AI-made.",
+          "source": "Google",
+          "published": "2026-12-10T17:00:00.000Z",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Discord Rolling Out Rebuilt App With Faster Performance",
+          "url": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app",
+          "tldr": "Discord has launched early access to Project Phoenix, a ground-up rebuild of its app in Rust, promising faster performance and lower memory use.",
+          "source": "MacRumors",
+          "published": "2026-12-10T21:44:52.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/discord-phoenix.jpg"
+        },
+        {
+          "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
+          "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds",
+          "tldr": "A developer has built a social media app for the Playdate handheld that lets you scroll Bluesky and Mastodon feeds using its hand crank.",
+          "source": "Engadget",
+          "published": "2026-12-10T21:23:25.000Z",
+          "image": "https://www.engadget.com/img/gallery/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/l-intro-1796937505.jpg"
+        },
+        {
+          "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
+          "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks",
+          "tldr": "Kodak is reviving microfilm as a cyberattack defence, arguing that documents locked away on film in cold storage can't be reached by AI-powered hackers.",
+          "source": "Engadget",
+          "published": "2026-12-10T18:40:18.000Z",
+          "image": "https://www.engadget.com/img/gallery/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/l-intro-1796927527.jpg"
+        },
+        {
+          "title": "YouTube made a dedicated hub for free audiobooks and book content",
+          "url": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content",
+          "tldr": "YouTube has launched a dedicated hub for free audiobooks and book content, part of its continued investment in the BookTube community.",
+          "source": "Engadget",
+          "published": "2026-12-10T18:28:52.000Z",
+          "image": "https://www.engadget.com/img/gallery/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/l-intro-1796926842.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple Commissions Miniature Winter Village Inspired by Apple TV Shows",
+          "url": "https://www.macrumors.com/2026/12/10/apple-miniature-winter-village",
+          "tldr": "Apple commissioned David Miniatures Studios to build a tiny winter village packed with details from 30 Apple TV shows and films, on display at Apple The Grove in Los Angeles.",
+          "source": "MacRumors",
+          "published": "2026-12-10T22:02:52.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/apple-mini-winter-village-5.jpg"
+        },
+        {
+          "title": "iPhone Duo Hits 1 Million Folds and Still Works",
+          "url": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds",
+          "tldr": "CNET's month-long livestream stress test of the iPhone Duo's hinge passed one million folds today, with the machine still folding the foldable iPhone without failure.",
+          "source": "MacRumors",
+          "published": "2026-12-10T21:16:53.000Z",
+          "image": "https://images.macrumors.com/t/3gVkkZa6iu4DUibOwH7QU2RtMac=/2500x/article-new/2026/11/iphone-duo-cyber-monday.jpeg"
+        },
+        {
+          "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
+          "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features",
+          "tldr": "Apple's HomeView 27.3 update lets the home hub run Anthropic's Claude and OpenAI's ChatGPT, alongside new soundscapes and a fix for its door lock feature.",
+          "source": "MacRumors",
+          "published": "2026-12-10T18:54:41.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/HomeView-27.3-AI-Apps-Feature.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Ben Whishaw Joins Zendaya in Alex Garland's New Sci-Fi Movie for A24",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066",
+          "tldr": "Ben Whishaw and Emma D'Arcy are joining Zendaya in Alex Garland's untitled sci-fi feature for A24, which is aiming to start production next year.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-10T19:05:37.000Z",
+          "image": ""
+        },
+        {
+          "title": "'Digger': Transforming Tom Cruise Into an Oil Tycoon Using Forehead and Cheek Pieces, False Teeth and a Silicone Belly",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/transforming-tom-cruise-prosthetic-digger-1236773408",
+          "tldr": "Makeup artist Kazu Hiro used forehead and cheek prosthetics, false teeth and a silicone belly to transform Tom Cruise for 'Digger,' adapting as director Alejandro G. Iñárritu's vision evolved.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-10T18:50:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "Caleb Deschanel on DP-ing 'Wildwood,' Iconic Shots From 'The Right Stuff' and 'The Natural,' and Getting Drugged on 'Titanic'",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/caleb-deschanel-wildwood-the-natural-drugged-fired-titanic-1236772698",
+          "tldr": "Cinematographer Caleb Deschanel discussed shooting 'Wildwood' and his iconic work on 'The Right Stuff' and 'The Natural' in a talk with film students at Chapman University.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-10T20:57:39.000Z",
+          "image": ""
+        },
+        {
+          "title": "Alejandro González Iñárritu To Receive Inaugural Spirit Of Independence Award",
+          "url": "https://deadline.com/2026/12/alejandro-gonzalez-inarritu-spirit-of-independence-award-1237247064",
+          "tldr": "Five-time Oscar winner Alejandro González Iñárritu will receive the inaugural Spirit of Independence Award, a new honour from Film Independent's Indie Spirits ceremony.",
+          "source": "Deadline",
+          "published": "2026-12-10T20:47:50.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/Alejandro-G.-Inarritu.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Could Celtics avoid playing against Victor Wembanyama in NBA Cup championship?",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/10/boston-celtics-nba-cup-san-antonio-spurs-victor-wembanyama-injury-update",
+          "tldr": "The Spurs go into the NBA Cup championship against the Celtics with an extensive injury report, raising doubts over whether Victor Wembanyama will play.",
+          "source": "Boston.com",
+          "published": "2026-12-11T00:34:54.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Celtics_Spurs_Basketball_27734-6b1b3fdfaad2f-850x638.jpg"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Brad Stevens is heading home to Hinkle Fieldhouse",
+          "url": "https://www.celticsblog.com/celtics-features-profiles/151916/brad-stevens-is-heading-home-to-hinkle-fieldhouse",
+          "tldr": "Brad Stevens returns to Hinkle Fieldhouse, the 98-year-old Indianapolis gym that means an awful lot to him, a venue with a century of basketball history behind it.",
+          "source": "CelticsBlog",
+          "published": "2026-12-10T11:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-1240695135.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Tom Brady jokes about Tommy DeVito leading Patriots on unexpected Super Bowl run",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/10/tom-brady-new-england-patriots-tommy-devito-nfl-football-drake-maye-injury",
+          "tldr": "Tom Brady joked that a backup quarterback taking over and leading a team to the Super Bowl would be far-fetched, needling comparisons between Tommy DeVito's hot streak and his own career path.",
+          "source": "Boston.com",
+          "published": "2026-12-11T02:32:15.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Rams_Ravens_Football_99650-1-6b1b5c40f2099-850x638.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Gianpiero Lambiase on what he will miss most about \"relentless\" Max Verstappen",
+          "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491",
+          "tldr": "After eleven seasons, four consecutive drivers' titles and 75 grand prix wins together, Max Verstappen's race engineer Gianpiero Lambiase reflects on what he will miss most now their partnership has ended.",
+          "source": "Motorsport.com",
+          "published": "2026-12-10T19:00:02.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing-a10881491-b707-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "FIA WMSC approves F1's return to V8s in 2030",
+          "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992",
+          "tldr": "The FIA's World Motor Sport Council has formally ratified Formula 1's return to V8 engines from 2030, with the 100kW overtake mode set to remain part of the format.",
+          "source": "Autosport",
+          "published": "2026-12-10T12:09:56.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2GzGaxE0/s6/a-huge-fia-flag-flies-on-the-g-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Aston Martin confirms Wheatley as new F1 team principal",
+          "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051",
+          "tldr": "Aston Martin has officially confirmed Jonathan Wheatley as its new F1 team principal from January, a move Autosport first reported back in March.",
+          "source": "Autosport",
+          "published": "2026-12-10T16:31:49.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox select Christian Reubeck, Jack Choate in minor league Rule 5 Draft",
+          "url": "https://www.overthemonster.com/red-sox-analysis/112145/red-sox-select-christian-reubeck-jack-choate-in-minor-league-rule-5-draft",
+          "tldr": "The Red Sox picked Christian Reubeck and Jack Choate in the minor league phase of the Rule 5 Draft, day three of the site's \"Pitchmas\" countdown.",
+          "source": "Over the Monster",
+          "published": "2026-12-10T12:50:25.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/12/gettyimages-2219726511.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/time-to-product-market-fit",
+    "why": "Case studies on how Cameo, DoorDash, Uber, Faire and Hipcamp actually found product-market fit, useful grounding for his own side projects.",
+    "title": "How long it takes to find Product-Market Fit",
+    "subtitle": "Stories from Cameo, DoorDash, Uber, Faire, Hipcamp, and more",
+    "published": "2021-06-01",
+    "words": 2003,
+    "image": "https://substackcdn.com/image/fetch/$s_!xRJ6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F0105c78f-8ab0-482d-8a0d-b8b066c1b44c_2400x4674.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/430-how-to-write-ads-that-sell/id1141877104?i=1000785306106&uo=4",
+      "why": "David Senra on how to write ads that sell, straight into Damian's lane as a product marketer.",
+      "show": "Founders",
+      "title": "#430 How to Write Ads That Sell",
+      "published": "2026-08-23",
+      "duration": "1h 04m",
+      "apple": "https://podcasts.apple.com/us/podcast/430-how-to-write-ads-that-sell/id1141877104?i=1000785306106&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/ari-emanuel",
+      "why": "Ari Emanuel on building WME and TKO through relentless dealmaking, a good companion to today's Hollywood stories.",
+      "show": "David Senra",
+      "title": "Channeling Rage, Rolling Calls & Building an Entertainment Empire | Ari Emanuel, WME & TKO",
+      "published": "2026-10-07",
+      "duration": "1h 24m",
+      "apple": "https://podcasts.apple.com/us/podcast/channeling-rage-rolling-calls-building-an/id1836497887?i=1000793617594&uo=4",
+      "page": "https://www.davidsenra.com/episode/ari-emanuel",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/14/ad/5214adeb-243b-99ee-e4b8-02dc71b83fa5/mza_14154378253608877425.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=QeolP6gwSb4"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/disney-the-renaissance-and-the-empire",
+      "why": "Acquired's deep dive on Disney's Renaissance era and empire-building, right in Damian's wheelhouse.",
+      "show": "Acquired",
+      "title": "Disney: The Renaissance and the Empire",
+      "published": "2026-08-10",
+      "duration": "4h 33m",
+      "apple": "https://podcasts.apple.com/us/podcast/disney-the-renaissance-and-the-empire/id1050462261?i=1000781367915&uo=4",
+      "page": "https://www.acquired.fm/episodes/disney-the-renaissance-and-the-empire",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/47/b2/98/47b298fb-43e6-0472-a780-ea357b41f8d0/mza_16422622195578935624.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=01QR2tmxSD4"
+    }
+  ],
+  "finally": {
+    "title": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
+    "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens",
+    "tldr": "The Guggenheim Abu Dhabi, Frank Gehry's last major museum, opens to the public tomorrow on Saadiyat Island after years of anticipation.",
+    "source": "Dezeen",
+    "published": "2026-12-10T16:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-sq_dezeen_2364_col_0-1024x1024.jpg"
+  }
+}
