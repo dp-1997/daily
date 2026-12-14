@@ -1,5 +1,18 @@
 [
  {
+  "show": "David Senra",
+  "title": "The Case for AI Optimism | DHH & Tobi Lütke",
+  "url": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+  "page": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+  "apple": "https://podcasts.apple.com/us/podcast/the-case-for-ai-optimism-dhh-tobi-l%C3%BCtke/id1836497887?i=1000807240629&uo=4",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/55/3b/5b/553b5b62-2fd8-f641-07d3-6d10cd8a1a74/mza_11452484668194958344.jpg/600x600bb.jpg",
+  "guid": "9e23d5f8-f6b7-11f1-ae88-bb699cc55a0e",
+  "date": "2026-12-13",
+  "duration": "1h 30m",
+  "summary": "David Heinemeier Hansson (DHH) has spent 20 years on Ruby on Rails and runs 37signals, a company of about 60 people. Tobi Lütke runs Shopify, with 7,000. In a studio with race cars flying around them, they retell how Web 2.0 rose from the rubble of the dot-com crash, and why they believe AI is…",
+  "youtube": "https://www.youtube.com/watch?v=AabK-NTWK5s"
+ },
+ {
   "show": "Founders",
   "title": "#441 The Mind of Warren Buffett",
   "url": "https://podcasts.apple.com/us/podcast/441-the-mind-of-warren-buffett/id1141877104?i=1000806667403&uo=4",
@@ -57,7 +70,7 @@
   "url": "https://www.davidsenra.com/episode/noah-shinn",
   "page": "https://www.davidsenra.com/episode/noah-shinn",
   "apple": "https://podcasts.apple.com/us/podcast/the-%2410b-ai-assistant-challenging-meta-openai-and/id1836497887?i=1000805221996&uo=4",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ea/86/5f/ea865fa7-3fc4-012a-74fa-dad579c04062/mza_5947892593465527170.jpg/600x600bb.jpg",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/69/a6/79/69a679b8-df45-7988-1f8d-59d2d41151f0/mza_9709593639692142978.jpg/600x600bb.jpg",
   "guid": "bca9d09c-ee09-11f1-9b08-db00c02f68fa",
   "date": "2026-12-02",
   "duration": "60m",
@@ -161,7 +174,7 @@
   "url": "https://www.davidsenra.com/episode/nikesh-arora",
   "page": "https://www.davidsenra.com/episode/nikesh-arora",
   "apple": "https://podcasts.apple.com/us/podcast/how-to-win-deals-grow-a-%24250b-business-nikesh-arora/id1836497887?i=1000800536977&uo=4",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/54/60/4a54604a-d9ef-9e27-c24f-eb430d5955a4/mza_10179425682080314154.jpg/600x600bb.jpg",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/33/10/fa/3310faa8-6c08-4171-938c-bcdcc24747b9/mza_301584774763741550.jpg/600x600bb.jpg",
   "guid": "587662e2-db31-11f1-8cd6-3facc639c1fa",
   "date": "2026-11-08",
   "duration": "1h 02m",
@@ -447,7 +460,7 @@
   "url": "https://davidsenra.com/episode/luca-ferrari",
   "page": "https://davidsenra.com/episode/luca-ferrari",
   "apple": "https://podcasts.apple.com/us/podcast/luca-ferrari-on-building-bending-spoons-extreme-ownership/id1836497887?i=1000789287660&uo=4",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/61/52/6d6152f4-19d7-46ea-032b-ac81c01be6ed/mza_10680068299434896450.jpg/600x600bb.jpg",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2e/ec/c4/2eecc4ad-1599-5350-552d-0f6a4bfd2bd5/mza_11838348099784998034.jpg/600x600bb.jpg",
   "guid": "2fca5144-af14-11f1-a7e2-dfa14381c3c1",
   "date": "2026-09-13",
   "duration": "2h 01m",
@@ -646,7 +659,7 @@
   "summary": "Micky Malka is the founder of Ribbit Capital and helped create Node, which he describes as the first digital art studio designed for digital artists. He calls himself “an entrepreneur at heart and an investor by design”—a deliberately broad description that allows him to resist labels, which is…",
   "apple": "https://podcasts.apple.com/us/podcast/lessons-from-backing-the-best-founders-in-fintech/id1836497887?i=1000779512444&uo=4",
   "page": "https://www.davidsenra.com/episode/micky-malka",
-  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/da/52/0c/da520caf-2b6b-d8e5-3409-3f737ae4e0a8/mza_9704543643084554427.jpg/600x600bb.jpg",
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5f/a6/e6/5fa6e64e-80b6-3e4b-bcb1-9c8427bb9f05/mza_18364635786963742778.jpg/600x600bb.jpg",
   "youtube": "https://www.youtube.com/watch?v=CjLhd1WZwTE"
  },
  {

@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-14",
+  "front": [
+    {
+      "title": "Joe Carnahan used AI to help him write Bad Boys 5 in less than a month",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761",
+      "tldr": "Director Joe Carnahan used Claude as a research assistant to write the Bad Boys 5 script in under a month, while acknowledging the danger AI poses to writing jobs.",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-14T02:40:44.000Z",
+      "image": ""
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "tldr": "OpenAI's GPT-6.3 Astra, generally available for about 48 hours, is proving unusually capable at generating 2D and 3D video and models, Simon Willison reports.",
+      "source": "Simon Willison",
+      "published": "2026-12-13T22:16:51.000Z",
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+    },
+    {
+      "title": "Jayson Tatum's huge second half leads Celtics past Nets",
+      "url": "https://www.boston.com/sports/boston-celtics/2026/12/13/jayson-tatums-huge-second-half-leads-celtics-in-win-over-nets-8-takeaways",
+      "tldr": "Jayson Tatum scored 36 points with six rebounds and 11 assists as the Celtics beat the Brooklyn Nets 115-105 on Sunday.",
+      "source": "Boston.com",
+      "published": "2026-12-14T00:12:51.000Z",
+      "image": "https://www.boston.com/wp-content/uploads/2026/12/Celtics-6b1f31d10b642-850x638.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "shot-scraper video, to help agents make videos of their work",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+          "tldr": "Simon Willison added a video command to his shot-scraper tool so AI coding agents can record screen captures of what they built, part of his Datasette Advent series.",
+          "source": "Simon Willison",
+          "published": "2026-12-13T23:45:15.000Z",
+          "image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg"
+        },
+        {
+          "title": "Claude users' biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+          "tldr": "Anthropic surveyed 490,074 Claude and Claude Code users on how AI has changed their lives, and found safety was their top request from the company.",
+          "source": "TechCrunch",
+          "published": "2026-12-13T19:33:17.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+        },
+        {
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+          "tldr": "Researchers have identified an unusual defence against AI-powered cyberattacks: video games such as Tetris, according to a new study.",
+          "source": "TechCrunch",
+          "published": "2026-12-13T15:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "The quiet DC outfit that helped crack open Megaspeed",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+          "tldr": "A 60-person Washington group run like a startup helped expose the Megaspeed chip-smuggling case, and says the problem is bigger than widely appreciated.",
+          "source": "TechCrunch",
+          "published": "2026-12-13T18:46:34.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903"
+        },
+        {
+          "title": "Rivian's big autonomy bet is starting to pay off",
+          "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off",
+          "tldr": "TechCrunch's Mobility newsletter reports that Rivian's investment in autonomous-driving technology is starting to pay off.",
+          "source": "TechCrunch",
+          "published": "2026-12-13T17:05:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-korosec-2.jpg?resize=1200,900"
+        },
+        {
+          "title": "How to turn any smartphone into a pocket-sized thermal camera",
+          "url": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera",
+          "tldr": "A plug-in infrared sensor can turn a phone into a thermal camera, since phones cannot sense heat on their own. Engadget explains what these add-ons cost and do well.",
+          "source": "Engadget",
+          "published": "2026-12-14T00:30:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg"
+        },
+        {
+          "title": "What personal computers looked like in the '80s vs. today",
+          "url": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today",
+          "tldr": "Engadget compares how personal computer pricing, power and design have changed since the 1980s, charting decades of shifts in home computing.",
+          "source": "Engadget",
+          "published": "2026-12-14T01:00:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/what-personal-computers-looked-like-in-the-80s-vs-today/l-intro-1796406510.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "It's an Apple TV screen saver that makes noise, Charlie Brown",
+          "url": "https://sixcolors.com/post/2026/12/its-an-apple-tv-screen-saver-that-makes-noise-charlie-brown",
+          "tldr": "The tvOS 27.3 release candidate adds sound to the Apple TV's Snoopy screen saver, a small surprise Six Colors spotted after installing the update.",
+          "source": "Six Colors",
+          "published": "2026-12-13T21:46:02.000Z",
+          "image": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/12/apple-tv-audio-config-6c.png?ssl=1&w=1380&quality=90"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Denis Villeneuve reveals the 'most important decision' he'll make for his Bond movie",
+          "url": "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288",
+          "tldr": "Denis Villeneuve, who directed Dune and Blade Runner 2049, says one decision will matter most as he takes on his first James Bond film.",
+          "source": "Deadline",
+          "published": "2026-12-14T03:06:30.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/11/denis-villeneuve-dune-part-three.jpg"
+        },
+        {
+          "title": "Jesse Eisenberg's The Debut scores the best limited opening of 2026",
+          "url": "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119",
+          "tldr": "Jesse Eisenberg's A24 film The Debut opened to $539,000 across five New York and LA screens, the best per-screen average of 2026 so far.",
+          "source": "Deadline",
+          "published": "2026-12-13T17:24:17.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/11/Debut-on-set.jpg"
+        },
+        {
+          "title": "Universal becomes first studio to cross $2B at 2026 domestic box office",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592",
+          "tldr": "Universal passed $2 billion at the domestic box office this year, helped by The Odyssey, The Super Mario Galaxy Movie and Obsession, only its second time hitting the mark.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-13T16:00:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "Zero A.D.: The Birth of Christ beats Hunger Games with $14 million debut",
+          "url": "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381",
+          "tldr": "Angel Studios' biblical drama Zero A.D. opened to $14 million across 3,400 US theatres, narrowly beating Hunger Games: Sunrise on the Reaping for the weekend's top spot.",
+          "source": "Variety",
+          "published": "2026-12-13T15:57:55.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/MCDZEAD_EC016.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "CelticsBlog writers' collaboration leads to book publication: The Banner Years",
+          "url": "https://www.celticsblog.com/boston-celtics-history/152023/celticsblog-writers-collaboration-leads-to-book-publication-the-banner-years",
+          "tldr": "Two CelticsBlog writers have published a book, The Banner Years, drawing on the Celtics' history as the NBA's most successful franchise over 80 years.",
+          "source": "CelticsBlog",
+          "published": "2026-12-13T11:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/Kindle-cover-cropped.jpg?quality=90&strip=all&crop=0,0,100,98.040802583913"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Paul George happy to be part of Celtics' NBA Cup title win",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/13/celtics-2026-nba-cup-paul-george",
+          "tldr": "Paul George, in his 17th season still chasing a first championship, says winning the NBA Cup with Boston was his first real team title.",
+          "source": "Boston.com",
+          "published": "2026-12-13T12:29:47.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/AFJQ7QCTWTPQX244A4E3KFMHTE-6b1df3aebfc15-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Tommy DeVito's status for Chiefs game reportedly 'in doubt' due to injury",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/13/tommy-devito-injury-update-ribs-chiefs-kansas-city-new-england-patriots",
+          "tldr": "Quarterback Tommy DeVito, who was sacked three times and hit ten times against the Vikings, is in doubt for New England's game against the Chiefs.",
+          "source": "Boston.com",
+          "published": "2026-12-13T22:38:15.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Vikings_Patriots_Football_983_8-6b1f13bee45f2-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots NFL playoff picture 2026: where New England stands after Week 14",
+          "url": "https://www.patspulpit.com/new-england-patriots-nfl-playoffs/147213/afc-east-standings-nfl-playoff-picture-week-14",
+          "tldr": "New England will be outside the AFC playoff picture once Week 14 finishes, after results elsewhere went against them.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-14T00:12:27.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2309402471.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "'This is just the beginning': Antonelli collects F1 title trophy",
+          "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
+          "tldr": "Kimi Antonelli and Mercedes collected their world championship trophies at the FIA Awards in Shanghai, completing Antonelli's title-winning season.",
+          "source": "Formula1.com",
+          "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/FIA_Awards_2026/2309504004.webp"
+        },
+        {
+          "tag": "F1",
+          "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579",
+          "tldr": "McLaren's Lando Norris swapped helmets with Mercedes' Kimi Antonelli, who succeeded him as F1 world champion this year, and shared the exchange on Instagram.",
+          "source": "Motorsport.com",
+          "published": "2026-12-13T11:45:02.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0rVxWAy0/s6/lando-norris-mclaren-andrea-ki-a10882579-b706-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "The story behind F1's world championship trophy",
+          "url": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573",
+          "tldr": "Autosport traces the history and craft behind Formula 1's world championship trophy, the symbol every driver and team ultimately races for.",
+          "source": "Autosport",
+          "published": "2026-12-13T16:00:03.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Dec. 13: a splashy day in offseason history",
+          "url": "https://www.mlb.com/redsox/news/clemens-manny-a-rod-all-signed-december-13-c211095854",
+          "tldr": "MLB.com's look back at 13 December in Red Sox history notes it's the day Roger Clemens, Manny Ramirez and Alex Rodriguez were each signed, in different years.",
+          "source": "MLB.com",
+          "published": "2026-12-13T15:10:00.000Z",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/v1797175814/mlb/kmb2a4qr5kvrdowkq3ua.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-ai-will-impact-product-management",
+    "why": "A look at how AI is reshaping product management, worth revisiting as AI keeps turning up inside the day's biggest product and film stories too.",
+    "title": "How AI will impact product management",
+    "subtitle": "Which skills will be affected or replaced, and which will become even more valuable",
+    "published": "2024-04-09",
+    "words": 2717,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4787c26c-955b-4b20-8880-984081b34aa8_2318x4738.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/426-how-obsession-built-christopher-nolan/id1141877104?i=1000778364358&uo=4",
+      "why": "A fitting pairing with today's Villeneuve-directing-Bond story: how obsession and craft built one of the great working directors' careers.",
+      "show": "Founders",
+      "title": "#426 How Obsession Built Christopher Nolan",
+      "published": "2026-07-26",
+      "duration": "51m",
+      "apple": "https://podcasts.apple.com/us/podcast/426-how-obsession-built-christopher-nolan/id1141877104?i=1000778364358&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+      "why": "DHH and Shopify's Tobi Lutke debate AI optimism and retell how Web 2.0 rose from the dot-com crash, timely as AI keeps reshaping product work.",
+      "show": "David Senra",
+      "title": "The Case for AI Optimism | DHH & Tobi Lütke",
+      "published": "2026-12-13",
+      "duration": "1h 30m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-case-for-ai-optimism-dhh-tobi-l%C3%BCtke/id1836497887?i=1000807240629&uo=4",
+      "page": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/55/3b/5b/553b5b62-2fd8-f641-07d3-6d10cd8a1a74/mza_11452484668194958344.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=AabK-NTWK5s"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/ferrari",
+      "why": "A deep dive on Ferrari's business, a natural companion to today's F1 trophy and title stories.",
+      "show": "Acquired",
+      "title": "Ferrari",
+      "published": "2026-04-13",
+      "duration": "3h 52m",
+      "apple": "https://podcasts.apple.com/us/podcast/ferrari/id1050462261?i=1000761027849&uo=4",
+      "page": "https://www.acquired.fm/episodes/ferrari",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/15/7a/34/157a34e3-d93a-c379-71a9-5ea867627df1/mza_11606811380157897165.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "To the New Yorkers who help lift my kid's stroller onto the subway",
+    "url": "https://kottke.org/26/12/0050154-i-almost-cry-every-time",
+    "tldr": "A New York parent thanks the strangers who help lift their child's stroller onto the subway platform every day, a small kindness that nearly moves them to tears.",
+    "source": "Kottke",
+    "published": "2026-12-13T23:22:29.000Z",
+    "image": "https://kottke.org/images/unfurls/thumb-50154-4e1bb8d7.jpg"
+  }
+}
