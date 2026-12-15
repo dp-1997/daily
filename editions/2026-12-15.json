@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-15",
+  "front": [
+    {
+      "title": "OpenAI launches Skydive, a mode for real-time Mac control in ChatGPT",
+      "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control",
+      "tldr": "OpenAI launched Skydive, a ChatGPT Mac app mode that watches a live video feed of your screen while you talk or type, then acts on your screen in real time. It joins Anthropic's and Google's computer-use agents in a race to make software operate itself.",
+      "source": "MacRumors",
+      "published": "2026-12-15T00:29:59.000Z",
+      "image": "https://images.macrumors.com/t/83VH04lCXBccFe8nSwqNseUkOBo=/1600x/article-new/2026/12/openai-skydive.jpg"
+    },
+    {
+      "title": "Apple releases 27.3 updates with a new Health app and more, but no Siri Recap",
+      "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap",
+      "tldr": "Apple released iOS, iPadOS and macOS 27.3 today after more than a month of beta testing, bringing a redesigned Health app and numerous upgrades for the foldable iPhone Duo. Siri Recap, the AI feature many expected, has not shipped with this update.",
+      "source": "Six Colors",
+      "published": "2026-12-14T18:49:49.000Z",
+      "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png"
+    },
+    {
+      "title": "Vasseur resigns as Ferrari F1 team principal",
+      "url": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695",
+      "tldr": "Fred Vasseur has resigned as Ferrari's Formula 1 team principal, with immediate effect, after four years leading the team. Ferrari said on Monday that it had accepted his resignation, and the team now begins its search for a replacement.",
+      "source": "Autosport",
+      "published": "2026-12-14T09:26:22.000Z",
+      "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+          "tldr": "Perplexity has raised a new round that values the search and answer engine at $35bn, with Nvidia among the investors. The deal reflects its shift from consumer search toward enterprise AI customers.",
+          "source": "TechCrunch",
+          "published": "2026-12-14T20:41:52.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024"
+        },
+        {
+          "title": "Google's new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+          "tldr": "Google has rolled out a new Gemini agent to users in the US, Canada, Australia and South Korea, aiming to compete with rivals Muse and Instinct in the crowded race for consumer AI agents.",
+          "source": "TechCrunch",
+          "published": "2026-12-14T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672"
+        },
+        {
+          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+          "tldr": "Startup Kara has raised $8.2m to cool AI chips using lab-grown diamonds. The industry says chip cooling has become one of its most stubborn and expensive bottlenecks.",
+          "source": "TechCrunch",
+          "published": "2026-12-14T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "tldr": "At CodeRabbit, designer Isabella Wang uses OpenAI's Codex to take her own designs from a first pull request through to production, including an animation customers love. A small sign of design and engineering roles blurring under AI tools.",
+          "source": "OpenAI",
+          "published": "2026-12-14T00:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways",
+          "tldr": "Kodiak AI is running a driverless lorry on a public highway in Texas without a safety operator aboard, hauling goods daily for Ikea. It marks a real step from robotaxi pilots to commercial freight running itself.",
+          "source": "TechCrunch",
+          "published": "2026-12-14T23:13:28.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675"
+        },
+        {
+          "title": "Disney+ will soon include TikTok videos from fans and creators",
+          "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators",
+          "tldr": "Disney+ will start showing TikTok videos from fans and creators, beginning with clips about Avengers: Doomsday. Selected creators will also join Disney's Creator Ambassador Program, folding fan culture directly into the streaming app.",
+          "source": "TechCrunch",
+          "published": "2026-12-14T18:17:53.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/TikTok-on-Disney-Header.png?resize=1200,675"
+        },
+        {
+          "title": "This iPhone app re-creates the iPod, and turns the Duo into an iTunes library",
+          "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library",
+          "tldr": "PodTunes recreates four classic iPod designs on the iPhone and uses the foldable Duo's second screen to turn its music library into a desktop-style iTunes interface. A small, nostalgic piece of craft built for one specific device.",
+          "source": "TechCrunch",
+          "published": "2026-12-14T16:21:38.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods-3840x2160-1.png?resize=1200,675"
+        },
+        {
+          "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+          "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents",
+          "tldr": "The UK's competition regulator has told Meta to open WhatsApp to third-party AI agents, and is investigating whether blocking them broke the law. An early test of how far platforms must open up to outside AI agents.",
+          "source": "Engadget",
+          "published": "2026-12-15T02:44:35.000Z",
+          "image": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg"
+        },
+        {
+          "title": "Claude can build widgets for iOS and Android devices",
+          "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices",
+          "tldr": "Claude can now build custom Home Screen widgets for iOS and Android from a plain-language request. The feature is in beta, and how much you can use it depends on your plan's usage limits.",
+          "source": "Engadget",
+          "published": "2026-12-14T21:21:53.000Z",
+          "image": "https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "There are now more than half a million iPhone Duo-ready apps",
+          "url": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps",
+          "tldr": "Apple says more than 500,000 apps are now optimised for the foldable iPhone Duo, a milestone the company highlighted as adoption of the format grows.",
+          "source": "9to5Mac",
+          "published": "2026-12-15T02:30:15.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-home-screen-us.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills",
+          "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant",
+          "tldr": "Apple's Xcode 27.3 update adds support for GitHub Copilot alongside its built-in coding assistant, plus new capabilities for AI coding agents. It is Apple's latest step in opening its developer tools to outside AI tools.",
+          "source": "9to5Mac",
+          "published": "2026-12-14T21:02:11.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600"
+        },
+        {
+          "title": "Safari in iOS 27.3 can tell websites not to sell your data",
+          "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control",
+          "tldr": "iOS, iPadOS, macOS and visionOS 27.3 add a Global Privacy Control option to Safari. Switched on, it tells every website you visit not to sell or share your data.",
+          "source": "MacRumors",
+          "published": "2026-12-14T22:50:55.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/global-privacy-control.jpg"
+        },
+        {
+          "title": "Apple adds App Replacement option that could help EU browser makers",
+          "url": "https://www.macrumors.com/2026/12/14/apple-app-replacement-feature",
+          "tldr": "iOS 27.2 and iPadOS 27.2 add an App Replacement option that lets developers move existing users to a new app with the same purpose and function, which could help EU browser makers replace an old app without losing users.",
+          "source": "MacRumors",
+          "published": "2026-12-14T23:33:26.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/05/Apple-Developer-Feature-Redux.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Idris Elba's thriller 'Bola' gets a February release from Apple Original Films",
+          "url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213",
+          "tldr": "Idris Elba directs and stars in the psychological thriller Bola, alongside Wunmi Mosaku and Charlie Cox. The Apple Original Films release makes its global theatrical launch on 26 February 2027.",
+          "source": "Variety",
+          "published": "2026-12-14T21:30:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/Bola_Feature_01277F.jpeg"
+        },
+        {
+          "title": "Even before 'The Iron Giant' and 'The Incredibles,' Brad Bird dreamed of making 'Ray Gunn'",
+          "url": "https://www.indiewire.com/features/interviews/brad-bird-making-ray-gunn-before-iron-giant-the-incredibles-netflix-1235236208",
+          "tldr": "Before The Iron Giant and The Incredibles, Brad Bird expected his retro-futurist detective noir Ray Gunn to be his first feature. Almost thirty years on, the two-time Oscar winner is finally making it.",
+          "source": "IndieWire",
+          "published": "2026-12-14T19:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDRAGU_ZX018.jpg?w=650"
+        },
+        {
+          "title": "How 'Project Hail Mary' found Rocky's 'sonic soul'",
+          "url": "https://www.indiewire.com/features/craft/project-hail-mary-sound-craft-roundtables-1235236516",
+          "tldr": "Sound designer Erik Aadahl told IndieWire's Craft Roundtables how he used music, not words, to build the voice of Rocky, one of 2026's most talked-about characters in Project Hail Mary.",
+          "source": "IndieWire",
+          "published": "2026-12-15T02:30:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7509.jpg?w=650"
+        },
+        {
+          "title": "Netflix's box office test run still has a lot to prove in its commitment to theatres",
+          "url": "https://www.indiewire.com/news/box-office/netflix-box-office-test-run-analysis-la-bola-negra-1235235622",
+          "tldr": "Netflix's experiment with theatrical releases has had mixed results this year: La Bola Negra and Cliff Booth performed solidly at the box office, while Ink and The Mosquito Bowl fell short.",
+          "source": "IndieWire",
+          "published": "2026-12-14T21:45:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/09/INK_05484_R.jpg?w=650"
+        },
+        {
+          "title": "Gore Verbinski to direct 'The Saint' reboot at Paramount",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/gore-verbinski-to-direct-the-saint-reboot-paramount-1236776130",
+          "tldr": "Gore Verbinski will direct a new version of The Saint for Paramount, based on the classic novels about a debonair gentleman crook, with Patrick Aison writing the script.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-14T18:49:04.000Z",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics steamroll Wizards, 134-103",
+          "url": "https://www.celticsblog.com/celtics-scores-results/152375/celtics-steamroll-wizards-134-103",
+          "tldr": "The Celtics returned home and routed the Washington Wizards 134-103 at TD Garden, the first of seven straight home games running to 28 December.",
+          "source": "CelticsBlog",
+          "published": "2026-12-15T03:03:47.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2309342463.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Five straight, a 'banner,' and a gutsy battle in Brooklyn: Celtics are rolling",
+          "url": "https://www.celticsblog.com/boston-celtics-news/152279/five-straight-a-banner-and-a-gutsy-battle-in-brooklyn-celtics-are-rolling",
+          "tldr": "The Celtics beat the Spurs for the NBA Cup, then won again in Brooklyn less than 48 hours later without Paul George, Neemias Queta and Payton Pritchard, stretching their winning run to five straight.",
+          "source": "CelticsBlog",
+          "published": "2026-12-14T11:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30584681513660216.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "AJ Dybantsa on making TD Garden debut against Celtics he once loved",
+          "url": "https://www.celticsblog.com/celtics-features-profiles/152369/aj-dybantsa-on-making-td-garden-debut-against-celtics-he-once-loved",
+          "tldr": "Wizards rookie AJ Dybantsa drew the largest press gathering for an opposing team's shootaround at TD Garden in recent memory, ahead of his debut there against a Celtics team he once supported.",
+          "source": "CelticsBlog",
+          "published": "2026-12-14T21:17:46.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2306510930.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots release Christian Barmore, promote Eric Gregory to the 53-man roster",
+          "url": "https://www.patriots.com/news/patriots-sign-dt-eric-gregory-to-the-53-man-roster-from-the-practice-squad-release-dt-christian-barmore-sign-dt-tommy-akingbesote-to-the-practice-squad",
+          "tldr": "The Patriots released defensive tackle Christian Barmore and promoted Eric Gregory from the practice squad to the 53-man roster, also adding Tommy Akingbesote to the practice squad.",
+          "source": "Patriots.com",
+          "published": "2026-12-14T21:00:00.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/gnatzcpqynoo5s2umeal.png"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots' first-round pick Caleb Lomu set to miss time with knee injury",
+          "url": "https://www.boston.com/sports/morning-sports-update/2026/12/14/patriots-first-round-pick-reportedly-set-to-miss-time-with-knee-injury",
+          "tldr": "Patriots first-round pick Caleb Lomu, an offensive lineman, could miss the rest of the season with a knee injury suffered against the Vikings.",
+          "source": "Boston.com",
+          "published": "2026-12-14T15:43:33.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Caleb-Lomu-Patriots_Dolphins_Football_25417-6b2009af93374-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Tommy DeVito brushes aside concerns about missing Chiefs game due to injury",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/14/new-england-patriots-tommy-devito-injury-update-kansas-city-chiefs-rib",
+          "tldr": "Patriots quarterback Tommy DeVito played down injury concerns ahead of this week's game at Arrowhead Stadium against the Chiefs, saying he will be ready to go for his first start there.",
+          "source": "Boston.com",
+          "published": "2026-12-15T02:21:42.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Vikings_Patriots_Football_983_8-1-6b20917a97d7a-850x638.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen reveals F1 retirement mindset after Marc Marquez's shock MotoGP exit",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822",
+          "tldr": "Four-time champion Max Verstappen says he does not yet know how he will eventually retire from Formula 1, but believes he will recognise the right moment when it comes.",
+          "source": "Motorsport.com",
+          "published": "2026-12-14T16:59:12.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2y7Aq7y6/s6/max-verstappen-red-bull-racing-a10882822-b707-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "'I was told I'd be an F1 driver' - Dunne's wild path to F2 title",
+          "url": "https://www.the-race.com/formula-1/i-was-told-id-be-an-f1-driver-dunnes-wild-path-to-f2-title",
+          "tldr": "Alex Dunne, Formula 2's newest champion, has had Formula 1's door open and close in front of him more than most on his way to the title.",
+          "source": "The Race",
+          "published": "2026-12-14T08:39:29.000Z",
+          "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1460341_HiRes.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Antonelli's record-breaking F1 campaign in numbers",
+          "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685",
+          "tldr": "Kimi Antonelli broke several age records in his rookie Formula 1 season, including youngest pole-sitter, beating Sebastian Vettel's 2008 mark by nearly two years.",
+          "source": "Autosport",
+          "published": "2026-12-14T08:11:25.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox sign free agent former All-Star reliever Alexis Diaz",
+          "url": "https://www.overthemonster.com/red-sox-roster/112294/red-sox-sign-free-agent-former-all-star-reliever-alexis-diaz",
+          "tldr": "The Red Sox have signed free agent reliever Alexis Diaz, a 2023 All-Star and the younger brother of Dodgers closer Edwin Diaz.",
+          "source": "Over the Monster",
+          "published": "2026-12-14T17:00:00.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/12/gettyimages-2212815625.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "MLB's proposed 42-day postseason schedule raises some serious questions",
+          "url": "https://www.overthemonster.com/mlb-news/112255/mlbs-proposed-42-day-postseason-schedule-raises-some-serious-questions",
+          "tldr": "MLB has proposed cutting the regular season to 154 games and expanding the Division Series to a best-of-seven, a plan the players' union has already rejected.",
+          "source": "Over the Monster",
+          "published": "2026-12-14T12:59:33.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/12/gettyimages-2307764294.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-to-get-your-marketing-team-to",
+    "why": "GACCS, Todd Jackson's framework for aligning marketing, product and sales, is worth revisiting on a day Apple and OpenAI both shipped launches that needed every team pulling together.",
+    "title": "How to get your marketing team to drive more impact",
+    "subtitle": "GACCS: A framework for aligning your marketing, product, and sales teams",
+    "published": "2022-09-27",
+    "words": 2754,
+    "image": "https://substackcdn.com/image/fetch/h_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6409bef2-c40e-433c-a7b4-2d7aa1bead87_1447x1323.png",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/436-ari-emanuels-autobiography/id1141877104?i=1000793225392&uo=4",
+      "why": "Emanuel built WME and Endeavor into an entertainment empire through storytelling and relationships, good listening on a day full of Hollywood premiere and deal news.",
+      "show": "Founders",
+      "title": "#436 Ari Emanuel's Autobiography",
+      "published": "2026-10-05",
+      "duration": "1h 10m",
+      "apple": "https://podcasts.apple.com/us/podcast/436-ari-emanuels-autobiography/id1141877104?i=1000793225392&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/vlad-tenev",
+      "why": "Tenev on surviving the GameStop crisis and the $500m phone call that nearly ended Robinhood, timely on a day Ferrari's team principal walked away under pressure of his own.",
+      "show": "David Senra",
+      "title": "Building Robinhood, Surviving GameStop & A $500 Million Phone Call | Vlad Tenev",
+      "published": "2026-11-11",
+      "duration": "1h 11m",
+      "apple": "https://podcasts.apple.com/us/podcast/building-robinhood-surviving-gamestop-a-%24500/id1836497887?i=1000801172887&uo=4",
+      "page": "https://www.davidsenra.com/episode/vlad-tenev",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/26/22/75/2622755a-1795-afdf-0481-03af59f20002/mza_8783717451831162092.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=cU9uOHRWDmE"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/the-nfl",
+      "why": "Four hours on the league Damian's Patriots play in, for a week the team is nursing injuries and eyeing the Chiefs.",
+      "show": "Acquired",
+      "title": "The NFL",
+      "published": "2026-01-27",
+      "duration": "4h 08m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-nfl/id1050462261?i=1000746788889&uo=4",
+      "page": "https://www.acquired.fm/episodes/the-nfl",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ad/b1/9e/adb19ea5-b6b7-e42a-1f97-db9c336bb519/mza_16418780272218086998.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "In an era of digital abundance and AI, 'Analog' follows photographers returning to film",
+    "url": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary",
+    "tldr": "A new documentary, Analog, follows photographers who are returning to film in an age of digital abundance and AI. For director Henry Thong, shooting film is 'an attempt to reconnect with a slower, more intentional way of life.'",
+    "source": "Colossal",
+    "published": "2026-12-14T22:48:00.000Z",
+    "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/analog-1.jpg"
+  }
+}
