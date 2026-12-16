@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-16",
+  "front": [
+    {
+      "title": "'There's no end in sight for iPhone,' Apple CEO tells Dezeen in exclusive interview",
+      "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview",
+      "tldr": "On his first London trip since succeeding Tim Cook, John Ternus told Dezeen at the new Apple Music Hall that the iPhone still has plenty of room to grow, pushing back on any sense the device has peaked.",
+      "source": "Dezeen",
+      "published": "2026-12-15T11:00:00.000Z",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/john-ternus-apple-ceo-interview_dezeen_2364_col_1-1024x1024.jpg"
+    },
+    {
+      "title": "iPhone Duo review: An unusual fit",
+      "url": "https://sixcolors.com/post/2026/12/iphone-duo-review-an-unusual-fit",
+      "tldr": "Six Colors' review calls Apple's dual-screen iPhone Duo an unusual fit, weighing it against the smartphone era's long-standing preference for big, single screens.",
+      "source": "Six Colors",
+      "published": "2026-12-15T16:00:00.000Z",
+      "image": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/12/iphone-duo-marin-6c.jpeg?ssl=1&w=1380&quality=90"
+    },
+    {
+      "title": "Oscar Shortlists Reveal Contenders' Strengths and Weaknesses as 'The Odyssey' Dominates with 7 Mentions",
+      "url": "https://www.indiewire.com/awards/consider-this/2027-oscar-shortlists-the-odyssey-dominates-7-mentions-1235236616",
+      "tldr": "The newly released Oscar shortlists put Christopher Nolan's The Odyssey ahead of every other film with seven mentions, while You Can See Everything makes the documentary list and Germany's Everytime misses the international cut.",
+      "source": "IndieWire",
+      "published": "2026-12-15T20:18:10.000Z",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDODYS_UV008.jpg?w=650"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+          "tldr": "Google DeepMind says Gemini 4 and Antigravity are speeding up work across quantum physics, protein biology and scientific simulation, with researchers using the models to test ideas faster than by hand.",
+          "source": "Google DeepMind",
+          "published": "2026-12-15T17:53:30.000Z",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png"
+        },
+        {
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+          "tldr": "DeepMind's latest Lyria model moves from generating full tracks to co-producing with musicians, letting them shape and edit AI-made music rather than simply prompting for a finished song.",
+          "source": "Google DeepMind",
+          "published": "2026-12-15T18:01:30.000Z",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
+        },
+        {
+          "title": "A more helpful creative agent in Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "tldr": "Google Flow's agent enters experimental preview for AI Ultra subscribers, turning a written brief into a finished multi-shot video inside one workspace rather than separate generation and editing steps.",
+          "source": "Google",
+          "published": "2026-12-15T18:00:00.000Z",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"
+        },
+        {
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+          "tldr": "Simon Willison tried Fly's new Sprites 2.0 sandboxes to run code safely inside his Datasette Agent project, part of his daily December series building in public.",
+          "source": "Simon Willison",
+          "published": "2026-12-15T23:54:07.000Z",
+          "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+          "tldr": "Anthropic's Claude app can now build custom Home Screen widgets on iOS and Android from a plain-English description, no coding required.",
+          "source": "TechCrunch",
+          "published": "2026-12-15T12:24:20.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024"
+        },
+        {
+          "title": "Apple expands the App Store's business model by letting devs offer group subscriptions",
+          "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
+          "tldr": "Apple is letting developers sell group subscriptions through the App Store, a new purchase type the company hopes will grow revenue beyond individual subscribers.",
+          "source": "TechCrunch",
+          "published": "2026-12-15T16:07:47.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722"
+        },
+        {
+          "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu",
+          "tldr": "The EU's 27 members voted to approve Tesla's advanced driver-assistance system for sale across the bloc, a step Musk needs toward unlocking his $1 trillion pay package.",
+          "source": "TechCrunch",
+          "published": "2026-12-15T17:25:56.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/04/GettyImages-1387689268.jpg?resize=1200,800"
+        },
+        {
+          "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+          "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027",
+          "tldr": "LG will show off its next-generation Micro RGB display technology at CES 2027, built around a 116-inch screen aimed at peak colour performance.",
+          "source": "Engadget",
+          "published": "2026-12-16T01:00:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/l-intro-1797379065.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple Music introduces Selfie Sing",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing",
+          "tldr": "Apple Music's new Selfie Sing feature lets users perform along to selected tracks, record the moment on camera and share it with friends.",
+          "source": "Apple Newsroom",
+          "published": "2026-12-15T14:59:07.243Z",
+          "image": "https://www.apple.com/newsroom/images/2026/12/apple-music-introduces-selfie-sing/tile/Apple-Music-Selfie-Sing-lp.jpg.og.jpg?202612151844"
+        },
+        {
+          "title": "Health, Siri AI, and Safari Lead Apple's 27.3 Updates",
+          "url": "https://www.macstories.net/news/health-siri-ai-and-safari-lead-apples-27-3-updates",
+          "tldr": "Apple's 27.3 software update brings changes across Health, Siri AI and Safari, MacStories' rundown of what made the cut in this release, and what didn't.",
+          "source": "MacStories",
+          "published": "2026-12-15T14:00:37.000Z",
+          "image": "https://cdn.macstories.net/images/uploads/2026/12/15/safari-and-health-iphone-duo-1797340737125-024d8a59a9.png"
+        },
+        {
+          "title": "A Closer Look at Claude's Personal Widgets for iOS",
+          "url": "https://www.macstories.net/ios/a-closer-look-at-claudes-personal-widgets-for-ios",
+          "tldr": "MacStories tests Claude's new personal widgets for iOS, built as HTML views wrapped for the Home Screen, the same trick the app already uses for its Mac apps.",
+          "source": "MacStories",
+          "published": "2026-12-15T17:15:49.000Z",
+          "image": "https://cdn.macstories.net/images/uploads/2026/12/15/shortcut-upload-1797353311531-099f2234f6.png"
+        },
+        {
+          "title": "Apple begins Mac mini final assembly in Houston",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston",
+          "tldr": "Apple has started final assembly of the Mac mini at its Houston facility, with the first US-built units reaching customers next week.",
+          "source": "Apple Newsroom",
+          "published": "2026-12-15T12:00:05.709Z",
+          "image": "https://www.apple.com/newsroom/images/2026/12/apple-begins-mac-mini-final-assembly-in-houston/tile/Apple-Mac-mini-hero-lp.jpg.og.jpg?202612151844"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "'Avengers: Doomsday' Review: Robert Downey Jr's New Masked Villain Steals Marvel's All-Star Fan Service Epic",
+          "url": "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071",
+          "tldr": "Reviews are mixed for the Russo brothers' MCU team-up, out Friday, though several single out Robert Downey Jr's turn as Doctor Doom; Rotten Tomatoes scores trail past Avengers instalments.",
+          "source": "Deadline",
+          "published": "2026-12-15T23:00:14.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/09/avengers-doomsday-marvel-russo-brothers.jpg"
+        },
+        {
+          "title": "Oscars 2027: Rwanda, Philippines Earn First-Ever International Feature Shortlist Spots",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/oscars-2027-first-international-feature-shortlist-rwanda-1236774838",
+          "tldr": "The Academy's international feature shortlist narrowed from 104 submissions to 15, with Rwanda and the Philippines earning their first-ever places on the list.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-15T19:54:10.000Z",
+          "image": ""
+        },
+        {
+          "title": "'Hook' Turns 35: A Lost Boys Oral History on the Tumultuous Making of Steven Spielberg's Classic Film",
+          "url": "https://www.indiewire.com/features/interviews/steven-spielberg-hook-turns-35-lost-boys-oral-history-1235236553",
+          "tldr": "Thirty-five years on, the cast of Spielberg's Hook recall a chaotic shoot, working with Robin Williams and Dustin Hoffman, and the film's unlikely second life.",
+          "source": "IndieWire",
+          "published": "2026-12-15T21:02:20.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/07/MSDHOOK_TR011.jpg?w=650"
+        },
+        {
+          "title": "'Wild Horse Nine': Martin McDonagh and Mikkel Nielsen on Editing Film's Climactic Ending",
+          "url": "https://variety.com/2026/artisans/news/wild-horse-nine-martin-mcdonagh-mikkel-nielsen-editing-end-1236975426",
+          "tldr": "Director Martin McDonagh and editor Mikkel Nielsen discuss how they cut the climactic ending of Wild Horse Nine, their dark comedy set around the 1973 Chilean coup.",
+          "source": "Variety",
+          "published": "2026-12-15T21:01:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/WHN-03439_V1-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "The Celtics have a secret weapon, and he's only getting better",
+          "url": "https://www.celticsblog.com/boston-celtics-news/152408/baylor-scheierman-celtics-wizards",
+          "tldr": "Baylor Scheierman finished Monday's 134-103 win over the Wizards with 25 points and 14 rebounds, the latest sign the 26-year-old wing has become Boston's breakout performer this season.",
+          "source": "CelticsBlog",
+          "published": "2026-12-15T15:52:07.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2309742942.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Celtics injury report reveals team could be without two key players vs. Wizards",
+          "url": "https://www.celticsblog.com/boston-celtics-news/152513/celtics-wizards-injury-report-derrick-white-payton-pritchard",
+          "tldr": "Derrick White is doubtful for Wednesday's rematch with Washington, the second game in as many nights, as the 18-8 Celtics manage load through a congested schedule.",
+          "source": "CelticsBlog",
+          "published": "2026-12-15T20:16:09.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2252294591.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Mike Vrabel addresses difficult decision to move on from Christian Barmore",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/147436/mike-vrabel-addresses-difficult-decision-to-move-on-from-christian-barmore",
+          "tldr": "Patriots coach Mike Vrabel called the decision to release defensive tackle Christian Barmore, who played 43% of New England's defensive snaps this season, a difficult one.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-15T18:24:34.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/reuters-tagreuters.com2025newsml_MT1USATODAY27546184951811220.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "A.J. Brown's regular season is over after TreVeyon Henderson takes Patriots' final IR return spot",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/15/new-england-patriots-injury-update-a-j-brown-ir-injured-reserve-treveyon-henderson",
+          "tldr": "A.J. Brown's first season in New England ends after just four games and no touchdowns, with TreVeyon Henderson taking the Patriots' last injured-reserve return spot instead.",
+          "source": "Boston.com",
+          "published": "2026-12-15T21:27:06.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/2ZSFH5TJROX2LSAMB37QDJIYJM-1-6b21a27e05ef5-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Game Preview: Patriots at Chiefs | NFL Week 15",
+          "url": "https://www.patriots.com/news/game-preview-patriots-at-chiefs-nfl-week-15",
+          "tldr": "The Patriots travel to Arrowhead Stadium to face the Chiefs on Monday 21 December at 8:15pm ET, their next test in a season already reshaped by injuries.",
+          "source": "Patriots.com",
+          "published": "2026-12-15T15:21:00.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/n6sm6adv3nkoquqnz14g.png"
+        },
+        {
+          "tag": "F1",
+          "title": "Lewis Hamilton, Charles Leclerc react to Fred Vasseur's Ferrari F1 exit",
+          "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986",
+          "tldr": "Lewis Hamilton thanked Fred Vasseur for shaping his Ferrari chapter after the team principal's sudden resignation, with Charles Leclerc also responding to the departure.",
+          "source": "Motorsport.com",
+          "published": "2026-12-15T16:57:11.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+          "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944",
+          "tldr": "Despite Vasseur's exit, pundit Martin Brundle says Hamilton alone controls whether his Ferrari deal extends into 2028, leaving his future at the team unaffected by the upheaval.",
+          "source": "Motorsport.com",
+          "published": "2026-12-16T00:30:16.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Red Bull confirm departure of Lambiase as new structure announced",
+          "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+          "tldr": "Red Bull confirmed Gianpiero Lambiase's exit after years as Max Verstappen's race engineer, unveiling a new racing structure as he prepares to join McLaren as chief racing officer.",
+          "source": "Formula1.com",
+          "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia___Practice/2298164615.webp"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox acquire Danny Serretti to complete Johan Oviedo trade with Diamondbacks",
+          "url": "https://www.overthemonster.com/red-sox-roster/112340/red-sox-acquire-danny-serretti-to-complete-johan-oviedo-trade-with-diamondbacks",
+          "tldr": "Boston has completed its Johan Oviedo trade with Arizona, adding infield prospect Danny Serretti from North Jersey to the organisation as the player to be named later.",
+          "source": "Over the Monster",
+          "published": "2026-12-15T17:44:04.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/12/gettyimages-2270442208.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox reportedly sign former All-Star closer to minor league deal",
+          "url": "https://www.boston.com/sports/boston-red-sox/2026/12/14/boston-red-sox-alexis-diaz-closer-minor-league-contract-craig-breslow",
+          "tldr": "The Red Sox have reportedly signed Alexis Diaz, a 2023 All-Star closer with the Reds, to a minor league contract as Boston adds bullpen depth.",
+          "source": "Boston.com",
+          "published": "2026-12-15T00:11:39.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/s3___bgmp-arc_arc-feeds_generic-photos_to-arc_CHIN021126Spring-Training-Day-2-Pitchers_SPT1-1-6b207e7862dcf-850x638.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/the-magic-loop",
+    "why": "With Ferrari's Fred Vasseur gone and Apple's John Ternus settling into the top job, a reminder that career momentum is built deliberately: Lenny's framework for compounding growth at work.",
+    "title": "The Magic Loop",
+    "subtitle": "A framework for rapid career growth",
+    "published": "2023-09-19",
+    "words": 5029,
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/d8bba9a2-f8dc-4945-90a8-bb429aa6b333_1456x970.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/437-the-tycoons-carnegie-rockefeller-gould-morgan/id1141877104?i=1000796222878&uo=4",
+      "why": "With leadership upheaval at Ferrari and Apple both making news today, a look back at how the original robber barons built and defended their empires.",
+      "show": "Founders",
+      "title": "#437 The Tycoons: Carnegie, Rockefeller, Gould & Morgan",
+      "published": "2026-10-13",
+      "duration": "54m",
+      "apple": "https://podcasts.apple.com/us/podcast/437-the-tycoons-carnegie-rockefeller-gould-morgan/id1141877104?i=1000796222878&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/ben-wilson",
+      "why": "A fitting pairing for Apple's CEO settling into the job: this episode's study of Napoleon, Joan of Arc and Steve Jobs is about what makes a leader worth following.",
+      "show": "David Senra",
+      "title": "Lessons from Napoleon, Steve Jobs, Joan of Arc & Other Leaders | Ben Wilson",
+      "published": "2026-10-14",
+      "duration": "1h 11m",
+      "apple": "https://podcasts.apple.com/us/podcast/lessons-from-napoleon-steve-jobs-joan-of-arc-other/id1836497887?i=1000796270200&uo=4",
+      "page": "https://www.davidsenra.com/episode/ben-wilson",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/05/8d/38058dad-2cf7-5bb0-db72-0cd824bf9421/mza_15879069794120001383.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=Js7Wf3Lj96A"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/google-the-ai-company",
+      "why": "Today's stories on Gemini 4 helping scientists and Lyria 4's music generation make this deep dive into how Google became an AI company the natural listen.",
+      "show": "Acquired",
+      "title": "Google Part III: The AI Company",
+      "published": "2025-10-06",
+      "duration": "3h 56m",
+      "apple": "https://podcasts.apple.com/us/podcast/google-part-iii-the-ai-company/id1050462261?i=1000730326283&uo=4",
+      "page": "https://www.acquired.fm/episodes/google-the-ai-company",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/d4/eb/77d4eb2e-a30c-44f5-2cca-383d10a86df8/mza_1526797956128173393.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Zim&Zou Illuminate a Snowy Christmas Village Made Entirely of Paper",
+    "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture",
+    "tldr": "French studio Zim&Zou built a snow-covered miniature village entirely from paper for a stop-motion animation, swapping digital shortcuts for handmade craft and lamplit detail.",
+    "source": "Colossal",
+    "published": "2026-12-15T19:00:00.000Z",
+    "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-3.jpg"
+  }
+}
