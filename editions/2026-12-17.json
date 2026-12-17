@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-17",
+  "front": [
+    {
+      "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
+      "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal",
+      "tldr": "Apple and Micron signed an $8.5 billion deal for US-made memory bound for Apple's future 5G modems, with Micron manufacturing LPDDR5X domestically. It extends their long-standing partnership and Apple's push for US-made chips.",
+      "source": "MacRumors",
+      "published": "2026-12-16T14:43:44.000Z",
+      "image": "https://images.macrumors.com/article-new/2021/03/Apple-5G-Modem-Feature-16x9.jpg"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "tldr": "Google released Titanium, its first frontier AI model built specifically for cybersecurity, which it says has already helped researchers find zero-day vulnerabilities in critical systems. It marks a new category of dedicated security-focused models.",
+      "source": "TechCrunch",
+      "published": "2026-12-16T22:01:11.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
+    },
+    {
+      "title": "Ferrari reveals name and launch date for 2027 F1 car",
+      "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299",
+      "tldr": "Ferrari has named its 2027 car the SF-27, continuing this year's naming convention, with the launch set for 17 February in Maranello. It is the team's first official news since Fred Vasseur's shock resignation.",
+      "source": "Motorsport.com",
+      "published": "2026-12-16T17:01:03.000Z",
+      "image": "https://cdn-1.motorsport.com/images/amp/0mXyZq56/s6/lewis-hamilton-ferrari.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "tldr": "DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1, aimed at more natural, real-time voice conversations with its AI. The duplex design lets the model listen and respond at once rather than taking turns.",
+          "source": "Google DeepMind",
+          "published": "2026-12-16T20:03:38.000Z",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+        },
+        {
+          "title": "Gemini agent is widely rolling out in 4 countries for free",
+          "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout",
+          "tldr": "Google's Gemini agent, announced earlier this week, is now widely available for free in Australia, Canada, South Korea and the US. The rollout extends agentic features to all users, not just subscribers.",
+          "source": "9to5Mac",
+          "published": "2026-12-17T03:34:28.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Allison Johnson on What It's Like Using ChatGPT's Skydive",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "tldr": "The Verge's Allison Johnson tried OpenAI's Skydive, a voice-control mode that sits between a chatbot and pure voice commands. She found it responds to intent rather than literal instructions, a small but telling shift in voice interface design.",
+          "source": "Daring Fireball",
+          "published": "2026-12-16T23:46:41.000Z",
+          "image": ""
+        },
+        {
+          "title": "Muse can now create and edit longer videos",
+          "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos",
+          "tldr": "Meta's Muse AI agent can now generate and edit longer videos, alongside upgraded image tools. It expands what the assistant can produce directly inside Meta's apps.",
+          "source": "Engadget",
+          "published": "2026-12-17T00:09:42.000Z",
+          "image": "https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg"
+        },
+        {
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+          "tldr": "Cyera, which helps companies monitor and approve AI agent behaviour, raised $1 billion and is now valued at $20 billion. The round shows how much enterprises are paying to keep agentic AI in check.",
+          "source": "TechCrunch",
+          "published": "2026-12-16T19:13:34.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+          "tldr": "Tesla has applied for a driverless testing permit in California, the second step in a lengthy process toward a commercial robotaxi service there. It is an early but concrete move into a major new market.",
+          "source": "TechCrunch",
+          "published": "2026-12-16T22:30:49.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801"
+        },
+        {
+          "title": "Amazon's Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+          "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer",
+          "tldr": "Amazon's new $499.99 Echo Show 16 combines shared calendars and tasks with conversational AI, smart home controls and streaming. It is now shipping as the company's biggest smart display yet.",
+          "source": "TechCrunch",
+          "published": "2026-12-16T15:43:42.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Echo-Show-16-Device-Hero-1080x1080-1.png?w=1080"
+        },
+        {
+          "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+          "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder",
+          "tldr": "Camp Snap's new CS-8 Mini camcorder brings back the charm of retro home videos in a pocket-sized device. It is a small bet that low-fi footage still beats a phone clip.",
+          "source": "TechCrunch",
+          "published": "2026-12-16T20:22:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/CSMini_Studio-4-1.jpg?w=1200"
+        },
+        {
+          "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+          "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch",
+          "tldr": "Adobe added a toggle to switch off generative AI features in Photoshop and Lightroom, after users said it was hard to tell which tools used AI. The option is coming to Illustrator, InDesign, Premiere and After Effects too.",
+          "source": "Engadget",
+          "published": "2026-12-16T17:10:53.000Z",
+          "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg"
+        },
+        {
+          "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+          "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google",
+          "tldr": "Geothermal startup Fervo Energy secured a $4.8 billion DOE loan to expand a power plant it is building for Google, which could eventually reach 1 gigawatt of capacity. It is a large bet on geothermal as AI's power demands grow.",
+          "source": "TechCrunch",
+          "published": "2026-12-16T17:17:57.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/12/fervo-geothermal-site-at-night.jpg?resize=1200,675"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
+          "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead",
+          "tldr": "Most Apple Stores in the US no longer let shoppers buy a Vision Pro for in-store pickup, according to a Bloomberg report, which suggests the future of the $3,699 headset is in jeopardy.",
+          "source": "MacRumors",
+          "published": "2026-12-16T18:49:55.000Z",
+          "image": "https://images.macrumors.com/article-new/2023/11/Apple-WWCD23-Vision-Pro-EyeSight-230605.jpg"
+        },
+        {
+          "title": "Apple Home Collection: All LG Accessories Now Available",
+          "url": "https://www.macrumors.com/2026/12/16/apple-home-collection-all-lg-products-available",
+          "tldr": "All of LG's smart home accessories in the Apple Home Collection are now available to buy, after a gradual rollout over the past month. It rounds out Apple's push into connected-home hardware.",
+          "source": "MacRumors",
+          "published": "2026-12-16T14:57:30.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/10/apple-home-collection-feature2.jpg"
+        },
+        {
+          "title": "Where is CarPlay Ultra?",
+          "url": "https://www.macrumors.com/2026/12/16/where-is-carplay-ultra",
+          "tldr": "Apple first previewed CarPlay Ultra in 2022 and launched it in May 2025, but heading into 2027 it remains limited to a handful of car brands. Wider adoption has been slower than expected.",
+          "source": "MacRumors",
+          "published": "2026-12-16T15:28:30.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/02/Aston-Martin-CarPlay-Ultra-Screen.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Inside the First Feature Shot with Ray-Ban Meta Glasses, Which Have More in Common with Film Cameras Than You'd Think",
+          "url": "https://www.indiewire.com/features/interviews/first-date-new-york-meta-glasses-trailer-1235229617",
+          "tldr": "Director Andrew Wonder shot \"First Date New York,\" starring Elsie Fisher and Max Isaacs, entirely on Ray-Ban Meta glasses, the first feature made that way. The format has more in common with traditional film cameras than expected.",
+          "source": "IndieWire",
+          "published": "2026-12-16T18:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/FDNY_-4.jpeg?w=650"
+        },
+        {
+          "title": "How 'Behemoth!' Used Sound Design to Make Its Audiences Lean Forward",
+          "url": "https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298",
+          "tldr": "Behemoth!'s sound team reversed the usual post-production order, building music into the edit early, ADR supervisor Margit Pfeiffer told IndieWire's Craft Roundtables. The approach was designed to make audiences physically lean in.",
+          "source": "IndieWire",
+          "published": "2026-12-17T02:15:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7458.jpg?w=650"
+        },
+        {
+          "title": "How 'I Play Rocky' Recreates Rocky's Apartment and Iconic Jacket, and Peter Farrelly on Why the Ending Was His Biggest Challenge",
+          "url": "https://variety.com/2026/artisans/features/i-play-rocky-recreated-rocky-peter-farrelly-1236977089",
+          "tldr": "With almost no surviving footage of the original 1977 \"Rocky,\" the department heads on \"I Play Rocky\" had to recreate Rocky's apartment and jacket largely from memory and research. Director Peter Farrelly called the ending his biggest challenge.",
+          "source": "Variety",
+          "published": "2026-12-16T23:26:10.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/i-play-rocky-IPR-08784_RC1_rgb.jpg"
+        },
+        {
+          "title": "Focus Features Boards Aneesh Chaganty's 'Citizen' Heist Film",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/focus-features-aneesh-chaganty-citizen-film-1236778566",
+          "tldr": "Focus Features has boarded \"Citizen,\" a heist film from \"Searching\" director Aneesh Chaganty, produced by Ryan and Zinzi Coogler's Proximity Media and Search Party Pictures. It continues the team's run of tightly built indie thrillers.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-16T18:42:49.000Z",
+          "image": ""
+        },
+        {
+          "title": "Frederick Wiseman's Complete Filmography to Be Streamed on Criterion Channel",
+          "url": "https://www.indiewire.com/news/general-news/frederick-wiseman-complete-works-distributed-janus-films-1235230945",
+          "tldr": "Frederick Wiseman's documentaries, from 1967's \"Titicut Follies\" to 2007's \"State Legislature,\" have been restored in 4K by Zipporah Films and will stream on the Criterion Channel. It is the first time his full body of work has been available in one place.",
+          "source": "IndieWire",
+          "published": "2026-12-16T18:19:58.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2025/01/PBDFRWI_EC003_cbf0a7.jpg?w=650"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Shorthanded Celtics eke out win over Wiz 119-114",
+          "url": "https://www.celticsblog.com/celtics-scores-results/152560/shorthanded-celtics-eke-out-win-over-wiz-119-114",
+          "tldr": "The Celtics beat the Washington Wizards 119-114 while missing Derrick White, Payton Pritchard and most of Paul George's night, extending their strong form through December.",
+          "source": "CelticsBlog",
+          "published": "2026-12-17T03:00:05.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2309580063.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Joe Mazzulla gives Paul George injury update after Celtics win",
+          "url": "https://www.celticsblog.com/boston-celtics-news/152599/paul-george-injury-update-celtics-wizards",
+          "tldr": "Paul George was already in the starting lineup when he was pulled with left knee stiffness shortly before tip-off against the Wizards. Coach Joe Mazzulla gave an update on his status after Boston's win.",
+          "source": "CelticsBlog",
+          "published": "2026-12-17T03:52:52.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2309326134.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Derrick White is finding his shot, and the Celtics are finding their rhythm",
+          "url": "https://www.celticsblog.com/celtics-analysis/152495/derrick-white-is-finding-his-shot-and-the-celtics-are-finding-their-rhythm",
+          "tldr": "After a quiet stretch, Derrick White's shooting has picked up alongside Boston's wider defensive and offensive rhythm. CelticsBlog credits his two-way play as central to the team's recent run.",
+          "source": "CelticsBlog",
+          "published": "2026-12-16T14:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2309347590.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "A healthier Drake Maye will start traveling with Patriots over final stretch of regular season",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/16/new-england-patriots-nfl-football-drake-maye-injury-update-devito-sideline-vrabel",
+          "tldr": "Drake Maye will begin travelling with and cheering on the Patriots for their final regular-season games as he continues recovering from a fractured fibula suffered in Germany. Coach Mike Vrabel said he will be on the sideline in Kansas City.",
+          "source": "Boston.com",
+          "published": "2026-12-16T22:58:12.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Packers_Patriots_Football_51496-1-6b230e9896dc0-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "What TreVeyon Henderson return, Christian Barmore waiver claim mean for the Patriots",
+          "url": "https://www.patspulpit.com/new-england-patriots-analysis/147490/treveyon-henderson-return-injured-reserve-christian-barmore-waiver-claim-impact",
+          "tldr": "New England activated TreVeyon Henderson from injured reserve and lost defensive tackle Christian Barmore on waivers to the Texans in the same stretch. Pats Pulpit weighs what each move means heading into the playoff push.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-16T11:00:00.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2300480242.jpg?quality=90&strip=all&crop=0.25049743652344,5.8504393135049,99.749502563477,94.149560686495"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots Chairman and CEO Robert Kraft Inducted into Sports Broadcasting Hall of Fame",
+          "url": "https://www.patriots.com/news/patriots-chairman-and-ceo-robert-kraft-inducted-into-sports-broadcasting-hall-of-fame",
+          "tldr": "Robert Kraft was inducted into the Sports Broadcasting Hall of Fame as part of its 2026 class, recognising his role in transforming NFL television and media rights. It is a career honour away from the field for the Patriots' owner.",
+          "source": "Patriots.com",
+          "published": "2026-12-17T03:32:08.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/uhqwcwtcmvhzdqsquz13.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
+          "url": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320",
+          "tldr": "Interim boss Benedetto Vigna outlined what Ferrari is looking for in a permanent team principal to replace Fred Vasseur, who resigned on Monday. He said the team needs leadership over star names.",
+          "source": "Motorsport.com",
+          "published": "2026-12-16T17:07:40.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061",
+          "tldr": "Lando Norris expects Mercedes to keep its title-winning form into the 2027 season, while saying he has good confidence in McLaren's ability to match them. It sets up an early storyline for next year before testing begins.",
+          "source": "Motorsport.com",
+          "published": "2026-12-16T15:00:04.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Spotlight: Formula 2 champion Dunne gets full-time IndyCar drive with Coyne",
+          "url": "https://www.racefans.net/2026/12/16/spotlight-formula-2-champion-dunne-gets-full-time-indycar-drive-with-coyne",
+          "tldr": "This year's Formula 2 champion, Dunne, has signed a full-time IndyCar seat with Coyne for 2027. It is a notable move for a young driver choosing IndyCar over a route into F1.",
+          "source": "RaceFans",
+          "published": "2026-12-16T15:22:03.000Z",
+          "image": "https://www.racefans.net/wp-content/uploads/2025/10/2025-09-04_111918.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Alex Cora talks Red Sox firing, his future, and his relationship with Craig Breslow",
+          "url": "https://www.boston.com/sports/boston-red-sox/2026/12/16/alex-cora-boston-red-sox-mlb-baseball-craig-breslow-section-10",
+          "tldr": "Former Red Sox manager Alex Cora reflected on being fired, including fans chanting to \"sell the team\" during a blowout loss, and on his relationship with president Craig Breslow. He also discussed his future in the game.",
+          "source": "Boston.com",
+          "published": "2026-12-16T20:25:29.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Red_Sox_Orioles_Baseball_722_5-6b22eafe11008-850x638.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Pullovers, polyester and pennants: Boston's bold '70s look",
+          "url": "https://www.mlb.com/redsox/news/red-sox-1970s-pullover-uniforms-history",
+          "tldr": "MLB.com revisits the Red Sox's distinctive 1970s pullover uniforms, part of the era's broader shift away from traditional button-up jerseys. It is a fond look back at one of the franchise's bolder style choices.",
+          "source": "MLB.com",
+          "published": "2026-12-16T19:30:00.000Z",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/z0whtjepo01jtxeropxt.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/growth-inflections",
+    "why": "Case studies of the growth unlocks behind Figma, Airbnb, DoorDash and others, the same company-deep-dive habit that makes Acquired worth listening to.",
+    "title": "Growth inflections",
+    "subtitle": "Stories behind growth unlocks for Figma, Facebook, Airbnb, YouTube, Tinder, DoorDash, and others",
+    "published": "2023-02-14",
+    "words": 4344,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8caac5aa-d8dc-4c06-a730-a4ee4f515fcf_2318x1159.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/421-jony-ive/id1141877104?i=1000772060625&uo=4",
+      "why": "Apple's day is about supply deals and a struggling Vision Pro, so a look back at the designer behind decades of Apple's taste and craft feels timely.",
+      "show": "Founders",
+      "title": "#421 Jony Ive",
+      "published": "2026-06-10",
+      "duration": "53m",
+      "apple": "https://podcasts.apple.com/us/podcast/421-jony-ive/id1141877104?i=1000772060625&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/karim-atiyeh",
+      "why": "New this week, and Ramp's own $3 billion raise is in today's AI section, so it is a timely look at the people behind the business.",
+      "show": "David Senra",
+      "title": "Why Ambition & High Pain Tolerance Are Critical | Karim Atiyeh, Ramp",
+      "published": "2026-12-16",
+      "duration": "1h 14m",
+      "apple": "https://podcasts.apple.com/us/podcast/why-ambition-high-pain-tolerance-are-critical-karim/id1836497887?i=1000807853256&uo=4",
+      "page": "https://www.davidsenra.com/episode/karim-atiyeh",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7c/2e/40/7c2e4018-4ccc-e2ca-1207-0da1ca2bf63b/mza_5787276508126252827.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=LJUTdMoCBTo"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/rolex",
+      "why": "A change of pace into craft and brand longevity, the kind of company built on taste rather than hype that Damian studies closely.",
+      "show": "Acquired",
+      "title": "Rolex",
+      "published": "2026-05-03",
+      "duration": "4h 51m",
+      "apple": "https://podcasts.apple.com/us/podcast/rolex/id1050462261?i=1000695429676&uo=4",
+      "page": "https://www.acquired.fm/episodes/rolex",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/46/a9/1c/46a91cba-ae7a-cda8-3997-21c7386e4d2e/mza_9296017867932731636.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+    "url": "https://kottke.org/26/12/0050175-ai-comes-for-quantum-fiel",
+    "tldr": "Two new breakthroughs have revived interest in a long-dormant corner of mathematical physics, with AI helping researchers make partial progress on the Yang-Mills Millennium Problem. It is a rare sign of real movement on one of mathematics' hardest open questions.",
+    "source": "Kottke",
+    "published": "2026-12-16T17:44:00.000Z",
+    "image": "https://kottke.org/images/unfurls/thumb-50175-0e2f83af.jpg"
+  }
+}
