@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-18",
+  "front": [
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "tldr": "Mira Murati's Thinking Machines has put its long-promised real-time AI model into limited preview, seven months after first showing it off. TechCrunch calls it a modest, real step forward after what it describes as a bumpy year for the startup.",
+      "source": "TechCrunch",
+      "published": "2026-12-18T01:32:25.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+    },
+    {
+      "title": "J.A. Bayona to direct and produce an Attack on Titan feature for Warner Bros",
+      "url": "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450",
+      "tldr": "Oscar-nominated director J.A. Bayona will direct and produce a live-action adaptation of Hajime Isayama's bestselling manga Attack on Titan for Warner Bros, Deadline reports exclusively.",
+      "source": "Deadline",
+      "published": "2026-12-17T20:15:00.000Z",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/J.A.-Bayona-Attack-on-Titan.jpg"
+    },
+    {
+      "title": "Fred Vasseur's shock exit sparks fresh questions over Ferrari's 2027 F1 car",
+      "url": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056",
+      "tldr": "Fred Vasseur's abrupt resignation as Ferrari team principal on 14 December has left the team without clear leadership over its 2027 car concept, Motorsport.com reports, raising doubts about continuity on technical direction.",
+      "source": "Motorsport.com",
+      "published": "2026-12-17T19:00:04.000Z",
+      "image": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883056-b704-2.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Mistral takes aim at China's open AI dominance with two new models",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+          "tldr": "French startup Mistral has released two smaller open-weight AI models it says rival top Chinese competitors on performance and efficiency, part of its push to lead the open AI frontier, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-17T18:29:37.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
+        },
+        {
+          "title": "Lovable now lets you vibe-code native iOS and Android apps",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+          "tldr": "AI app builder Lovable is expanding beyond web apps, letting users build, test and submit native iOS and Android apps directly to Apple's and Google's app stores, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-17T18:09:35.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+        },
+        {
+          "title": "Anthropic's Claude gains quick write dictation and live translation",
+          "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write",
+          "tldr": "Anthropic has added voice features to Claude, including quick write dictation and live translation between languages, available in beta across its desktop and mobile apps, MacRumors reports.",
+          "source": "MacRumors",
+          "published": "2026-12-18T01:10:44.000Z",
+          "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg"
+        },
+        {
+          "title": "Meta's Muse wants to be the voice of your app",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+          "tldr": "Meta has opened up the voice model behind its Muse assistant to outside developers, letting them build the same conversational voice interactions into their own apps, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-17T18:00:31.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Suno's new Spin feature lets users remix AI music without writing prompts",
+          "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts",
+          "tldr": "AI music app Suno launched Spin, which lets users remix tracks by adjusting instruments, tempo and style with near-real-time feedback, instead of typing text prompts, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-17T17:30:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Suno_Spin_Presskit_Hero.jpg?resize=1200,675"
+        },
+        {
+          "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+          "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads",
+          "tldr": "Readwise has launched Books, an app that tracks reading across e-books, audiobooks and physical copies in one place, with detailed stats and AI tools, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-17T16:57:03.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/08-quick-shelving.jpg?w=1200"
+        },
+        {
+          "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+          "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer",
+          "tldr": "Fusion startup Marathon Fusion is pivoting to a full-stack model. It plans to first sell medical isotopes for cancer treatment, before chasing its longer-term goal of producing gold from fusion reactions, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-17T16:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/marathon-fusion-materials-research.jpeg?resize=1200,800"
+        },
+        {
+          "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+          "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai",
+          "tldr": "Faraday Future, which chased EV hype for 12 years with little to show for it, is selling its electric vehicle business to redirect the company toward what it calls Physical AI, Engadget reports.",
+          "source": "Engadget",
+          "published": "2026-12-17T20:17:58.000Z",
+          "image": "https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "OLED iPad Mini teardown reveals smaller battery, easier repairs",
+          "url": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown",
+          "tldr": "iFixit's teardown of the new OLED iPad mini found a new display panel and, unlike prior models, a design that is easier to repair, MacRumors reports.",
+          "source": "MacRumors",
+          "published": "2026-12-18T03:18:29.000Z",
+          "image": "https://images.macrumors.com/t/CLr1Eh52KdLhYIrNgBd24Ttx82Q=/2500x/article-new/2026/11/ipad-mini-8-black-friday.jpeg"
+        },
+        {
+          "title": "Kodak SlideTag is a square of hybrid nostalgia with AirTag tracking",
+          "url": "https://sixcolors.com/post/2026/12/kodak-slidetag-a-square-of-hybrid-nostalgia-with-airtag-tracking",
+          "tldr": "The Kodak-branded SlideTag pairs a small retro E Ink display with Apple's AirTag tracking in one object, which Six Colors calls one of the strangest, quirkiest gadgets it has handled.",
+          "source": "Six Colors",
+          "published": "2026-12-17T16:00:00.000Z",
+          "image": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/12/slidetag-on-cropped-box-sides-6c-1.png?ssl=1&w=1380&quality=90"
+        },
+        {
+          "title": "Seashell is a fun trip back to the days of iTunes",
+          "url": "https://www.macstories.net/reviews/seashell-a-fun-trip-back-to-the-days-of-itunes",
+          "tldr": "MacStories reviews Seashell, a Mac music app styled after early iTunes, as a nostalgic alternative to Apple's current Music app.",
+          "source": "MacStories",
+          "published": "2026-12-17T21:45:33.000Z",
+          "image": "https://cdn.macstories.net/images/uploads/2026/12/17/cleanshot-2026-12-17-at-30541-pm-1797539349393-d65a71ee8e.png"
+        },
+        {
+          "title": "iPhone Duo takes home MKBHD's 'Phone of the Year' award",
+          "url": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award",
+          "tldr": "Apple's first foldable iPhone did not win Best Foldable in MKBHD's annual Smartphone Awards, but it did take the overall top prize, 9to5Mac reports.",
+          "source": "9to5Mac",
+          "published": "2026-12-17T20:46:05.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mkbhd-duo.jpg?quality=82&strip=all&w=1600"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Robert Pattinson and Matt Reeves to produce a remake of 'The Hidden' at New Line",
+          "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610",
+          "tldr": "The Batman pair are teaming up again, this time as producers on a remake of the 1987 sci-fi horror cult film The Hidden for New Line, Variety reports.",
+          "source": "Variety",
+          "published": "2026-12-18T01:59:44.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-17-Dec-2026-05-36-PM-330.jpg"
+        },
+        {
+          "title": "HBO orders 'Sunken Meadow' pilot from Mac Smullen and Antonio Campos",
+          "url": "https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369",
+          "tldr": "HBO has ordered a pilot for Sunken Meadow, an elevated horror series rooted in family drama written by Mac Smullen, with The Beast in Me director Antonio Campos directing and producing, Deadline reports.",
+          "source": "Deadline",
+          "published": "2026-12-17T22:00:00.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/Mac-Smullen-and-Antonio-Campos-.jpg"
+        },
+        {
+          "title": "'La Gradiva' review: Cannes Critics' Week winner is a wholly transporting story of youth",
+          "url": "https://www.indiewire.com/criticism/movies/la-gradiva-review-marine-atlan-1235195477",
+          "tldr": "IndieWire praises Marine Atlan's La Gradiva, the Cannes Critics' Week winner, for portraying its teenage characters as fully realised people, free of the usual high-school-movie cliches.",
+          "source": "IndieWire",
+          "published": "2026-12-17T20:45:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/05/La-Gravida-Courtesy-of-Cannes-Critics-Week.webp?w=650"
+        },
+        {
+          "title": "How 'Digger' used sound to separate its two worlds",
+          "url": "https://www.indiewire.com/features/craft/digger-sound-editor-craft-roundtables-1235237653",
+          "tldr": "At IndieWire's Craft Roundtables, supervising sound editor Richard King explains how he drew an audible line between the play-within-the-film and the world surrounding it in Digger.",
+          "source": "IndieWire",
+          "published": "2026-12-18T00:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7300.jpg?w=650"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics sign Brad Stevens to a multi-year contract extension",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/17/boston-celtics-brad-stevens-nba-basketball-extension-joe-mazzulla",
+          "tldr": "Boston has signed Brad Stevens, its president of basketball operations since 2013, to a multi-year extension. The Celtics have the NBA's second-best winning percentage since he joined, Boston.com reports.",
+          "source": "Boston.com",
+          "published": "2026-12-17T20:34:51.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/NBA_Cup_Back_Home_4144_-6b24412ac132e-850x638.jpg"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Jayson Tatum scores 36 as Celtics overcome ugly second half to beat Wizards",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/17/celtics-wizards-recap-stats-box-score",
+          "tldr": "Tatum put up 36 points as Boston held on through a sloppy, 21-turnover second half to beat the Wizards, Boston.com reports.",
+          "source": "Boston.com",
+          "published": "2026-12-17T13:30:16.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/MIMMA7MKIAMJPZDFK5FA4M3MIQ-6b23e23b3de12-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots Gameplan: what's the formula for an upset over the Chiefs?",
+          "url": "https://www.patriots.com/news/patriots-gameplan-what-s-the-formula-for-a-patriots-upset-vs-the-chiefs-in-kansas-city-on-monday-night-football",
+          "tldr": "New England travels to Arrowhead Stadium to face Patrick Mahomes and the Chiefs on Monday Night Football in a critical AFC Week 15 matchup, Patriots.com previews.",
+          "source": "Patriots.com",
+          "published": "2026-12-17T20:30:00.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/onjeplwv4aisauwrf1uy.png"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Tommy DeVito is making sure he's ready for Monday night",
+          "url": "https://www.patspulpit.com/new-england-patriots-injuries/147620/tommy-devito-injury-patriots-backup-qb-making-sure-to-be-ready",
+          "tldr": "Backup quarterback Tommy DeVito, nursing a chest injury, says he still plans to lead the Patriots' offence against the Chiefs on Monday Night Football, Pats Pulpit reports.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-17T23:20:08.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2292910385.jpg?quality=90&strip=all&crop=0,4.9635271424554,100,95.036472857545"
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen moved to tears by Gianpiero Lambiase farewell video",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533",
+          "tldr": "Verstappen wiped away tears watching a video marking the end of his partnership with race engineer Gianpiero Lambiase, with whom he won four consecutive F1 titles, Motorsport.com reports.",
+          "source": "Motorsport.com",
+          "published": "2026-12-17T16:54:24.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0o5AVQ7Y/s6/max-verstappen-red-bull-racing-a10883533-b707-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Vigna outlines Ferrari's plan for greater harmony",
+          "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
+          "tldr": "Ferrari's CEO and interim team principal, Benedetto Vigna, says he wants to ease the intra-team battle between Lewis Hamilton and Charles Leclerc while the team searches for a new boss.",
+          "source": "Formula1.com",
+          "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Las_Vegas___Qualifying/2306122454.webp"
+        },
+        {
+          "tag": "F1",
+          "title": "Otmar Szafnauer flags two roadblocks to Christian Horner taking over at Ferrari",
+          "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107",
+          "tldr": "With Ferrari searching for a new team principal after Fred Vasseur's exit, former team boss Otmar Szafnauer says Christian Horner, the obvious candidate on paper, faces two real obstacles.",
+          "source": "Motorsport.com",
+          "published": "2026-12-17T13:00:03.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/24QewOeY/s6/christian-horner-red-bull-raci-a10883107-b704-2.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-tech-workers-really-feel-about",
+    "why": "Lenny's survey of how tech workers are feeling right now is a useful gut-check as AI anxiety creeps into every corner of the industry, Damian's own work included.",
+    "title": "How tech workers really feel about work right now",
+    "subtitle": "Results from our first-ever large-scale tech worker sentiment survey",
+    "published": "2025-05-27",
+    "words": 3627,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61641e55-6fb2-4e94-9a97-6e5a1440a234_2912x2295.jpeg",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/424-peter-thiel-on-how-to-build-a-creative-monopoly/id1141877104?i=1000776309638&uo=4",
+      "why": "Peter Thiel's case for building a creative monopoly is a sharp positioning lesson, and exactly the kind of thinking Damian applies to the products he launches.",
+      "show": "Founders",
+      "title": "#424 Peter Thiel on How to Build a Creative Monopoly",
+      "published": "2026-07-10",
+      "duration": "54m",
+      "apple": "https://podcasts.apple.com/us/podcast/424-peter-thiel-on-how-to-build-a-creative-monopoly/id1141877104?i=1000776309638&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/michael-rubin",
+      "why": "Michael Rubin built Fanatics into a sports-merchandise giant by obsessing over the fan experience, a good listen for a Celtics, United, Patriots and Red Sox fan who also builds products.",
+      "show": "David Senra",
+      "title": "What It Means to Be a “Real” Entrepreneur | Michael Rubin, Fanatics",
+      "published": "2026-11-15",
+      "duration": "1h 08m",
+      "apple": "https://podcasts.apple.com/us/podcast/what-it-means-to-be-a-real-entrepreneur-michael/id1836497887?i=1000802049206&uo=4",
+      "page": "https://www.davidsenra.com/episode/michael-rubin",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8f/cc/1f/8fcc1f6a-b817-c8f5-95e8-064be4641a47/mza_10301725708771821740.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=bkEXqYGa3oo"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/costco",
+      "why": "Costco's quiet, member-first discipline is a masterclass in the kind of durable, unflashy product thinking Damian admires in the great operators.",
+      "show": "Acquired",
+      "title": "Costco",
+      "published": "2026-05-02",
+      "duration": "2h 53m",
+      "apple": "https://podcasts.apple.com/us/podcast/costco/id1050462261?i=1000625088063&uo=4",
+      "page": "https://www.acquired.fm/episodes/costco",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7d/1c/80/7d1c8085-9fc7-45da-bdab-9487e6917bcf/mza_677492021207196652.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Internet Friends",
+    "url": "https://kottke.org/26/12/internet-friends",
+    "tldr": "Kottke calls today's XKCD, Internet Friends, an instant classic: a meditation on what the internet gave us, what it took away, and what we could still have again.",
+    "source": "Kottke",
+    "published": "2026-12-17T23:33:00.000Z",
+    "image": "http://kottke.org/images/posts/01/editor-1797546366-f29dc2b5.jpg"
+  }
+}
