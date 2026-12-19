@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-19",
+  "front": [
+    {
+      "title": "Skydance and Xbox team up on a Halo film and a Warcraft TV series",
+      "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656",
+      "tldr": "Skydance has expanded its partnership with Xbox to adapt Halo into a film and Warcraft into a TV series produced by Jonathan Nolan and Lisa Joy's Kilter Films, Variety reports.",
+      "source": "Variety",
+      "published": "2026-12-19T01:51:27.000Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Halo-movie-Warcraft-tv-show.jpg"
+    },
+    {
+      "title": "Marco Arment built a better MP3 encoder",
+      "url": "https://mastodon.social/@marcoarment/117804529493248057",
+      "tldr": "Podcaster and developer Marco Arment used a mix of AI models and a Mac Studio to build FLAME, a new encoder he says improves markedly on the 35 year old MP3 format.",
+      "source": "Daring Fireball",
+      "published": "2026-12-18T15:06:28.000Z",
+      "image": ""
+    },
+    {
+      "title": "Celtics beat the Jazz to extend their win streak to eight games",
+      "url": "https://www.celticsblog.com/boston-celtics-news/152772/celtics-utah-jazz-recap-jayson-tatum",
+      "tldr": "Boston beat Utah 144-129 on Friday, shooting 28 of 57 from three to stretch its winning streak to eight games, CelticsBlog reports.",
+      "source": "CelticsBlog",
+      "published": "2026-12-19T02:55:22.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2309864730.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "tldr": "OpenAI's new voice model can watch live video from a phone camera or screen while it listens and responds in real time, extending ChatGPT's voice assistant into vision.",
+          "source": "OpenAI",
+          "published": "2026-12-18T08:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "title": "How OpenAI built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "tldr": "OpenAI has detailed how it built Intelligent UI for ChatGPT, using a new response format, a server side compiler and a client runtime to render native interface elements inside chats.",
+          "source": "OpenAI",
+          "published": "2026-12-18T08:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "title": "Google's 2026 year in review: research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "tldr": "Google has published its 2026 year in review, highlighting research it says shaped how people now work, create and solve problems with AI agents.",
+          "source": "Google",
+          "published": "2026-12-18T16:00:00.000Z",
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
+        },
+        {
+          "title": "OpenAI launches a Marketing plugin for ChatGPT",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "tldr": "OpenAI's new Marketing plugin turns customer research into campaign briefs, on brand emails, ads and videos directly inside ChatGPT.",
+          "source": "OpenAI",
+          "published": "2026-12-18T00:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "SpaceX will attempt a Starship double catch again this weekend",
+          "url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend",
+          "tldr": "SpaceX will try again this weekend to catch both Starship and its Super Heavy booster in a single attempt, Engadget reports.",
+          "source": "Engadget",
+          "published": "2026-12-18T20:16:46.000Z",
+          "image": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg"
+        },
+        {
+          "title": "Fender updates its AI shopping agent instructions after prompt injection claims",
+          "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection",
+          "tldr": "Fender changed the instructions aimed at AI shopping agents on its online store after accusations of prompt injection, though no shopping assistant is known to have been fooled by them, Engadget reports.",
+          "source": "Engadget",
+          "published": "2026-12-18T22:49:55.000Z",
+          "image": "https://www.engadget.com/img/gallery/fender-changes-its-online-stores-instructions-for-ai-agents-after-accusations-of-prompt-injection/l-intro-1797633667.jpg"
+        },
+        {
+          "title": "A Nintendo Direct about the Zelda movie is set for 22 December",
+          "url": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et",
+          "tldr": "Nintendo has scheduled a Direct dedicated to the Legend of Zelda film for 22 December at 9am ET, raising hopes of a first trailer, Engadget reports.",
+          "source": "Engadget",
+          "published": "2026-12-18T18:14:42.000Z",
+          "image": "https://www.engadget.com/img/gallery/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/l-intro-1797617579.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Ben Sandofsky reviews the iPhone 18 Pro's camera: the everywhere camera",
+          "url": "https://www.lux.camera/iphone-18-pro-review",
+          "tldr": "Halide developer Ben Sandofsky calls the iPhone 18 Pro the first iPhone that strives to be a genuine everywhere camera, following his earlier review of the Duo's camera system.",
+          "source": "Daring Fireball",
+          "published": "2026-12-18T22:02:06.000Z",
+          "image": "https://storage.ghost.io/c/59/cf/59cfc607-b1ff-45a1-b644-37fe5a6bf7b1/content/images/size/w1200/2026/12/iPhone-18-Pro-Header.jpg"
+        },
+        {
+          "title": "The iPhone Duo is Marques Brownlee's phone of the year",
+          "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+          "tldr": "Marques Brownlee named the iPhone Duo his phone of the year, saying his is the only cross-platform perspective on phones that he values.",
+          "source": "Daring Fireball",
+          "published": "2026-12-18T17:34:27.000Z",
+          "image": ""
+        },
+        {
+          "title": "Apple TV has five shows named among TV's best of the year",
+          "url": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year",
+          "tldr": "The Television Critics Association named its 20 best TV shows of the year, and Apple TV placed five series on the list, topping every other streamer and studio, 9to5Mac reports.",
+          "source": "9to5Mac",
+          "published": "2026-12-18T19:58:53.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-tvos26-screensaver-01.jpg?quality=82&strip=all&w=1600"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "How editor Joe Walker wrangled Dune: Part Three into shape",
+          "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145",
+          "tldr": "Dune editor Joe Walker, working from home, waited for increasingly detailed versions of shots to arrive on his computer before cutting Dune: Part Three into its final form, IndieWire reports.",
+          "source": "IndieWire",
+          "published": "2026-12-18T21:43:51.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/DSC2561-c-Javier-Marcheselli.jpg?w=650"
+        },
+        {
+          "title": "Luca Guadagnino says AI in filmmaking is 'a missed opportunity'",
+          "url": "https://www.indiewire.com/features/interviews/luca-guadagnino-ai-bigger-splash-directors-cut-artificial-1235238075",
+          "tldr": "Luca Guadagnino discusses what he left out of Artificial, his relationship with Amazon after it dropped the film, and why he sees AI in filmmaking as a missed opportunity, IndieWire reports.",
+          "source": "IndieWire",
+          "published": "2026-12-18T18:46:33.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/P1091RRL.jpg?w=650"
+        },
+        {
+          "title": "Andrew Garfield says making Artificial without AI \"re-upped my passion for life\"",
+          "url": "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755",
+          "tldr": "Playing one of the architects of modern AI reminded Andrew Garfield of the beauty of humanity, he says, having previously denounced AI filmmaking for taking the joy out of the work.",
+          "source": "Deadline",
+          "published": "2026-12-18T23:55:16.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/Artificial.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Mitchell Robinson is still an elite rebounder for the Celtics",
+          "url": "https://www.celticsblog.com/celtics-analysis/152732/mitchell-robinson-is-still-an-elite-rebounder",
+          "tldr": "Under coach Joe Mazzulla, the Celtics prioritise winning the shot margin, and Mitchell Robinson remains central to generating more attempts than their opponents, CelticsBlog reports.",
+          "source": "CelticsBlog",
+          "published": "2026-12-18T10:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2309592531.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Cadillac opens its factory for F1's 2030 V8 engines",
+          "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827",
+          "tldr": "General Motors has unveiled GM Performance Power Units, a joint venture with Cadillac's majority shareholder TWG, to build the team's works engines under F1's 2030 rules.",
+          "source": "Motorsport.com",
+          "published": "2026-12-18T19:58:50.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Antonelli's swing in form against Russell decided the 2026 F1 title",
+          "url": "https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight",
+          "tldr": "Andrea Kimi Antonelli lagged behind George Russell as a rookie but improved sharply in 2026 to win the drivers' title with ease, RaceFans reports.",
+          "source": "RaceFans",
+          "published": "2026-12-18T07:15:37.000Z",
+          "image": ""
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen: \"only one thing counts\" after his 2026 title defeat",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783",
+          "tldr": "Max Verstappen missed the FIA awards gala after losing his 2026 title and says only winning counts, having never hidden his indifference to finishing anywhere but first.",
+          "source": "Motorsport.com",
+          "published": "2026-12-18T19:00:04.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2dEolPnY/s6/max-verstappen-red-bull-racing-a10882783-b707-2.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "The night Pedro Martinez outduelled Roger Clemens at Yankee Stadium",
+          "url": "https://www.mlb.com/redsox/news/pedro-martinez-roger-clemens-2000-pitching-duel",
+          "tldr": "MLB.com revisits the 2000 pitching duel between Pedro Martinez and Roger Clemens at Yankee Stadium, remembered as a classic night in the rivalry's history.",
+          "source": "MLB.com",
+          "published": "2026-12-18T15:05:06.000Z",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/yo1fheuct96mm9mwbreo.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-to-become-a-supermanager-with",
+    "why": "A 2024 look at what AI means for managers rather than just individual contributors, worth revisiting as Damian thinks about building with AI.",
+    "title": "How to become a supermanager with AI",
+    "subtitle": "AI is ushering in an era of “super ICs.” What about managers?",
+    "published": "2024-11-19",
+    "words": 3615,
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/767ad5b1-db70-4529-b884-c5595c9ba276_1456x970.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/442-how-mike-tyson-was-brainwashed-into-greatness/id1141877104?i=1000808235915&uo=4",
+      "why": "Cus D'Amato's brutal, obsessive shaping of a young Mike Tyson is the kind of origin story Senra keeps returning to in the great operators he studies.",
+      "show": "Founders",
+      "title": "#442 How Mike Tyson Was Brainwashed Into Greatness",
+      "published": "2026-12-18",
+      "duration": "43m",
+      "apple": "https://podcasts.apple.com/us/podcast/442-how-mike-tyson-was-brainwashed-into-greatness/id1141877104?i=1000808235915&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/nikesh-arora",
+      "why": "Nikesh Arora's run through Google, SoftBank and now Palo Alto Networks is a study in growing a business through deals and discipline rather than luck.",
+      "show": "David Senra",
+      "title": "How to Win Deals & Grow a $250B Business | Nikesh Arora, Palo Alto Networks",
+      "published": "2026-11-08",
+      "duration": "1h 02m",
+      "apple": "https://podcasts.apple.com/us/podcast/how-to-win-deals-grow-a-%24250b-business-nikesh-arora/id1836497887?i=1000800536977&uo=4",
+      "page": "https://www.davidsenra.com/episode/nikesh-arora",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/33/10/fa/3310faa8-6c08-4171-938c-bcdcc24747b9/mza_301584774763741550.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=BKz2Dy-mKEM"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/home-depot",
+      "why": "A deep dive on how Home Depot built its operating system for scale, the kind of durable product thinking Damian admires in the great operators.",
+      "show": "Acquired",
+      "title": "The Home Depot",
+      "published": "2026-09-14",
+      "duration": "3h 35m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-home-depot/id1050462261?i=1000789467893&uo=4",
+      "page": "https://www.acquired.fm/episodes/home-depot",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/4b/eb/e54bebd6-32db-0a46-bb4b-f2acd3a8464b/mza_8660330428363636018.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=6Kq5e49MD6U"
+    }
+  ],
+  "finally": {
+    "title": "Etihad Rail dresses a train as a sandworm for Dune: Part Three",
+    "url": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm",
+    "tldr": "To mark the release of Dune: Part Three, the UAE's Etihad Rail disguised one of its desert crossing trains as one of the film's giant sandworms, Dezeen reports.",
+    "source": "Dezeen",
+    "published": "2026-12-18T09:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_sq_2-1024x1024.jpg"
+  }
+}
