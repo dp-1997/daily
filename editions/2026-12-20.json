@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-20",
+  "note": "The Patriots play the Chiefs on Monday Night Football, with their playoff hopes on the line.",
+  "front": [
+    {
+      "title": "Avengers: Doomsday breaks opening day record with $180 million on Friday, unseating Spider-Man: Brand New Day",
+      "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886",
+      "tldr": "Avengers: Doomsday took $180 million on its opening Friday, the biggest opening day for a Marvel or Disney film and ahead of Spider-Man: Brand New Day.",
+      "source": "Variety",
+      "published": "2026-12-19T16:39:13.000Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055.jpg"
+    },
+    {
+      "title": "Apple's Siri team says it is building the next generation of on-device AI agents",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device",
+      "tldr": "A new Apple job listing says its Siri team is building AI agents designed to run directly on iPhone and other devices.",
+      "source": "9to5Mac",
+      "published": "2026-12-19T22:11:01.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&w=1600"
+    },
+    {
+      "title": "Skydance sets Halo feature and Warcraft series in deal with Xbox, Kilter Films to produce the TV show",
+      "url": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839",
+      "tldr": "Skydance and Xbox struck a deal to adapt Halo as a film and Warcraft as a TV series, with Jonathan Nolan and Lisa Joy's Kilter Films producing the latter.",
+      "source": "Deadline",
+      "published": "2026-12-19T01:55:08.000Z",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Halo-Warcraft-2-shot.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+          "tldr": "ChatGPT's voice mode can now see through a phone's camera in real time, so it can answer questions about whatever is in view, not just what is typed or said.",
+          "source": "TechCrunch",
+          "published": "2026-12-18T16:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
+        },
+        {
+          "title": "How datasette.io and the Datasette Advent calendar are built on top of Datasette",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+          "tldr": "Simon Willison explains how his own site and its daily advent calendar of plugins run on Datasette, the open-source tool he built, a neat case of eating his own dog food.",
+          "source": "Simon Willison",
+          "published": "2026-12-19T23:56:01.000Z",
+          "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg"
+        },
+        {
+          "title": "Staying in the loop: measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "tldr": "OpenAI is tracking how often its Codex-driven research agents make decisions that researchers can spot and understand, a measure of how much oversight survives as agents do more of the work.",
+          "source": "OpenAI",
+          "published": "2026-12-18T11:30:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
+        },
+        {
+          "title": "Maciej Cegłowski on the divide between coding with AI and only interacting with it in text",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+          "tldr": "Maciej Cegłowski noted a sharp divide between people who used AI coding assistants in their work and those who had only interacted with them in text.",
+          "source": "Simon Willison",
+          "published": "2026-12-19T21:53:24.000Z",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+          "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery",
+          "tldr": "OpenAI's GPT-6.2 Astra model named the likely artist of an unsigned 1808 sketchbook in just 22 minutes, a question that had puzzled art historians.",
+          "source": "Engadget",
+          "published": "2026-12-19T22:30:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg"
+        },
+        {
+          "title": "Govee security flaws exposed 37 million smart home devices",
+          "url": "https://www.macrumors.com/2026/12/18/govee-security-flaws",
+          "tldr": "Serious flaws in the Govee app could have let a hacker access 37 million smart home devices worldwide. The hacker who found them reported them to Govee instead of exploiting them.",
+          "source": "MacRumors",
+          "published": "2026-12-19T01:15:37.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/03/govee-chromatic-lights-1.jpg"
+        },
+        {
+          "title": "The Xteink X4 Classic is a great mini-reader, but it's not really distraction-free",
+          "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free",
+          "tldr": "At $59, the Xteink X4 Classic e-reader punches above its price, says TechCrunch, though its app store means it is not the distraction-free device some buyers want.",
+          "source": "TechCrunch",
+          "published": "2026-12-19T18:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675"
+        },
+        {
+          "title": "Sequoia's returns hold up, most of its peers do not",
+          "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
+          "tldr": "A breakdown of UC's portfolio shows Sequoia's venture returns holding up over time while most peer funds' do not, a reminder that one great fund rarely predicts the next.",
+          "source": "TechCrunch",
+          "published": "2026-12-18T22:30:13.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+          "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code",
+          "tldr": "Perplexity for Mac, fresh off launching its own AI coding agent, now offers to import existing projects and skills from OpenAI's Codex or Anthropic's Claude Code.",
+          "source": "9to5Mac",
+          "published": "2026-12-19T17:55:45.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600"
+        },
+        {
+          "title": "Grok Build can now run Xcode on a virtual Mac",
+          "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps",
+          "tldr": "Grok Build now gives its AI coding agents their own virtual Mac to build and test iPhone apps, and lets you take over the Mac to try the app yourself.",
+          "source": "9to5Mac",
+          "published": "2026-12-19T17:00:55.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-build-virtual-mac.png?w=1600"
+        },
+        {
+          "title": "Ben Sandofsky's iPhone Duo camera review",
+          "url": "https://www.lux.camera/iphone-duo-camera-review",
+          "tldr": "Halide developer Ben Sandofsky reviews the iPhone Duo's camera system, which critics judged a step down from the Pro at launch.",
+          "source": "Daring Fireball",
+          "published": "2026-12-18T20:22:53.000Z",
+          "image": "https://storage.ghost.io/c/59/cf/59cfc607-b1ff-45a1-b644-37fe5a6bf7b1/content/images/size/w1200/2026/11/duo-render-wide-sdr.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "How Dune: Part Three used a pig's head to make Robert Pattinson's shape-shifting sounds as Scytale",
+          "url": "https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917",
+          "tldr": "Sound designers used a pig's head to create the grotesque shape-shifting noises for Robert Pattinson's Scytale in Dune: Part Three, a practical trick behind one of the film's stranger performances.",
+          "source": "Variety",
+          "published": "2026-12-19T18:30:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/rev-1-DUN3-T3-0058r_High_Res_JPEG.jpeg"
+        },
+        {
+          "title": "Avengers: Doomsday gets 'B' CinemaScore, tying The Marvels and Ant-Man and the Wasp: Quantumania",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899",
+          "tldr": "Despite its record opening, Avengers: Doomsday earned a 'B' CinemaScore, the lowest for a Marvel film alongside The Marvels and Ant-Man and the Wasp: Quantumania.",
+          "source": "Variety",
+          "published": "2026-12-19T17:47:39.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057.jpg"
+        },
+        {
+          "title": "Frank Oz, Alan Menken and Ellen Greene on 40 years of Little Shop of Horrors",
+          "url": "https://letterboxd.com/journal/little-shop-of-horrors-anniversary-retrospective",
+          "tldr": "To mark 40 years of Little Shop of Horrors, Letterboxd Journal talks to director Frank Oz, composer Alan Menken and star Ellen Greene about the one-of-a-kind musical.",
+          "source": "Letterboxd Journal",
+          "published": "2026-12-19T15:29:13.000Z",
+          "image": "https://a.ltrbxd.com/resized/sm/upload/fd/uh/0e/bl/bfaa3f85-a367-4ebd-8924-04b55c52ac93-0-960-0-540-crop-fill.jpg?k=0fa62bf23d"
+        },
+        {
+          "title": "Danny Boyle says Sony wants a gap before 28 Years Later III after Bone Temple came too quickly",
+          "url": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113",
+          "tldr": "With a script finished for the trilogy's final film, Danny Boyle says Sony wants more breathing room this time, after Bone Temple followed 28 Years Later too quickly.",
+          "source": "Deadline",
+          "published": "2026-12-20T00:53:38.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/MCDTWEI_SP008.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Tatum leads Celtics in shooting as Celtics blow out Jazz: 7 takeaways",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/19/tatum-leads-celtics-in-shooting-as-celtics-blow-out-jazz-7-takeaways",
+          "tldr": "Jayson Tatum led the way as the Celtics blew out the Jazz, with Boston next hosting the Pistons on Sunday before the Trail Blazers visit on 23 December.",
+          "source": "Boston.com",
+          "published": "2026-12-19T13:05:53.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/AP26353075045906-6b267fc673444-850x638.jpg"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Joe Mazzulla applauds Celtics' decision to extend Brad Stevens",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/18/brad-stevens-celtics-contract-extension-joe-mazzulla",
+          "tldr": "Boston gave president of basketball operations Brad Stevens a new contract, and head coach Joe Mazzulla called him the leader of the organisation.",
+          "source": "Boston.com",
+          "published": "2026-12-19T04:00:15.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/FLQLM7WGE5O5YHT52IYUN7BF7E-6b25fabb6474c-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Injury Report Analysis: Patriots QB Tommy DeVito, RB TreVeyon Henderson among three questionable for Week 15 vs. Chiefs",
+          "url": "https://www.patriots.com/news/injury-report-analysis-patriots-qb-tommy-devito-rb-treveyon-henderson-among-three-questionable-for-week-15-vs-chiefs",
+          "tldr": "Tommy DeVito (chest) and TreVeyon Henderson (illness) are officially questionable for Monday Night Football in Kansas City.",
+          "source": "Patriots.com",
+          "published": "2026-12-19T20:10:04.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/q0r9ycbupysxotqae63d.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "TreVeyon Henderson injury: latest news on Patriots RB",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/147794/treveyon-henderson-injury-latest-news-on-patriots-rb",
+          "tldr": "Running back TreVeyon Henderson, out for four games on injured reserve, is close to returning to the Patriots' offense.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-20T00:52:01.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/10/gettyimages-2295730082.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Could a Week 17 Drake Maye return be in play for Patriots? This report suggests it's a possibility",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/19/drake-maye-patriots-injury-update-report",
+          "tldr": "The Patriots have not placed Drake Maye on injured reserve despite his Week 10 fractured fibula, leaving open the chance he returns as soon as Week 17.",
+          "source": "Boston.com",
+          "published": "2026-12-20T00:25:20.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/BZBAU265DPNXMNQRJWUSVZFPWY-6b2719b92a03a-850x638.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
+          "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944",
+          "tldr": "Kimi Antonelli returned to Imola for a homecoming celebration of his 2026 world title, with burnouts in front of 20,000 fans at Autodromo Enzo e Dino Ferrari.",
+          "source": "Motorsport.com",
+          "published": "2026-12-19T14:46:39.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YE9EkvwY/s6/andrea-kimi-antonelli-saluta-i.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Ferrari announce another senior departure after Vasseur exit",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
+          "tldr": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, days after Fred Vasseur resigned as team principal with immediate effect.",
+          "source": "Formula1.com",
+          "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Ferrari/GettyImages-2302984996.webp"
+        },
+        {
+          "tag": "F1",
+          "title": "Has Norris's team entered F2 at the perfect time?",
+          "url": "https://www.the-race.com/business/has-lando-norris-team-entered-f2-at-perfect-time",
+          "tldr": "Lando Norris has launched his own F2 team, a personal project The Race says may also mark the start of a wider rush among junior racing bosses.",
+          "source": "The Race",
+          "published": "2026-12-19T09:59:19.000Z",
+          "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/HVtaUxVWMAER1oS--1-.jpeg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/my-all-time-favorite-reads-on-product",
+    "why": "A 200-plus link reading list for the quiet week between Christmas and New Year, when there's finally time to go deep.",
+    "title": "My all-time favorite reads on product, growth, leadership, writing, investing, and much more",
+    "subtitle": "200+ links to the most actionable, highest signal-to-noise content",
+    "published": "2021-10-05",
+    "words": 2159,
+    "image": "https://substackcdn.com/image/fetch/$s_!xHGu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9654246-b8b0-432c-bdd9-12776264fa26_2048x1024.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/440-the-most-inspiring-autobiography-ive-ever-read/id1141877104?i=1000802535460&uo=4",
+      "why": "David Senra calls this autobiography of Hyundai founder Chung Ju-yung the most inspiring he has ever read, good company for a Sunday given Damian's taste for founder stories.",
+      "show": "Founders",
+      "title": "#440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung",
+      "published": "2026-11-17",
+      "duration": "50m",
+      "apple": "https://podcasts.apple.com/us/podcast/440-the-most-inspiring-autobiography-ive-ever-read/id1141877104?i=1000802535460&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/brian-armstrong-2",
+      "why": "Coinbase founder Brian Armstrong on treating a hard game as the point, a useful frame after a week of Ferrari upheaval and quiet Apple bets.",
+      "show": "David Senra",
+      "title": "Why the Game of Life Should Be Difficult | Brian Armstrong, Coinbase",
+      "published": "2026-11-18",
+      "duration": "1h 00m",
+      "apple": "https://podcasts.apple.com/us/podcast/why-the-game-of-life-should-be-difficult-brian/id1836497887?i=1000802663099&uo=4",
+      "page": "https://www.davidsenra.com/episode/brian-armstrong-2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/75/65/8e/75658ea2-99f9-ec86-c1de-c2d0ece78580/mza_7455711338553593348.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=NuoEkfIkKX4"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/seinfeld",
+      "why": "A lighter listen for the weekend: the business story behind the show about nothing, fitting alongside today's record Avengers opening.",
+      "show": "Acquired",
+      "title": "Seinfeld",
+      "published": "2026-10-19",
+      "duration": "3h 50m",
+      "apple": "https://podcasts.apple.com/us/podcast/seinfeld/id1050462261?i=1000797010256&uo=4",
+      "page": "https://www.acquired.fm/episodes/seinfeld",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/36/c4/9036c494-e46d-6a71-6c82-281cc1b7a6e3/mza_10964486558370967940.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Newkid's Toronto office features a 24-foot-long table",
+    "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney",
+    "tldr": "A dark burgundy band runs through the centre of Newkid's otherwise neutral Toronto office, designed by architect Sarah Reid and furniture designer Alan Delaney.",
+    "source": "Dezeen",
+    "published": "2026-12-19T16:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sarah-reid_dezeen_sq1-1024x1024.jpg"
+  }
+}
