@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-21",
+  "note": "New England's season is on the line tonight: they need a win at Kansas City to stay alive in the AFC playoff race.",
+  "front": [
+    {
+      "title": "'Dunesday' smashes records with $1.16 billion at the global box office",
+      "url": "https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340",
+      "tldr": "Dune: Part Three and Avengers: Doomsday together took $1.16 billion in their joint opening weekend, the biggest in box office history. Doomsday alone set the second-biggest global debut ever, with $365m in North America.",
+      "source": "IndieWire",
+      "published": "2026-12-20T16:50:32.000Z",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/rev-1-DUN3-T2-0049_High_Res_JPEG-H-2026.webp?w=650"
+    },
+    {
+      "title": "Apple says its Siri team is building the 'next generation of agents'",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device",
+      "tldr": "A job listing shows Apple's Siri team is building AI agents meant to run on-device, including on iPhone, as the company pushes to catch up in agentic AI.",
+      "source": "9to5Mac",
+      "published": "2026-12-19T22:11:01.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&w=1600"
+    },
+    {
+      "title": "Jayson Tatum leads Celtics past scrappy Pistons, 118-115",
+      "url": "https://www.celticsblog.com/celtics-scores-results/152925/jayson-tatums-heroics-takes-down-scrappy-pistons-celtics-win-118-115",
+      "tldr": "Tatum's late heroics saw the Celtics edge the Pistons 118-115 on Sunday, improving Boston to 20-8 as Detroit pushed them all night.",
+      "source": "CelticsBlog",
+      "published": "2026-12-21T03:41:18.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310943251.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Astrology apps overtake dating apps in India, boosted by AI",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "tldr": "Astrology app downloads in India grew more than 100% year on year between January and November, while dating app downloads fell 15%, as AI features fuel the shift.",
+          "source": "TechCrunch",
+          "published": "2026-12-21T01:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
+        },
+        {
+          "title": "Simon Willison builds a Datasette Lite web component that runs entirely in the browser",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+          "tldr": "For his Advent calendar, Simon Willison built a <datasette-lite> web component that runs Datasette entirely in the browser using Pyodide and WebAssembly, no server required.",
+          "source": "Simon Willison",
+          "published": "2026-12-20T22:50:17.000Z",
+          "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg"
+        },
+        {
+          "title": "Denis Villeneuve made 'Dune: Part Three' without AI, but won't judge filmmakers who use it",
+          "url": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242",
+          "tldr": "Denis Villeneuve completed the Dune trilogy without AI tools, but the four-time Oscar nominee says he doesn't judge directors who do, as long as it extends rather than replaces human creativity.",
+          "source": "Deadline",
+          "published": "2026-12-20T17:20:22.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/Dune-Three.jpg"
+        },
+        {
+          "title": "a16z's Martin Casado is building his own Westworld",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+          "tldr": "Venture investor Martin Casado has gone all-in on AI, turning his house over to a bot called Grokbot and building a persistent, Westworld-inspired world at home.",
+          "source": "TechCrunch",
+          "published": "2026-12-20T16:10:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Which automakers are planning to use CarPlay Ultra?",
+          "url": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra",
+          "tldr": "Aston Martin is so far the only automaker using CarPlay Ultra, which takes over a car's whole infotainment touchscreen and instrument cluster, not just a strip of it.",
+          "source": "Engadget",
+          "published": "2026-12-20T23:30:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg"
+        },
+        {
+          "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+          "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth",
+          "tldr": "The Cybertruck's production run may be ending, but used buyers are snapping them up faster than any other pickup truck on the market.",
+          "source": "Engadget",
+          "published": "2026-12-20T22:30:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg"
+        },
+        {
+          "title": "The underrated pleasures of an internet radio",
+          "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio",
+          "tldr": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide.",
+          "source": "TechCrunch",
+          "published": "2026-12-20T18:34:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Belkin's leather MagSafe wallet for iPhone Duo has a kickstand, holds four cards",
+          "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on",
+          "tldr": "Belkin's new leather wallet is built for iPhone Duo's shorter form factor, which rules out most standard MagSafe accessories, and adds a kickstand plus room for four cards.",
+          "source": "9to5Mac",
+          "published": "2026-12-20T23:40:00.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04470-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+          "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan",
+          "tldr": "Apple will let iPhone users in Japan reply to notifications directly from third-party smartwatches from 2027, according to the country's Fair Trade Commission.",
+          "source": "9to5Mac",
+          "published": "2026-12-20T17:44:44.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "iOS leaves an invisible watermark in AI-edited photos, even after small edits",
+          "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos",
+          "tldr": "Apple's AI photo tools quietly embed an invisible watermark in edited images, which can persist through further edits, as one way to flag AI-touched photos.",
+          "source": "Engadget",
+          "published": "2026-12-20T22:00:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Lance Henriksen, star of 'Aliens' and 'Millennium', dies at 86",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165",
+          "tldr": "The actor who played the android Bishop in the Alien franchise and starred in Fox's Millennium has died aged 86. He also appeared in Pumpkinhead, Near Dark and Hard Target.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-21T02:35:07.000Z",
+          "image": ""
+        },
+        {
+          "title": "'Dune: Part Three' artisans built a 300-foot sandworm in the Abu Dhabi desert",
+          "url": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188",
+          "tldr": "For the trilogy's finale, Denis Villeneuve's team built a 300-foot practical sandworm in the Abu Dhabi desert, under his directive to make it feel completely new.",
+          "source": "Variety",
+          "published": "2026-12-20T18:24:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/rev-1-DUN3-29530_High_Res_JPEG.jpeg"
+        },
+        {
+          "title": "New York cinema recreates 'Avengers: Doomsday' post-credits scene after fan backlash",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028",
+          "tldr": "After Disney limited the official post-credits scene to Infinity Vision screenings, angering moviegoers, one New York cinema made its own version for regular audiences.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-20T23:26:47.000Z",
+          "image": ""
+        },
+        {
+          "title": "'The Gilded Age' showrunners break down the season 4 finale",
+          "url": "https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012",
+          "tldr": "HBO's Gilded Age showrunners explain how the season four finale ties up its storylines, including George's confrontation and Marian's revelation, as the Statue of Liberty gets its unveiling.",
+          "source": "IndieWire",
+          "published": "2026-12-21T03:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/morgan-spector-neal-huff.jpg?w=650"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Courtside with her 'best friend,' Skylah Lee got her wish night with the Celtics",
+          "url": "https://www.celticsblog.com/celtics-features-profiles/152788/courtside-with-her-best-friend-skylah-lee-got-her-wish-night-with-the-celtics",
+          "tldr": "Thirteen-year-old Skylah Lee and her grandfather William Negron watch every Celtics game together from their Dorchester home. This week she got to watch one from courtside instead.",
+          "source": "CelticsBlog",
+          "published": "2026-12-20T16:42:04.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/Screenshot-2026-12-19-at-6.01.21-PM.png?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots' playoff picture: how the AFC standings shifted on Sunday",
+          "url": "https://www.patspulpit.com/new-england-patriots-nfl-playoffs/147837/patriots-playoff-picture-afc-standings-sunday-week-15",
+          "tldr": "The Patriots enter Monday night's game at Kansas City with a chance to get back into the AFC playoff picture, helped by Sunday's results elsewhere in the conference.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-21T00:32:57.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2307748127.jpg?quality=90&strip=all&crop=8.7585815429688,0,91.241418457031,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Bills clinch AFC East, as Patriots lose one path to the postseason",
+          "url": "https://www.patspulpit.com/new-england-patriots-nfl-playoffs/147774/afc-playoff-picture-patriots-afc-east-standings-week-15",
+          "tldr": "Buffalo's win over Chicago on Saturday clinched the AFC East, meaning New England must now make the playoffs as a wild card if at all.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-20T04:35:35.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2298577095.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "What Antonelli's breakthrough F1 title win means to Italy",
+          "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
+          "tldr": "Kimi Antonelli became F1's youngest-ever World Champion at just 20 in 2026, only the third Italian driver to win the sport's top prize.",
+          "source": "Formula1.com",
+          "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2303040947-1.webp"
+        },
+        {
+          "tag": "F1",
+          "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari",
+          "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816",
+          "tldr": "With Ferrari hunting for a permanent leader after Fred Vasseur's 14 December resignation, McLaren's Andrea Stella has emerged as a favourite, but former Haas boss Guenther Steiner is sceptical he'll return.",
+          "source": "Motorsport.com",
+          "published": "2026-12-20T15:00:04.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-a10883816-b704-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Oscar Piastri under 'no illusion' McLaren's 2027 car will 'magically solve all my problems'",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058",
+          "tldr": "Piastri has tempered expectations for 2027 after a 2026 season that ended with three straight podiums, saying next year's McLaren won't fix everything on its own.",
+          "source": "Motorsport.com",
+          "published": "2026-12-20T14:30:04.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884058-b706-2.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-notion-builds-product",
+    "why": "Nothing new from Lenny in the last day, so a back-catalogue pick: Notion's product chief on the internal craft behind a tool widely admired for its taste, fitting for someone who studies how great products get made.",
+    "title": "How Notion builds product",
+    "subtitle": "Chief Product and Technology Officer Michael Manapat on Notion’s evolving internal processes, product reviews, planning cadences, and increasing shift to synchronous communication",
+    "published": "2023-05-30",
+    "words": 4095,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55285fb8-43cd-4321-9376-3df8387eb3dd_1920x1080.gif",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/347-how-walt-disney-built-his-greatest-creation-disneyland/id1141877104?i=1000653856840&uo=4",
+      "why": "Disney's own studio just had the biggest box office weekend in history with Avengers: Doomsday, so a look back at how Walt built Disneyland feels timely.",
+      "show": "Founders",
+      "title": "#347 How Walt Disney Built His Greatest Creation: Disneyland",
+      "published": "2024-04-29",
+      "duration": "1h 18m",
+      "apple": "https://podcasts.apple.com/us/podcast/347-how-walt-disney-built-his-greatest-creation-disneyland/id1141877104?i=1000653856840&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/mrbeast",
+      "why": "David Senra's newest episode, released yesterday: a profile of Jimmy Donaldson, whose empire reaches nearly a billion people every 90 days.",
+      "show": "David Senra",
+      "title": "Inside the Mind of MrBeast",
+      "published": "2026-12-20",
+      "duration": "1h 12m",
+      "page": "https://www.davidsenra.com/episode/mrbeast",
+      "artwork": "https://megaphone-images.spotifycdn.com/podcasts/fe6c12ec-fc14-11f1-998a-33ba94c28994/image/380b5a1216551610b1154fb7699f2a92.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+    },
+    {
+      "url": "https://podcasts.apple.com/us/podcast/marvel/id1050462261?i=1000428067480&uo=4",
+      "why": "With Avengers: Doomsday setting box office records this weekend, Acquired's deep dive on how Marvel built its characters and business is worth revisiting.",
+      "show": "Acquired",
+      "title": "Marvel",
+      "published": "2016-12-05",
+      "duration": "1h 19m",
+      "apple": "https://podcasts.apple.com/us/podcast/marvel/id1050462261?i=1000428067480&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "IGArchitects stacks metal-clad boxes to create a compact family home in Tokyo",
+    "url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects",
+    "tldr": "Japanese studio IGArchitects arranged a family home on a tight Tokyo site as a series of overlapping boxes, fitting in two grand pianos, a car space and a rooftop terrace.",
+    "source": "Dezeen",
+    "published": "2026-12-20T11:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential-sq_dezeen_2364_col_0-1024x1024.jpg"
+  }
+}
