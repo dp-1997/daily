@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-22",
+  "front": [
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "tldr": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6 at the same prices as before. Opus 5.6 has taken the top spot on the Artificial Analysis Intelligence Index, at under half the cost per task of Fable 5.2.",
+      "source": "Simon Willison",
+      "published": "2026-12-21T23:47:39.000Z",
+      "image": "https://static.simonwillison.net/static/2026/claude-audio.webp"
+    },
+    {
+      "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+      "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+      "tldr": "SpaceX caught Flight 16's Super Heavy booster back at the launch tower, its second successful double-catch attempt. It will try to catch the Starship upper stage next.",
+      "source": "Engadget",
+      "published": "2026-12-22T02:11:05.000Z",
+      "image": "https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg"
+    },
+    {
+      "title": "The 'Dune: Part Three' opening battle required the largest LED wall ever built to bring Icelandic beaches to a Budapest backlot",
+      "url": "https://www.indiewire.com/features/podcast/dune-3-inside-opening-battle-1235237924",
+      "tldr": "Denis Villeneuve's team built the largest LED wall used in film production to recreate Icelandic beaches on a backlot outside Budapest, for Dune: Part Three's opening battle.",
+      "source": "IndieWire",
+      "published": "2026-12-21T23:02:28.000Z",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB098.jpg?w=650"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "tldr": "OpenAI has launched Voyager, a programme giving selected companies and researchers early access to its next big capability leaps, aimed at longstanding research problems.",
+          "source": "OpenAI",
+          "published": "2026-12-21T14:00:00.000Z",
+          "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "tldr": "In two new preprints, physicists describe using GPT-Ada to model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "source": "OpenAI",
+          "published": "2026-12-21T06:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill"
+        },
+        {
+          "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+          "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+          "tldr": "Meta has launched Muse Network, which lets a user's Muse assistant talk to a friend's Muse to coordinate plans, such as finding a free evening for dinner.",
+          "source": "Engadget",
+          "published": "2026-12-21T23:50:55.000Z",
+          "image": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg"
+        },
+        {
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+          "tldr": "Earendil, maker of the coding harness Pi, has raised $25 million in seed funding and released Pi Roam, an open source operating system built for AI agents.",
+          "source": "TechCrunch",
+          "published": "2026-12-21T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+          "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+          "tldr": "Slate Auto has started building its stripped-back, unpainted grey electric pickup, betting that some buyers want a simple, low-cost truck instead of the gadget-heavy EVs most rivals sell.",
+          "source": "TechCrunch",
+          "published": "2026-12-21T21:31:09.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800"
+        },
+        {
+          "title": "Epic Games bans the use of its game code and content for AI training",
+          "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training",
+          "tldr": "Epic Games has banned use of its game code and content to train AI models, even as it keeps using AI itself to help make its own games.",
+          "source": "Engadget",
+          "published": "2026-12-21T21:33:20.000Z",
+          "image": "https://www.engadget.com/img/gallery/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/l-intro-1797888001.jpg"
+        },
+        {
+          "title": "Less diligence, smaller stakes: how VC has changed in the last decade",
+          "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+          "tldr": "Venture investors are moving faster with less homework than a decade ago, and settling for far smaller stakes in startups, though even a sliver can now be worth a fortune.",
+          "source": "TechCrunch",
+          "published": "2026-12-21T21:41:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080"
+        },
+        {
+          "title": "Samsung unveils 2027 soundbar lineup ahead of CES",
+          "url": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces",
+          "tldr": "Samsung has previewed its 2027 soundbar lineup ahead of CES, led by the HW-Q1000J, which adds ground-level effects such as footsteps to the audio field.",
+          "source": "Engadget",
+          "published": "2026-12-21T23:00:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/l-intro-1797882895.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "iOS 27's Find My app adds custom sharing durations",
+          "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for",
+          "tldr": "iOS 27 lets Find My users set a custom duration when sharing their location with someone, rather than choosing only from preset options.",
+          "source": "9to5Mac",
+          "published": "2026-12-21T21:22:23.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/find-my-27.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "X for iPhone rolls out its Liquid Glass redesign",
+          "url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone",
+          "tldr": "X has begun rolling out its Liquid Glass redesign to all iPhone users, after a lengthy limited test of the look.",
+          "source": "9to5Mac",
+          "published": "2026-12-21T21:11:27.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/07/Twitter-X-App-Store.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "30 years ago: Apple acquires NeXT and brings back Steve Jobs",
+          "url": "https://www.macrumors.com/2026/12/21/30-years-ago-apple-brings-back-steve-jobs",
+          "tldr": "Monday marked 30 years since Apple agreed to buy NeXT for $400 million, the deal that brought Steve Jobs back to the company he had left over a decade earlier.",
+          "source": "MacRumors",
+          "published": "2026-12-21T14:36:39.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/Apple-NeXT-Logos.jpg"
+        },
+        {
+          "title": "Apple TV breaks viewership records with two new premieres",
+          "url": "https://9to5mac.com/2026/12/21/apple-tv-just-broke-viewership-records-with-two-new-premieres",
+          "tldr": "Apple TV says two recent premieres have set new all-time viewership records for the service, one in Unscripted and one in Kids & Family.",
+          "source": "9to5Mac",
+          "published": "2026-12-21T20:50:16.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-fi-field-trees.jpg?quality=82&strip=all&w=1600"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Dune: Part Three's Chani book changes explained by director Denis Villeneuve",
+          "url": "https://www.slashfilm.com/2352368/dune-part-three-chani-book-changed-explained-director-denis-villeneuve",
+          "tldr": "Denis Villeneuve says he deliberately made Chani a more active character in Dune: Part Three than she is in Frank Herbert's Dune Messiah, the book it adapts.",
+          "source": "/Film",
+          "published": "2026-12-21T23:00:00.000Z",
+          "image": "https://www.slashfilm.com/img/gallery/dune-part-threes-chani-book-changes-explained-by-director-denis-villeneuve/l-intro-1797866925.jpg"
+        },
+        {
+          "title": "Brad Bird on supporting original films and the price of fame",
+          "url": "https://deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119",
+          "tldr": "Brad Bird says he expected Ray Gunn to be his first film, but spent three decades waiting for a studio to back his animated detective story.",
+          "source": "Deadline",
+          "published": "2026-12-21T23:32:11.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/RAYgUNN.jpg"
+        },
+        {
+          "title": "Florence Pugh sets a box office record thanks to Avengers and Dune",
+          "url": "https://www.slashfilm.com/2353400/florence-pugh-box-office-record-avengers-dune",
+          "tldr": "Florence Pugh's roles in Avengers: Doomsday and Dune: Part Three have given her a box office record that will be very difficult for another actor to beat.",
+          "source": "/Film",
+          "published": "2026-12-21T21:58:55.000Z",
+          "image": "https://www.slashfilm.com/img/gallery/florence-pugh-owns-an-incredible-box-office-record-thanks-to-avengers-and-dune/l-intro-1797890026.jpg"
+        },
+        {
+          "title": "The Background Guy: Lance Henriksen (1940-2026)",
+          "url": "https://www.rogerebert.com/tributes/the-background-guy-lance-henriksen-1940-2026",
+          "tldr": "A tribute to Lance Henriksen, who appeared in Terminator, Alien and Predator, probably the only actor killed on screen by all three franchises.",
+          "source": "RogerEbert.com",
+          "published": "2026-12-21T18:17:36.000Z",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Tatum saves his best for last as Celtics beat Pistons",
+          "url": "https://www.celticsblog.com/celtics-analysis/152956/10-takeaways-as-tatum-saves-his-best-for-last-against-the-pistons",
+          "tldr": "Jayson Tatum again came up big as the Celtics beat the Pistons 118-115, their ninth straight win, needing more effort than some of their recent games.",
+          "source": "CelticsBlog",
+          "published": "2026-12-21T14:44:34.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310266713.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Celtics star Jayson Tatum earns Eastern Conference Player of the Week honours",
+          "url": "https://www.celticsblog.com/celtics-highlights/152994/celtics-star-jayson-tatum-eastern-conference-player-of-week-honors-news",
+          "tldr": "Jayson Tatum has been named the NBA's Eastern Conference Player of the Week, in a week CelticsBlog calls a clear-cut choice among several deserving candidates.",
+          "source": "CelticsBlog",
+          "published": "2026-12-21T22:53:44.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2309577615.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots place T Caleb Lomu on injured reserve",
+          "url": "https://www.patriots.com/news/patriots-place-t-caleb-lomu-on-injured-reserve",
+          "tldr": "The Patriots have placed first-round rookie tackle Caleb Lomu on injured reserve with a knee injury, ending his debut season early.",
+          "source": "Patriots.com",
+          "published": "2026-12-21T21:00:00.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/gnatzcpqynoo5s2umeal.png"
+        },
+        {
+          "tag": "F1",
+          "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+          "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219",
+          "tldr": "Aston Martin has brought in former Honda F1 engineer David George to strengthen its power unit work, as team principal Andy Cowell leaves the Silverstone team.",
+          "source": "Autosport",
+          "published": "2026-12-21T13:38:29.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-to-use-perplexity-in-your-pm",
+    "why": "With AI agents dominating today's headlines, a practical look at 27 concrete prompts for putting an AI research tool to work in product and marketing.",
+    "title": "How to use Perplexity in your PM work",
+    "subtitle": "27 examples (with actual prompts) of how product managers are using the AI-powered search engine today",
+    "published": "2024-06-11",
+    "words": 895,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1fde139e-dc49-4a91-ae41-7e757873532b_1920x1440.png",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/440-the-most-inspiring-autobiography-ive-ever-read/id1141877104?i=1000802535460&uo=4",
+      "why": "A builder's story of relentless persistence, in the same spirit as today's Apple and Dune craft stories.",
+      "show": "Founders",
+      "title": "#440 The Most Inspiring Autobiography I've Ever Read: Born of This Land: Chung Ju-yung",
+      "published": "2026-11-17",
+      "duration": "50m",
+      "apple": "https://podcasts.apple.com/us/podcast/440-the-most-inspiring-autobiography-ive-ever-read/id1141877104?i=1000802535460&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/brian-armstrong-2",
+      "why": "Brian Armstrong on building Coinbase through uncertainty, a fitting companion to today's run of product launches.",
+      "show": "David Senra",
+      "title": "Why the Game of Life Should Be Difficult | Brian Armstrong, Coinbase",
+      "published": "2026-11-18",
+      "duration": "1h 00m",
+      "apple": "https://podcasts.apple.com/us/podcast/why-the-game-of-life-should-be-difficult-brian/id1836497887?i=1000802663099&uo=4",
+      "page": "https://www.davidsenra.com/episode/brian-armstrong-2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/75/65/8e/75658ea2-99f9-ec86-c1de-c2d0ece78580/mza_7455711338553593348.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=NuoEkfIkKX4"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/seinfeld",
+      "why": "The business of one of entertainment's most enduring shows, a nice match for today's film craft stories.",
+      "show": "Acquired",
+      "title": "Seinfeld",
+      "published": "2026-10-19",
+      "duration": "3h 50m",
+      "apple": "https://podcasts.apple.com/us/podcast/seinfeld/id1050462261?i=1000797010256&uo=4",
+      "page": "https://www.acquired.fm/episodes/seinfeld",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/36/c4/9036c494-e46d-6a71-6c82-281cc1b7a6e3/mza_10964486558370967940.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Micro launches \"world's smallest SUV\"",
+    "url": "https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv",
+    "tldr": "Micro, maker of the viral Microlino bubble car, has unveiled an electric SUV just under three metres long, with four-wheel drive packed into a tiny footprint.",
+    "source": "Dezeen",
+    "published": "2026-12-21T11:15:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/sq-microverdi-micro-suv_dezeen_2364_col_0-1024x1024.jpg"
+  }
+}
