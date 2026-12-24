@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-24",
+  "note": "It's Christmas Eve, so today's edition runs a little lighter than usual.",
+  "front": [
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "tldr": "Two new reports describe Anthropic, now publicly traded, as run day to day by tens of thousands of AI agents, with staff racing to keep pace with them, according to employees.",
+      "source": "TechCrunch",
+      "published": "2026-12-23T18:51:10.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+    },
+    {
+      "title": "Here's every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
+      "url": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026",
+      "tldr": "Apple TV's shows and films picked up almost 300 awards in 2026, including a Tony for the stage version of Schmigadoon!, finally completing the streamer's EGOT.",
+      "source": "9to5Mac",
+      "published": "2026-12-23T21:18:04.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&w=1600"
+    },
+    {
+      "title": "Jayson Tatum's clutch heroics extend Boston's win streak in 107-104 OT win over Trail Blazers",
+      "url": "https://www.celticsblog.com/celtics-scores-results/153143/jayson-tatums-clutch-heroics-extend-bostons-win-streak-in-107-104-ot-win-over-trail-blazers",
+      "tldr": "Boston rallied past Portland 107-104 in overtime on Wednesday, with Jayson Tatum leading the way as the Celtics extended their home winning streak.",
+      "source": "CelticsBlog",
+      "published": "2026-12-24T03:25:47.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310682345.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Claude Code went from a low single digit to nearly 100% of code merged at Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+          "tldr": "Boris Cherny says Claude Code wrote a low single digit percentage of code merged at Anthropic when it launched in February 2025, fifteen months later over 80%, and today nearly all of it.",
+          "source": "Simon Willison",
+          "published": "2026-12-23T10:29:47.000Z",
+          "image": ""
+        },
+        {
+          "title": "Datasette Edit (Datasette Advent Day 23)",
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+          "tldr": "Simon Willison's Datasette Advent continues with Datasette Edit, a new way to create, modify and clean SQLite database files at edit.datasette.io.",
+          "source": "Simon Willison",
+          "published": "2026-12-23T23:55:15.000Z",
+          "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg"
+        },
+        {
+          "title": "OpenAI shows how artists can use AI to create fully editable animations",
+          "url": "https://openai.com/index/animating-worlds",
+          "tldr": "OpenAI published a deeper preview of tools that let artists create and refine fully editable animations using AI.",
+          "source": "OpenAI",
+          "published": "2026-12-23T00:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill"
+        },
+        {
+          "title": "OpenAI investigates surprising creative behaviour in teams of AI agents",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "tldr": "OpenAI examined unexpected creative and social behaviour that emerges in teams of AI agents working together, and considers what it means for keeping such systems aligned and controllable.",
+          "source": "OpenAI",
+          "published": "2026-12-23T00:00:00.000Z",
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+          "tldr": "Tesla delivered its first Cybercab, a two-seater robotaxi without a steering wheel or pedals, to a private customer, even as a federal investigation into the vehicle continues.",
+          "source": "TechCrunch",
+          "published": "2026-12-23T19:27:01.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856"
+        },
+        {
+          "title": "Inside Lucid's factory, where luxury EVs and robotaxis are born side by side",
+          "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber",
+          "tldr": "Lucid has shipped its first batch of commercial-ready robotaxis to California for its Uber and Nuro partnership, under 18 months after the deal was announced.",
+          "source": "TechCrunch",
+          "published": "2026-12-23T14:24:32.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675"
+        },
+        {
+          "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
+          "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027",
+          "tldr": "Samsung Display's newest QD-OLED panel reaches a peak brightness of 5,200 nits and will arrive in four sizes up to 83 inches, the company said ahead of CES 2027.",
+          "source": "Engadget",
+          "published": "2026-12-23T11:47:23.000Z",
+          "image": "https://www.engadget.com/img/gallery/samsung-display-teases-bigger-and-brighter-qd-oled-tvs-for-ces-2027/l-intro-1798026288.jpg"
+        },
+        {
+          "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+          "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest",
+          "tldr": "A new $99 device ships with only six preloaded apps, leaving owners to vibe code whatever else they want, Engadget reports, questioning whether it still counts as a phone.",
+          "source": "Engadget",
+          "published": "2026-12-23T16:00:54.000Z",
+          "image": "https://www.engadget.com/img/gallery/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/l-intro-1798041362.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
+          "url": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026",
+          "tldr": "Apple is offering free two-hour delivery on eligible, in-stock products through noon local time today, handy for last-minute Christmas Eve shopping.",
+          "source": "MacRumors",
+          "published": "2026-12-24T00:10:57.000Z",
+          "image": "https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg"
+        },
+        {
+          "title": "Apple TV Show 'Severance' Now Has Playing Cards",
+          "url": "https://www.macrumors.com/2026/12/23/severance-playing-cards",
+          "tldr": "Theory11 has released a 52-card deck inspired by Apple TV's Severance, featuring custom artwork of characters Mark, Helly and Irving.",
+          "source": "MacRumors",
+          "published": "2026-12-23T19:30:31.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/Severance-Playing-Cards-Feature-2.jpg"
+        },
+        {
+          "title": "iOS 27.4 release date: Here's when to expect new iPhone features",
+          "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features",
+          "tldr": "9to5Mac outlines when iOS 27.4, the next major iPhone software update, is expected to land and what new features it is likely to bring.",
+          "source": "9to5Mac",
+          "published": "2026-12-23T19:45:07.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
+          "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked",
+          "tldr": "Apple's TikTok account was apparently breached and its @apple username reassigned to another account, MacRumors reports, before the issue was fixed.",
+          "source": "MacRumors",
+          "published": "2026-12-23T17:09:03.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/apple-tiktok-account-hacked.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Jesse Eisenberg On Making His 'Debut' And Becoming A Quintuple Showbiz Threat",
+          "url": "https://deadline.com/video/jesse-eisenberg-career-interview-the-debut",
+          "tldr": "Jesse Eisenberg discusses his new film The Debut, which had A24's second-highest limited opening ever and has earned six Golden Globe nominations, ahead of its wide release on Christmas Day.",
+          "source": "Deadline",
+          "published": "2026-12-23T19:00:53.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/Jesse-Eisenberg-The-Actors-Side.png"
+        },
+        {
+          "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already 'Perfect'",
+          "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143",
+          "tldr": "Before creating Yellowstone, Taylor Sheridan coached a 17-year-old Jennifer Lawrence and refunded her family's money, telling her mother she already had an Academy Award in her future, Variety reports.",
+          "source": "Variety",
+          "published": "2026-12-24T03:51:12.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/jlaw-taylor-sheridan.jpg"
+        },
+        {
+          "title": "Clint Eastwood's Film Philosophy Explained: 'Bird Shot vs. Rifle'",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-philosophy-explained-1236783176",
+          "tldr": "A former Hollywood Reporter writer recalls Clint Eastwood's exacting directing style: knowing when he had the shot, rather than guessing, as the industry reflects on his career.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-23T17:25:00.000Z",
+          "image": ""
+        },
+        {
+          "title": "'Werwulf' Gets Mixed Reviews: Here's What the Critics Are Saying",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996",
+          "tldr": "Robert Eggers' new horror film Werwulf, starring Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe, is getting mixed reviews from critics ahead of its Christmas Day release.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-24T00:50:36.000Z",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Payton Pritchard is 'a little bit softer now.' Just not on the court.",
+          "url": "https://www.celticsblog.com/boston-celtics-news/153025/payton-pritchard-celtics-fatherhood",
+          "tldr": "Payton Pritchard missed three games, his longest absence from the Celtics in three years, after the birth of his daughter Parker, before returning to the court.",
+          "source": "CelticsBlog",
+          "published": "2026-12-23T14:23:58.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310625754.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Maine Celtics win winter showcase championship",
+          "url": "https://www.celticsblog.com/boston-celtics-news/153064/maine-celtics-win-winter-showcase-championship",
+          "tldr": "The Maine Celtics beat the Sioux Falls Skyforce 132-123 to win the NBA G League Winter Showcase Tournament championship.",
+          "source": "CelticsBlog",
+          "published": "2026-12-23T05:13:57.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310543190.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots' Tommy DeVito secures AFC Offensive Player of the Week",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/148300/patriots-tommy-devito-named-afc-offensive-player-of-week-15-chiefs",
+          "tldr": "Tommy DeVito was named AFC Offensive Player of the Week after leading New England's upset win over the Kansas City Chiefs at Arrowhead Stadium on Monday night.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-23T18:02:16.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2311294638.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Arvid Lindblad and family volunteer at London homelessness charity",
+          "url": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666",
+          "tldr": "Formula 1 rookie Arvid Lindblad swapped the paddock for a charity kitchen, volunteering with his mother and brother at London homelessness charity The Passage.",
+          "source": "Motorsport.com",
+          "published": "2026-12-23T19:00:04.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0ZqAQvR6/s6/arvid-lindblad-racing-bulls-a10884666-b708-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662",
+          "tldr": "McLaren's Oscar Piastri shared photos and video of a snowy winter rally drive in a Subaru, trading his usual Formula 1 circuits during the off-season break.",
+          "source": "Motorsport.com",
+          "published": "2026-12-23T17:04:41.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0o5PDx1Y/s6/oscar-piastri-mclaren-a10884662-b708-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen's sim racers had 'never seen anything like' his radio with Gianpiero Lambiase",
+          "url": "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606",
+          "tldr": "Over a decade and 75 grand prix wins together, Max Verstappen and race engineer Gianpiero Lambiase reflected on their pitwall shorthand in Red Bull's farewell Talking Bull episode.",
+          "source": "Motorsport.com",
+          "published": "2026-12-23T16:00:02.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YXypxl76/s6/max-verstappen-red-bull-racing-a10883606-b707-2.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox looking for Garrett Crochet to return to ace form atop 2027 rotation with Payton Tolle, Ranger Suarez",
+          "url": "https://www.boston.com/sports/boston-red-sox/2026/12/23/red-sox-rotation-2027-garrett-crochet",
+          "tldr": "Boston is hoping Garrett Crochet returns to ace form at the top of its 2027 rotation alongside Payton Tolle and Ranger Suarez, though questions remain beyond that trio.",
+          "source": "Boston.com",
+          "published": "2026-12-23T14:17:12.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/06/s3___bgmp-arc_arc-feeds_generic-photos_to-arc_LEE041926soxtigers6SPTS-1-6a29f5bfe8eec-850x638.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/five-principles-for-successfully",
+    "why": "A quiet Christmas Eve read on the kind of skip-level leadership that separates the great product operators Damian studies from the rest.",
+    "title": "Five principles for successfully managing managers",
+    "subtitle": "Why skip leads are the load-bearing pillars of your organization",
+    "published": "2025-05-20",
+    "words": 3052,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0afba8e7-e98c-40d9-89c3-b9a1c50d5730_2912x2129.jpeg",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/433-how-michael-bloomberg-works/id1141877104?i=1000789605191&uo=4",
+      "why": "Bloomberg built a media and data empire out of a trading-floor idea, a journalist-turned-operator story close to Damian's own path.",
+      "show": "Founders",
+      "title": "#433 How Michael Bloomberg Works",
+      "published": "2026-09-14",
+      "duration": "49m",
+      "apple": "https://podcasts.apple.com/us/podcast/433-how-michael-bloomberg-works/id1141877104?i=1000789605191&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/jordi-hays-john-coogan-tbpn",
+      "why": "This week's new episode: the TBPN hosts on building a daily media show from nothing, a launch-and-storytelling story Damian will recognise.",
+      "show": "David Senra",
+      "title": "A Media & Marketing Masterclass | Jordi Hays & John Coogan, TBPN",
+      "published": "2026-12-23",
+      "duration": "1h 09m",
+      "apple": "https://podcasts.apple.com/us/podcast/a-media-marketing-masterclass-jordi-hays-john-coogan-tbpn/id1836497887?i=1000809031780&uo=4",
+      "page": "https://www.davidsenra.com/episode/jordi-hays-john-coogan-tbpn",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/24/c5/8d/24c58de7-ea0e-15aa-80c1-97636f929ca1/mza_1589222282343824455.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/trader-joes",
+      "why": "Trader Joe's built a cult following on product and positioning rather than marketing spend, the exact story-inside-the-product idea Damian works from.",
+      "show": "Acquired",
+      "title": "Trader Joe’s",
+      "published": "2025-10-27",
+      "duration": "3h 18m",
+      "apple": "https://podcasts.apple.com/us/podcast/trader-joes/id1050462261?i=1000733630276&uo=4",
+      "page": "https://www.acquired.fm/episodes/trader-joes",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/31/51/833151a1-d31b-b277-db05-d44c1cc9a3d9/mza_10997712225950733623.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "'Exceptionally crafted' rammed-earth house wins RIBA House of the Year 2026",
+    "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth",
+    "tldr": "A rural British home built from earth dug from its own site, designed by Tuckey Design Studio, has won the Royal Institute of British Architects' House of the Year.",
+    "source": "Dezeen",
+    "published": "2026-12-23T21:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg"
+  }
+}
