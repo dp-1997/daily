@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-25",
+  "note": "It's Christmas Day, so today's edition runs quieter than usual.",
+  "front": [
+    {
+      "title": "WhatsApp rolls out quantum-resistant encryption",
+      "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption",
+      "tldr": "WhatsApp has begun rolling out quantum-resistant encryption for one-to-one chats on iPhone, Android and the web. Meta said the rollout started on Monday, getting ahead of future quantum computers that could break today's encryption.",
+      "source": "MacRumors",
+      "published": "2026-12-24T14:56:39.000Z",
+      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg"
+    },
+    {
+      "title": "Robert Eggers explains Werwulf's disturbing transformation scene, and why it's a Christmas film",
+      "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810",
+      "tldr": "Robert Eggers says Focus Features was 'very courageous' to greenlight Werwulf, his bleakest film yet, released this Christmas Day. He discusses the film's disturbing transformation scene and why he considers it a Christmas film.",
+      "source": "Variety",
+      "published": "2026-12-24T18:00:00.000Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDWERW_UC025.jpg"
+    },
+    {
+      "title": "A very Celtics Christmas Carol",
+      "url": "https://www.celticsblog.com/celtics-features-profiles/153120/a-very-celtics-christmas-carol",
+      "tldr": "CelticsBlog's Christmas-themed review credits Brad Stevens with building a Celtics team that has won the NBA Cup and the best record in the Eastern Conference, while beating rivals through December.",
+      "source": "CelticsBlog",
+      "published": "2026-12-24T15:00:00.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2190126902.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Sharing SQLite databases with others on dbshare.town",
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+          "tldr": "Alex Garcia's dbshare.town lets people publish and share SQLite databases using the AT Protocol, Simon Willison writes on day 24 of his Datasette Advent series.",
+          "source": "Simon Willison",
+          "published": "2026-12-24T22:58:15.000Z",
+          "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg"
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+          "tldr": "Things, the popular to-do app, now lets users ask ChatGPT or Claude to create tasks, organise projects and manage their schedule directly inside the app, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-24T15:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
+        },
+        {
+          "title": "Maven Pet turns your dog's collar into a Fitbit with a chatbot",
+          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
+          "tldr": "Maven Pet is a dog collar that tracks vitals and pairs with a chatbot, letting owners ask an AI about their pet's health data, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-24T16:38:02.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "4 new Tesla models making their debut in 2027",
+          "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027",
+          "tldr": "Engadget outlines what Tesla has planned for 2027: minor refreshes, a new model variant, an entirely new car, and the discontinuation of one of its most divisive models.",
+          "source": "Engadget",
+          "published": "2026-12-24T21:00:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg"
+        },
+        {
+          "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+          "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first",
+          "tldr": "Won-Joon Choi, Samsung's newly appointed mobile chief succeeding TM Roh, says he wants current Galaxy owners to feel valued again and get people excited about upgrading their phones.",
+          "source": "Engadget",
+          "published": "2026-12-24T15:45:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/samsungs-new-mobile-chief-says-he-will-put-existing-galaxy-users-first/l-intro-1798064086.jpg"
+        },
+        {
+          "title": "Tesla makes its first Cybercab delivery to an external customer",
+          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer",
+          "tldr": "Tesla delivered its first Cybercab for personal use to an outside customer, just over a month after the robotaxi-styled car began taking orders, Engadget reports.",
+          "source": "Engadget",
+          "published": "2026-12-24T09:29:46.000Z",
+          "image": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/l-intro-1798104342.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple TV reportedly cancels multiple shows, including 'Dark Matter' and 'Loot'",
+          "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot",
+          "tldr": "Apple TV has reportedly cancelled nine more shows, including Dark Matter and Loot, after already dropping Palm Royale and passing on a second season of Dope Thief, 9to5Mac reports.",
+          "source": "9to5Mac",
+          "published": "2026-12-24T19:29:29.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-02.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Apple Watch gets new fitness-focused ad: 'Quitting is comfortable, don't give in'",
+          "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in",
+          "tldr": "Apple has released a new Apple Watch Series 12 advert built around New Year's resolutions, showing people working out as pillows fall from the sky when they succumb to comfort.",
+          "source": "9to5Mac",
+          "published": "2026-12-24T18:08:37.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Smart glasses backlash continues, with a ban ahead of Apple Glasses launch",
+          "url": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch",
+          "tldr": "Privacy backlash against smart glasses continues: one European country has imposed an immediate ban on sales of Meta's glasses, with others likely to follow, ahead of Apple's own glasses launch.",
+          "source": "9to5Mac",
+          "published": "2026-12-24T13:22:14.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-glasses-02.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Walmart to complete Apple Pay rollout by early 2027",
+          "url": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027",
+          "tldr": "Walmart will finish rolling out Apple Pay and Google Pay across its US stores by early 2027, having started accepting tap-to-pay at some Walmart and Sam's Club locations in August.",
+          "source": "MacRumors",
+          "published": "2026-12-24T14:59:53.000Z",
+          "image": "https://images.macrumors.com/article-new/2025/01/Apple-Pay-Walmart-Feature.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Clint Eastwood remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and more",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675",
+          "tldr": "Clint Eastwood, the actor and four-time Oscar-winning director, died on Tuesday, The Hollywood Reporter reports. Tributes have followed from Leonardo DiCaprio, Morgan Freeman, Hilary Swank and others in Hollywood.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-24T04:08:21.000Z",
+          "image": ""
+        },
+        {
+          "title": "'Jumanji: Open World' to lead new Christmas box office options as 'Doomsday' eyes repeat win",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705",
+          "tldr": "New Christmas releases Werwulf, Mr. Irrelevant and The Angry Birds Movie 3 open this holiday frame, while Jumanji: Open World is tipped to lead them as Avengers: Doomsday eyes another win, The Hollywood Reporter reports.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-24T21:27:35.000Z",
+          "image": ""
+        },
+        {
+          "title": "'Avengers: Doomsday' and 'Dune: Part Three' push India's record box office year even higher",
+          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187",
+          "tldr": "India is having its biggest box office year on record, built on fuller cinemas and pricier tickets, with multiplex executives at PVR Inox and Cinepolis India betting on continued Hollywood growth, Variety reports.",
+          "source": "Variety",
+          "published": "2026-12-24T09:56:33.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg"
+        },
+        {
+          "title": "Felicia Day's 'The Guild: Ren Faire'd' feature film reunites original cast",
+          "url": "https://deadline.com/2026/12/felicia-day-the-guild-movie-1237258156",
+          "tldr": "Felicia Day has turned her web series The Guild into a feature film, The Guild: Ren Faire'd, reuniting the original cast for the show's 20th anniversary, Deadline reports.",
+          "source": "Deadline",
+          "published": "2026-12-24T18:03:53.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/Felicia-Day-photo-credit-Emily-Sandifer-copy.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Jayson Tatum overcomes early struggles to bury the Trail Blazers in OT",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/24/celtics-trail-blazers-takeaways-jayson-tatum-joe-mazzulla",
+          "tldr": "Tatum missed eight of his first nine three-point attempts but hit the one that mattered, as the Celtics beat the Trail Blazers in overtime for their 10th straight win in the series, Boston.com reports.",
+          "source": "Boston.com",
+          "published": "2026-12-24T12:58:45.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Jayson-Tatum-Celtics-Trail-Blazers-1-6b2d160ea2aac-850x638.jpg"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Jayson Tatum might be the NBA's best clutch player, and there's a simple reason why",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/24/jayson-tatum-clutch-kobe-bryant",
+          "tldr": "Boston.com argues Jayson Tatum is among the NBA's best clutch performers, noting his shooting percentages rise sharply as game time runs down.",
+          "source": "Boston.com",
+          "published": "2026-12-24T17:29:56.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/10/CCHOSVFQ6SE5JXB75ZESFSOW6M-6ae16411a9643-850x638.jpg"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Neemias Queta is a sneaky three-point marksman: what we learned from Celtics' win over Blazers",
+          "url": "https://www.masslive.com/celtics/2026/12/neemias-queta-is-sneaky-3-point-marksman-what-we-learned-from-celtics-win-over-blazers.html",
+          "tldr": "Celtics centre Neemias Queta went three for three from three-point range against the Trail Blazers, MassLive reports, as Boston overcame a tough offensive showing to win in overtime.",
+          "source": "MassLive",
+          "published": "2026-12-24T04:40:19.000Z",
+          "image": "https://www.masslive.com/resizer/v2/R37AL2KCTJA5PIIKXZLQKDDTIY.jpg?auth=06b26c730ab6abdcb38290e22b2172f6e3a3152201878b89adb511a98c786a12&smart=true&height=1200"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots playoff picture: rooting guide for Week 16 games",
+          "url": "https://www.patspulpit.com/new-england-patriots-opinion/148457/week-16-rooting-guide-best-outcome-playoff-odds",
+          "tldr": "Monday's win in Kansas City put the Patriots back in the NFL playoff picture, Pats Pulpit reports, with their Week 16 game offering a chance to stay there.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-25T01:17:43.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2311437045.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "After a classic win over Kansas City, can the Patriots keep it going against the Jets?",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/24/after-classic-win-over-kc-can-patriots-keep-it-going-vs-jets-plus-players-to-watch-and-a-prediction",
+          "tldr": "Boston.com previews the Patriots' Week 16 trip to face a Jets team that has won three of its last four games, warning that the momentum from New England's win over Kansas City could fade.",
+          "source": "Boston.com",
+          "published": "2026-12-24T13:10:03.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Broncos_Jets_Football_76844-6b2d183583be5-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots takeaways: Drake Maye returned to the sideline this week",
+          "url": "https://www.masslive.com/patriots/2026/12/patriots-takeaways-drake-maye-returns-to-sideline-as-patriots-prep-for-jets.html",
+          "tldr": "Drake Maye listened to every play call through an earpiece and gave backup Tommy DeVito tips during the win in Kansas City, MassLive reports, with coach Mike Vrabel focused on keeping his starter sharp.",
+          "source": "MassLive",
+          "published": "2026-12-24T19:08:18.000Z",
+          "image": "https://www.masslive.com/resizer/v2/5ZXPNGC24ZFETEFPHVKPMYCGUQ.jpg?auth=62a3c901cf5c24bb500d7291a29cb5c64969be5f823e37e5efe348e6ed15736e&smart=true&height=1200"
+        },
+        {
+          "tag": "F1",
+          "title": "2026 in stats: Antonelli's achievement, Red Bull-Ford's triumph and more",
+          "url": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more",
+          "tldr": "Andrea Kimi Antonelli had a record-breaking run to the 2026 title, RaceFans reports, among the season's most notable statistics covering Red Bull-Ford and Hirakawa.",
+          "source": "RaceFans",
+          "published": "2026-12-24T07:15:21.000Z",
+          "image": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-mexico-podium.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "The 2026 Formula 1 awards",
+          "url": "https://www.skysports.com/f1/news/12433/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
+          "tldr": "Formula 1 crowned Kimi Antonelli as its 36th different, and youngest-ever, world champion this year, Sky Sports notes in its end-of-season awards for Mercedes' title-winning campaign.",
+          "source": "Sky Sports",
+          "published": "2026-12-24T06:00:00.000Z",
+          "image": "https://e2.365dm.com/26/11/1920x1080/skysports-kimi-antonelli-max-verstappen_7394380.jpg?20261101232351"
+        },
+        {
+          "tag": "F1",
+          "title": "What finally ended Red Bull's second team's historic underachievement",
+          "url": "https://www.the-race.com/formula-1/what-finally-ended-second-red-bull-teams-historic-underachievement",
+          "tldr": "No team has finished further below its potential than Red Bull's junior squad since joining F1, The Race reports, crediting one figure with finally ending that pattern in 2026.",
+          "source": "The Race",
+          "published": "2026-12-24T11:03:13.000Z",
+          "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/SI202610310717.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Former Red Sox pitcher Jon Lester deserves to be in the Hall of Fame",
+          "url": "https://www.overthemonster.com/red-sox-comentary/112531/former-red-sox-pitcher-jon-lester-deserves-to-be-the-hall-of-fame",
+          "tldr": "Over the Monster argues that former Red Sox pitcher Jon Lester has done enough in his career to deserve a place in the Baseball Hall of Fame.",
+          "source": "Over the Monster",
+          "published": "2026-12-24T17:00:00.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2025/09/gettyimages-186640187.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-linear-builds-product",
+    "why": "A craft-and-taste-driven look at how Linear's CEO builds product, in the same judgment-over-metrics vein as the operators Damian studies.",
+    "title": "How Linear builds product",
+    "subtitle": "Karri Saarinen, co-founder and CEO, on taste over metrics, product teams over product managers, strategy over OKRs—and the importance of craft, profitability, and good judgment",
+    "published": "2023-09-26",
+    "words": 3414,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b378446-b636-4932-8505-e90569cc9f70_4950x3300.jpeg",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/the-life-of-jesus/id1141877104?i=1000742701602&uo=4",
+      "why": "Released on Christmas Eve, David Senra reads the story of Jesus's life from Paul Johnson's biography, a fitting pick for today.",
+      "show": "Founders",
+      "title": "The Life of Jesus",
+      "published": "2026-12-24",
+      "duration": "34m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-life-of-jesus/id1141877104?i=1000742701602&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/tobi-lutke-2",
+      "why": "Tobi Lutke on AI and founders ties directly into today's AI stories about agents and industry leadership.",
+      "show": "David Senra",
+      "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify",
+      "published": "2026-11-22",
+      "duration": "1h 10m",
+      "apple": "https://podcasts.apple.com/us/podcast/jensen-huang-ai-why-founders-are-irreplaceable-tobi/id1836497887?i=1000803394783&uo=4",
+      "page": "https://www.davidsenra.com/episode/tobi-lutke-2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c9/64/88/c96488db-2a66-f10e-9f64-5c4f09f95bae/mza_5412129933096366028.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=w0oOxs0WKNk"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/10-years-of-acquired-with-michael-lewis",
+      "why": "A milestone episode with master storyteller Michael Lewis, resonant with Damian's broadcast journalism background.",
+      "show": "Acquired",
+      "title": "10 Years of Acquired (with Michael Lewis)",
+      "published": "2025-12-15",
+      "duration": "2h 38m",
+      "apple": "https://podcasts.apple.com/us/podcast/10-years-of-acquired-with-michael-lewis/id1050462261?i=1000741297651&uo=4",
+      "page": "https://www.acquired.fm/episodes/10-years-of-acquired-with-michael-lewis",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5b/b3/bf/5bb3bf66-cb58-d65c-f994-74f680e2bb34/mza_10419917004390918792.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "MVRDV covers a Taiwan office building in more than 2,000 solar panels",
+    "url": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels",
+    "tldr": "Dutch studio MVRDV has completed Sun Rock, a self-sustaining office and maintenance building in Taichung layered with more than 2,000 photovoltaic panels, Dezeen reports.",
+    "source": "Dezeen",
+    "published": "2026-12-24T11:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/sun-rock-mvrdv-architecture-taiwan-solar-power-renewables-offices-workshop_dezeen_2364_sq-1024x1024.jpg"
+  }
+}
