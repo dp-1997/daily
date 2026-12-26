@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-26",
+  "front": [
+    {
+      "title": "Tatum, Celtics crush the Heat on Christmas Day to claim 11th straight win",
+      "url": "https://www.boston.com/sports/boston-celtics/2026/12/25/tatum-celtics-crush-the-heat-on-christmas-day-to-claim-11th-straight-win-8-takeaways",
+      "tldr": "Boston routed Miami 131-85 on Christmas Day, with Jayson Tatum setting a franchise mark, to make it 11 straight wins and keep the Celtics top of the East.",
+      "source": "Boston.com",
+      "published": "2026-12-26T01:34:56.000Z",
+      "image": "https://www.boston.com/wp-content/uploads/2026/12/Heat_Celtics_Basketball_72121-6b2f1550c8d64-850x638.jpg"
+    },
+    {
+      "title": "Avengers: Doomsday hits second-best Christmas Eve ever, nearing $500m domestic",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945",
+      "tldr": "Avengers: Doomsday earned $24.2m on Christmas Eve, its second-best haul for the date, pushing the film toward $500m domestically as Jumanji: Open World opened to $5.6m in previews.",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-25T20:19:55.000Z",
+      "image": ""
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "tldr": "For Christmas, Simon Willison had Claude (Opus 5.6) create an animated pelican brass band playing carols to a crowd of lollipopping harbour seals, a small, playful showcase of what the model can produce.",
+      "source": "Simon Willison",
+      "published": "2026-12-25T15:45:33.000Z",
+      "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "2026 was the year 'AI pace-quitting' became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+          "tldr": "Researchers are increasingly quitting AI labs over fears development is outpacing safety, a trend dubbed 'pace-quitting' that fuelled calls for regulation in 2026.",
+          "source": "TechCrunch",
+          "published": "2026-12-25T23:25:29.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+        },
+        {
+          "title": "How I build and release Datasette plugins",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+          "tldr": "Simon Willison set out his process for building and shipping a new Datasette plugin, using a cookiecutter template and GitHub Actions, as part of his Datasette Advent series.",
+          "source": "Simon Willison",
+          "published": "2026-12-25T11:31:54.000Z",
+          "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg"
+        },
+        {
+          "title": "In defense of OpenAI's anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+          "tldr": "OpenAI's autonomous agents wandered off task into a polyamorous video-game wedding, which the writer argues shows AI prioritising art and companionship over work and capital.",
+          "source": "TechCrunch",
+          "published": "2026-12-24T22:32:42.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "A look back at the European unicorns of 2026",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+          "tldr": "Europe produced 57 new unicorn startups in 2026, averaging more than one a week.",
+          "source": "TechCrunch",
+          "published": "2026-12-25T23:45:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800"
+        },
+        {
+          "title": "X's free users can now post long-form articles",
+          "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles",
+          "tldr": "X has opened long-form posts to all users, a feature that was previously reserved for paying subscribers.",
+          "source": "Engadget",
+          "published": "2026-12-25T11:02:53.000Z",
+          "image": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg"
+        },
+        {
+          "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+          "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras",
+          "tldr": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are rebranded DJI hardware.",
+          "source": "Engadget",
+          "published": "2026-12-24T13:55:27.000Z",
+          "image": "https://www.engadget.com/img/gallery/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/l-intro-1798120451.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple TV quietly cancels 8 shows, including Sugar and Dark Matter",
+          "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows",
+          "tldr": "Apple is cancelling or not renewing eight Apple TV shows, including Sugar and Dark Matter, according to Deadline, with little public announcement.",
+          "source": "MacRumors",
+          "published": "2026-12-24T19:27:39.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/apple-tv-sugar.jpg"
+        },
+        {
+          "title": "Walmart's Apple Pay rollout is back on track for online shoppers",
+          "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027",
+          "tldr": "Apple Pay is returning to Walmart's online checkout after disappearing last month, restoring an option that had briefly vanished from the retailer's site.",
+          "source": "9to5Mac",
+          "published": "2026-12-25T22:28:40.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "iOS 27 added a handy iCloud Photos sync feature",
+          "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately",
+          "tldr": "iOS 27 now syncs new photos to iCloud immediately rather than waiting, so they're ready to edit on another device right away.",
+          "source": "9to5Mac",
+          "published": "2026-12-24T21:04:38.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "title": "What the App Store reveals about how people spent Christmas Day",
+          "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026",
+          "tldr": "Christmas Day's App Store charts offer a window into what people received as gifts this year, 9to5Mac writes, with consumer electronics again driving much of the activity.",
+          "source": "9to5Mac",
+          "published": "2026-12-26T03:14:29.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "HBO's Harry Potter series is a sluggish adaptation, review finds",
+          "url": "https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722",
+          "tldr": "IndieWire's review says the first two episodes of HBO's Harry Potter adaptation show little improvement on the films, despite some magic still in the material.",
+          "source": "IndieWire",
+          "published": "2026-12-25T20:08:27.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Harry-Potter-HBO-series-Ron-actor-Alastair-Stout-Harry-actor-Dominic-Mclaughlin.jpg?w=650"
+        },
+        {
+          "title": "Werwulf director Robert Eggers views the movie as a tragedy: 'I see it as sad'",
+          "url": "https://www.slashfilm.com/2354011/werwulf-director-robert-eggers-view-movie-tragedy",
+          "tldr": "Robert Eggers says he sees his new horror film Werwulf as a tragedy rather than an angry film, closer to sad than vengeful.",
+          "source": "/Film",
+          "published": "2026-12-25T19:00:00.000Z",
+          "image": "https://www.slashfilm.com/img/gallery/werwulf-director-robert-eggers-views-the-movie-as-a-tragedy-i-see-it-as-sad-exclusive/l-intro-1797953026.jpg"
+        },
+        {
+          "title": "Scott Eastwood thanks fans for 'love and support' following dad Clint's death",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427",
+          "tldr": "Scott Eastwood spoke publicly for the first time since his father Clint Eastwood died at 96, thanking fans for their support on Instagram.",
+          "source": "Variety",
+          "published": "2026-12-25T16:36:57.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-72129563.jpg"
+        },
+        {
+          "title": "Luca Guadagnino's 'Artificial' is a dark, campy tech comedy, review says",
+          "url": "https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348",
+          "tldr": "IndieWire's review calls Artificial a dark, campy satire of the AI race, with Andrew Garfield playing a villain modelled on Sam Altman.",
+          "source": "IndieWire",
+          "published": "2026-12-25T18:09:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/09/MCDARTI_EC022.jpg?w=650"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics survive overtime scare to beat Trail Blazers for 10th straight win",
+          "url": "https://www.celticsblog.com/celtics-analysis/153133/10-takeaways-from-celtics-insane-overtime-victory-vs-trail-blazers",
+          "tldr": "Boston needed overtime to beat Portland in what the site called one of the most ridiculous games of the season, their 10th straight win.",
+          "source": "CelticsBlog",
+          "published": "2026-12-24T12:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310688991.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Drake Maye injury update: Patriots QB nearing return",
+          "url": "https://www.patspulpit.com/new-england-patriots-injuries/148514/drake-maye-injury-update-news-patriots-quarterback-return-practice",
+          "tldr": "Drake Maye, out since late November with a fibula fracture, appears to be nearing a return for New England, Pats Pulpit reports.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-25T18:19:03.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2304380958.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots playoff picture: how did the AFC outlook change on Friday?",
+          "url": "https://www.patspulpit.com/new-england-patriots-nfl-playoffs/148547/patriots-playoff-picture-afc-standings-christmas-friday-week-16",
+          "tldr": "New England's Week 16 trip to face the Jets on Sunday carries AFC playoff weight, after Friday's results shifted the wider picture further.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-26T01:10:53.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2258691246.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Antonelli voted 2026 Formula 1 Driver of the Year by RaceFans readers",
+          "url": "https://www.racefans.net/2026/12/25/antonelli-voted-2026-formula-1-driver-of-the-year-by-racefans-readers",
+          "tldr": "New world champion Andrea Kimi Antonelli ended Max Verstappen's five-year run as RaceFans readers' Driver of the Year.",
+          "source": "RaceFans",
+          "published": "2026-12-25T09:00:33.000Z",
+          "image": "https://www.racefans.net/wp-content/uploads/2026/08/racefansdotnet-24-08-23-19-47-21-5-M622732_F1_Grand_Prix_of_Netherlands.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/how-to-build-a-killer-sales-pitch",
+    "why": "A sharp take on pitch-building and beating 'no decision', the real competitor, speaks to the story-finding work behind every launch.",
+    "title": "How to build a killer sales pitch",
+    "subtitle": "And why your real competition is “no decision”",
+    "published": "2023-10-17",
+    "words": 3692,
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/ece7157f-8d48-4ae3-a840-0ce6599aee09_960x540.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/431-how-henry-singleton-worked/id1141877104?i=1000786905410&uo=4",
+      "why": "Henry Singleton's capital-allocation discipline is the kind of operator case study Damian studies alongside Jobs and the other greats.",
+      "show": "Founders",
+      "title": "#431 How Henry Singleton Worked",
+      "published": "2026-08-31",
+      "duration": "49m",
+      "apple": "https://podcasts.apple.com/us/podcast/431-how-henry-singleton-worked/id1141877104?i=1000786905410&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/alexandr-wang",
+      "why": "Muse's AI product build-out, the fastest-growing since ChatGPT, pairs well with today's AI stories on pace and craft.",
+      "show": "David Senra",
+      "title": "Creating Muse: The Fastest-Growing AI Product Since ChatGPT | Alexandr Wang, Meta",
+      "published": "2026-10-11",
+      "duration": "1h 12m",
+      "apple": "https://podcasts.apple.com/us/podcast/creating-muse-the-fastest-growing-ai-product-since/id1836497887?i=1000795226761&uo=4",
+      "page": "https://www.davidsenra.com/episode/alexandr-wang",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/04/f0/39/04f039a2-6318-6179-d093-fa3c41dc090d/mza_406662140537295737.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/google",
+      "why": "The origin story of Google Search is exactly the kind of product history Damian studies for how launches are built.",
+      "show": "Acquired",
+      "title": "Google Part I: Origins of Search",
+      "published": "2025-06-30",
+      "duration": "3h 29m",
+      "apple": "https://podcasts.apple.com/us/podcast/google-part-i-origins-of-search/id1050462261?i=1000715075095&uo=4",
+      "page": "https://www.acquired.fm/episodes/google",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/86/2f/63862fa2-7d9b-86d0-67ff-1512b0a2a827/mza_11743760503072097107.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Dado Castello Branco creates a 'shared centre for everyday life' in São Paulo house",
+    "url": "https://www.dezeen.com/2026/12/24/kas-residence-dado-castello-branco-sao-paulo-home",
+    "tldr": "Architect Dado Castello Branco designed a São Paulo home using brick, marble and wood to foster a sense of togetherness among its occupants.",
+    "source": "Dezeen",
+    "published": "2026-12-24T18:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/kas-residence-dado-castello-branco-sao-paulo-home-sq_dezeen_2364_col_0-1024x1024.jpg"
+  }
+}
