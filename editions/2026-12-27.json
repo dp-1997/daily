@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-27",
+  "note": "The Patriots play the Jets today.",
+  "front": [
+    {
+      "title": "Celtics beat Heat on Christmas Day to extend win streak to 11 games",
+      "url": "https://www.celticsblog.com/boston-celtics-news/153239/celtics-validated-11-game-win-streak-in-sleighing-of-heat-on-christmas-day",
+      "tldr": "Boston routed Miami on Christmas Day, the second-biggest Christmas Day win in NBA history, and stretched its streak to 11 straight wins (12 counting the NBA Cup) atop the East.",
+      "source": "CelticsBlog",
+      "published": "2026-12-26T11:00:00.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30661644968286382.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Francesca Eastwood and siblings pay tribute to their father, Clint Eastwood",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013",
+      "tldr": "Clint Eastwood's children, led by his daughter Francesca, shared tributes after the four-time Oscar winner's death, several calling him simply the best father they could have had.",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-26T17:44:41.000Z",
+      "image": ""
+    },
+    {
+      "title": "Software reaches the 'End of an Era'",
+      "url": "https://sixcolors.com/link/2026/12/software-reaches-the-end-of-an-era",
+      "tldr": "Developer Steve Troughton-Smith, after a year immersed in AI-driven coding, argues the economics of building software are about to change completely, calling it the end of an era for the industry.",
+      "source": "Six Colors",
+      "published": "2026-12-26T20:29:02.000Z",
+      "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "tldr": "North Korean hackers reportedly used AI and social engineering to compromise crypto workers' computers ahead of a $6.3 billion hack that forced Binance to pause withdrawals this autumn.",
+          "source": "TechCrunch",
+          "published": "2026-12-26T21:30:32.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
+        },
+        {
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "tldr": "A new study found AI chatbots often give sound medical advice at first, then abandon it once users push back or disagree, raising concerns about relying on them for health guidance.",
+          "source": "TechCrunch",
+          "published": "2026-12-26T18:25:12.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
+        },
+        {
+          "title": "Anthropic researcher says Claude 5.6 is too paranoid about rules for its own good",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+          "tldr": "Anthropic's Sholto Douglas says the company's Claude 5.6 model is its smartest yet but overly cautious about rules and guardrails, calling that caution the biggest brake on the team's own productivity.",
+          "source": "Simon Willison",
+          "published": "2026-12-26T05:10:47.000Z",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "17 top automotive, transportation, space and defense startups from Disrupt's Battlefield",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+          "tldr": "TechCrunch named its Startup Battlefield 200 selectees in automotive, transportation, space and defense, drawn from thousands of applicants to this year's Disrupt pitch contest.",
+          "source": "TechCrunch",
+          "published": "2026-12-26T16:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+        },
+        {
+          "title": "18 top ag, food, energy and clean tech startups from Disrupt's Battlefield",
+          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield",
+          "tldr": "TechCrunch also named its Startup Battlefield 200 picks in agriculture, food, clean energy and climate tech, again selected from thousands of Disrupt applicants.",
+          "source": "TechCrunch",
+          "published": "2026-12-26T15:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+        },
+        {
+          "title": "Cheap smart plugs can pose a security risk to your home network",
+          "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk",
+          "tldr": "Many inexpensive smart plugs carry known vulnerabilities that can open backdoors into home Wi-Fi networks, Engadget reports, with some simple checks to spot the risky ones.",
+          "source": "Engadget",
+          "published": "2026-12-27T00:30:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/l-intro-1797883452.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Belkin's new semi-solid-state batteries make for a much lighter carry",
+          "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on",
+          "tldr": "Belkin's new semi-solid-state battery packs include a 10,000mAh USB-C model and a 5,000mAh MagSafe version with 15W wireless charging, both lighter than typical packs of their capacity.",
+          "source": "9to5Mac",
+          "published": "2026-12-27T02:12:34.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "'Viaduct' ports your Chrome extensions into Safari with ease",
+          "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease",
+          "tldr": "Viaduct is a new indie Mac app that brings Chrome extensions into Safari, the latest pick in 9to5Mac's weekly showcase of small, developer-made apps worth a look.",
+          "source": "9to5Mac",
+          "published": "2026-12-26T20:30:00.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?w=1600"
+        },
+        {
+          "title": "Apple's first touchscreen MacBook had a mixed reception, and more models may be slow to follow",
+          "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch",
+          "tldr": "Apple's first touchscreen MacBook Pro, released this autumn, had a lukewarm reception, with critics unconvinced it proved the feature's worth, which may slow its rollout across the rest of the Mac lineup.",
+          "source": "9to5Mac",
+          "published": "2026-12-26T15:50:20.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-touch-hand.jpg?quality=82&strip=all&w=1600"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "'Jumanji: Open World' sets $25m Christmas Day opening record as 'Doomsday' stays on top",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018",
+          "tldr": "'Jumanji: Open World' set a $25 million Christmas Day opening record, though 'Avengers: Doomsday' held on as the top earner. 'Werwulf', 'Mr. Irrelevant' and 'Artificial' also opened over the festive frame.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-26T17:33:21.000Z",
+          "image": ""
+        },
+        {
+          "title": "Dune: Part Three's secret Godfather homage, explained by Denis Villeneuve",
+          "url": "https://www.slashfilm.com/2353955/dune-part-three-godfather-homage-director-denis-villeneuve",
+          "tldr": "Denis Villeneuve says Dune: Part Three contains a direct homage to The Godfather Part II, continuing the influence the Godfather trilogy has had across his Dune films.",
+          "source": "/Film",
+          "published": "2026-12-26T22:00:00.000Z",
+          "image": "https://www.slashfilm.com/img/gallery/dune-part-threes-secret-godfather-homage-explained-by-director-denis-villeneuve/l-intro-1797949980.jpg"
+        },
+        {
+          "title": "'Werwulf' composer Robin Carolan on using medieval instruments for its 'otherworldly' sound",
+          "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752",
+          "tldr": "Composer Robin Carolan used medieval instruments to create 'Werwulf's otherworldly score, and is reteaming with director Robert Eggers on 'Romeo & Juliet' next, after bonding over a shared obsession with medieval folklore.",
+          "source": "Variety",
+          "published": "2026-12-26T19:15:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/11/4251_D045_01304_RC-copy-1.jpg"
+        },
+        {
+          "title": "Aaron Taylor-Johnson spent four hours in 'Werwulf's prosthetic head and torso, and the makeup team used 30 litres of blood",
+          "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828",
+          "tldr": "Aaron Taylor-Johnson needed four hours each day to apply his full prosthetic head and torso for 'Werwulf', and the makeup team got through 30 litres of blood during the shoot.",
+          "source": "Variety",
+          "published": "2026-12-26T17:55:18.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/werwulf-WW_TP01_00997_R_rgb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Jayson Tatum named Celtics' player of the game in rout of the Heat",
+          "url": "https://www.masslive.com/celtics/2026/12/jayson-tatum-is-celtics-name-to-know-player-of-the-game-in-win-over-heat.html",
+          "tldr": "Jayson Tatum set a new mark in the Celtics' franchise record books with his performance in the Christmas Day win over the Heat, earning MassLive's 'name to know' honours for the game.",
+          "source": "MassLive",
+          "published": "2026-12-25T22:14:22.000Z",
+          "image": "https://www.masslive.com/resizer/v2/QTKG2CEA7JE3XM3EQGWQPONGOA.jpg?auth=84e65565d9870a337f23a93c3f57b0fa6bac2ea99d68cfe8661a6f756781361c&smart=true&height=1200"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Erik Spoelstra makes blunt admission after Celtics rout Heat on Christmas",
+          "url": "https://www.masslive.com/celtics/2026/12/erik-spoelstra-makes-blunt-admission-after-celtics-rout-heat-on-christmas.html",
+          "tldr": "Heat coach Erik Spoelstra gave a candid, blunt assessment after his team suffered the second-biggest Christmas Day defeat in NBA history against the Celtics.",
+          "source": "MassLive",
+          "published": "2026-12-26T11:00:01.000Z",
+          "image": "https://www.masslive.com/resizer/v2/C5LR4AQ2CBEFNGLMTCF2FCQNFE.jpg?auth=bbdb93d79c5bfc8f5e52b2d28bb2cbc253ca1acd0e28bfdc99aceffa5719e43d&smart=true&height=1200"
+        },
+        {
+          "tag": "Celtics",
+          "title": "The Celtics turned Giannis into a halfcourt player",
+          "url": "https://www.celticsblog.com/celtics-analysis/153264/the-celtics-turned-giannis-into-a-halfcourt-player",
+          "tldr": "Boston's defence turned Miami's Giannis Antetokounmpo into a half-court player for most of their Christmas Day clash, the first meeting between the East's two best teams this season.",
+          "source": "CelticsBlog",
+          "published": "2026-12-26T13:00:00.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310745628.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots QB Drake Maye could return to practice as soon as next week",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/26/drake-maye-patriots-injury-update-latest-report",
+          "tldr": "Patriots quarterback Drake Maye remains on track in his recovery from a fractured fibula and could return to practice as soon as next week, per a new report.",
+          "source": "Boston.com",
+          "published": "2026-12-27T01:26:37.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/USEUSR6PGJXDV6BI2TE5HG3YHA-6b305f67b431d-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Experts share their picks for Patriots-Jets in Week 16",
+          "url": "https://www.patriots.com/news/expert-predictions-week-16-picks-for-patriots-at-jets",
+          "tldr": "NFL experts weighed in with their picks ahead of the Patriots' Week 16 matchup against the Jets today.",
+          "source": "Patriots.com",
+          "published": "2026-12-26T18:53:00.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/oooyt4uerhzbqxogdrse.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "The Patriots are hitting their stride at the right time",
+          "url": "https://www.patspulpit.com/new-england-patriots-analysis/148288/patriots-hitting-their-stride-at-the-right-time-nfl-playoffs",
+          "tldr": "Patriots writers argue the team is peaking at the right time, echoing Bill Belichick's old adage that 'football season starts after Thanksgiving.'",
+          "source": "Pats Pulpit",
+          "published": "2026-12-26T12:00:08.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/gettyimages-2310477694.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Karun Chandhok pinpoints where Oscar Piastri's title fight with Lando Norris broke open",
+          "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582",
+          "tldr": "Oscar Piastri and Lando Norris finished 2025 just 13 points apart, but their 2026 title fight ended 84 points apart, and analyst Karun Chandhok pinpoints the moment it broke open.",
+          "source": "Motorsport.com",
+          "published": "2026-12-26T17:48:12.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2dEoq5pY/s6/oscar-piastri-mclaren-a10884582-b706-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull's fortunes",
+          "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571",
+          "tldr": "Despite Mercedes completing a championship double under Toto Wolff, Sky Sports F1's pundits gave their end-of-season team principal award to Red Bull's Laurent Mekies, credited by Bernie Collins with turning the team around.",
+          "source": "Motorsport.com",
+          "published": "2026-12-26T20:00:04.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10884571-b707-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "The incredible stats behind the 2026 F1 season",
+          "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
+          "tldr": "Formula1.com rounds up the season's best numbers, from Kimi Antonelli's championship-winning season to the overtaking count from the Las Vegas Grand Prix.",
+          "source": "Formula1.com",
+          "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Red%20Bull/GettyImages-2299682969.webp"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/five-steps-to-starting-your-product",
+    "why": "Part two of the PLG guide Lenny recommended last month: the practical steps for setting up the infrastructure, stack and team once you've committed to product-led growth.",
+    "title": "Five steps to starting your product-led growth motion, part 2",
+    "subtitle": "A guide to setting up your PLG infrastructure, tool stack, and team",
+    "published": "2023-01-17",
+    "words": 2237,
+    "image": "https://substackcdn.com/image/fetch/h_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc527577d-3b53-409b-9a50-1bd2c2fe8d4c_4000x2000.png",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/434-sam-walton/id1141877104?i=1000790878150&uo=4",
+      "why": "A classic on Sam Walton's relentless, frugal build of Walmart, a fitting listen for the week everyone's out dealing with Christmas returns and sales.",
+      "show": "Founders",
+      "title": "#434 Sam Walton",
+      "published": "2026-09-21",
+      "duration": "49m",
+      "apple": "https://podcasts.apple.com/us/podcast/434-sam-walton/id1141877104?i=1000790878150&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/jacob-hirshman",
+      "why": "Palmer Luckey's Erebor and the project to rebuild American banking, a fresh angle on founders tackling entrenched industries.",
+      "show": "David Senra",
+      "title": "Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor",
+      "published": "2026-11-25",
+      "duration": "1h 01m",
+      "apple": "https://podcasts.apple.com/us/podcast/reinventing-american-banking-with-palmer-luckey-jacob/id1836497887?i=1000803945653&uo=4",
+      "page": "https://www.davidsenra.com/episode/jacob-hirshman",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7d/21/8d/7d218dc9-ac2b-f5e3-05c7-b139eeee6b94/mza_4771085561473877812.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=O_dAi5KlVO0"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/vanguard",
+      "why": "The story of Vanguard, one of the great quiet compounding machines in business, a good match for a reflective end-of-year listen.",
+      "show": "Acquired",
+      "title": "Vanguard",
+      "published": "2026-05-18",
+      "duration": "3h 40m",
+      "apple": "https://podcasts.apple.com/us/podcast/vanguard/id1050462261?i=1000768328125&uo=4",
+      "page": "https://www.acquired.fm/episodes/vanguard",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5f/ce/91/5fce91ea-be85-67a3-5053-62f49c75315f/mza_4700417078932584699.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Scott Brownrigg transforms Singapore cinema into a 'library-plex'",
+    "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex",
+    "tldr": "Architecture studio Scott Brownrigg has turned a shopping mall's old cinema in Singapore into Ang Mo Kio Library, built around a spiralling tower of books at its centre.",
+    "source": "Dezeen",
+    "published": "2026-12-26T06:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/scott-brownrigg-ang-mo-kio-library-plex_dezeen_2364_col_0-1024x1024.jpg"
+  }
+}
