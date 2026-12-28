@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-28",
+  "front": [
+    {
+      "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123",
+      "tldr": "Avengers: Doomsday, Toy Story 5 and The Devil Wears Prada 2 pushed Disney past $6bn worldwide in 2026, the first studio to do so. It's the clearest read yet on which franchises still fill cinemas.",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-27T20:27:50.000Z",
+      "image": ""
+    },
+    {
+      "title": "Google Says It's Adding Guardrails to Prevent Gemini From Weakening Cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "tldr": "Google is restricting Gemini's ability to generate code that could degrade encryption, worried a capable model could be misused to break cryptographic systems. A rare case of a lab limiting its own model's power.",
+      "source": "TechCrunch",
+      "published": "2026-12-27T19:32:22.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+    },
+    {
+      "title": "The Celtics Are the Best Team in the Eastern Conference",
+      "url": "https://www.celticsblog.com/celtics-analysis/153288/the-celtics-are-the-best-team-in-the-eastern-conference",
+      "tldr": "Boston beat Miami on Christmas Day to extend their run and now hold the best record in the East at 23-8, with Jayson Tatum playing some of his best basketball of the season.",
+      "source": "CelticsBlog",
+      "published": "2026-12-27T11:00:00.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310747805.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "Endings and Beginnings",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+          "tldr": "Simon Willison points to Armin Ronacher's end-of-year review of agentic engineering, sharing Ronacher's concern about where the field goes next. A useful gut check before 2027's AI roadmaps get written.",
+          "source": "Simon Willison",
+          "published": "2026-12-27T11:54:04.000Z",
+          "image": ""
+        },
+        {
+          "title": "Publishing Git Repos With a Static Site Generator",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+          "tldr": "Alex Chan migrated their public code from GitHub to self-hosting by serving it straight from Git's own \"dumb\" HTTP protocol, skipping a GitHub-shaped replacement entirely. A tidy reminder that Git already contains most of what you need.",
+          "source": "Simon Willison",
+          "published": "2026-12-27T12:25:25.000Z",
+          "image": ""
+        },
+        {
+          "title": "You Can't Force People to Fix Things: An Interview With Colin Percival",
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+          "tldr": "Simon Willison's comment on an interview with Colin Percival notes his own tolerance for technical debt has dropped since leaning on coding agents, because they make the cost of mess more visible. A small, honest data point on working with AI day to day.",
+          "source": "Simon Willison",
+          "published": "2026-12-27T10:05:56.000Z",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": []
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple Music Club Will Air 12 Exclusive DJ Mixes for Free on New Year's Eve",
+          "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes",
+          "tldr": "Apple Music Club is streaming 12 exclusive DJ mixes free on New Year's Eve, no subscription needed. A rare moment Apple opens a paid service to everyone, if only for one night.",
+          "source": "9to5Mac",
+          "published": "2026-12-28T02:25:44.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
+          "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes",
+          "tldr": "For Japan's New Year sale, Apple will sell Native Union AirTag cases as blind boxes from 2 January, one of six Daruma designs picked at random for about $23.50. A small playful detail from a company that rarely does randomness.",
+          "source": "MacRumors",
+          "published": "2026-12-27T20:45:25.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family.jpg"
+        },
+        {
+          "title": "Wading Through 2026's Tech Giant AI Pitches",
+          "url": "https://sixcolors.com/link/2026/12/wading-through-2026s-tech-giant-ai-pitches",
+          "tldr": "Nick Heer reviewed a year of big tech's AI advertising, looking for any demo that reflected how people actually use these products. His verdict: mostly vague promises, few real examples.",
+          "source": "Six Colors",
+          "published": "2026-12-27T15:54:44.000Z",
+          "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png"
+        },
+        {
+          "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+          "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago",
+          "tldr": "Twenty years before the iPhone shipped, rumours described a slide-out keyboard and two batteries, one for calls and one for music. A reminder of how far rumour is from the thing Apple actually ships.",
+          "source": "MacRumors",
+          "published": "2026-12-27T09:00:00.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "'Avengers: Doomsday' Dominates With $118 Million Over Christmas Weekend, 'Jumanji: Open World' Launches to $56 Million",
+          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730",
+          "tldr": "Avengers: Doomsday led the Christmas weekend with $118m from 4,020 North American cinemas, while Jumanji: Open World opened strongly with $56m. Two franchises still reliably pulling audiences into theatres over the holidays.",
+          "source": "Variety",
+          "published": "2026-12-27T16:26:13.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057_f40f84.jpg"
+        },
+        {
+          "title": "Werwulf Earns $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming",
+          "url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486",
+          "tldr": "Focus Features opened the hard-R horror Werwulf over Christmas to $20m, the same release strategy that worked for Eggers's Nosferatu in 2024. Counter-programming against family films keeps paying off for him.",
+          "source": "IndieWire",
+          "published": "2026-12-27T17:44:13.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC007.jpg?w=650"
+        },
+        {
+          "title": "'Werwulf' Isn't Black-and-White: Robert Eggers Explains Why It Almost Looks That Way",
+          "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381",
+          "tldr": "Werwulf was shot in colour, printed to look black and white, then graded like orthochromatic silent film, a specific technical choice behind Eggers's look. Craft detail for anyone who assumed it was shot on black-and-white stock.",
+          "source": "IndieWire",
+          "published": "2026-12-26T18:21:48.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC013_b4f995.jpg?w=650"
+        },
+        {
+          "title": "'Artificial' Generates the Third-Highest Per-Screen Average of 2026 in Limited Release",
+          "url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489",
+          "tldr": "Luca Guadagnino's Artificial, about the origins of OpenAI, posted 2026's third-highest per-screen average across five New York and LA cinemas. An early sign a film about an AI company can also sell tickets.",
+          "source": "IndieWire",
+          "published": "2026-12-27T18:09:12.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDARTI_EC025.jpg?w=650"
+        },
+        {
+          "title": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns",
+          "url": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors",
+          "tldr": "Anthony and Joe Russo say Avengers: Secret Wars is on schedule despite a tight production timeline that has fuelled delay speculation. Worth watching given how much of Disney's 2027 slate leans on it landing on time.",
+          "source": "/Film",
+          "published": "2026-12-28T01:45:00.000Z",
+          "image": "https://www.slashfilm.com/img/gallery/avengers-secret-wars-production-timeline-explained-by-directors-amid-delay-concerns/l-intro-1798252644.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics, Cavs Both Get Good Injury News Ahead of Match-Up",
+          "url": "https://www.celticsblog.com/boston-celtics-news/153296/celtics-cavaliers-schedule",
+          "tldr": "Boston (23-8) go into Monday's game against Cleveland with a clean injury report, a rare stretch of full health as the Celtics push for the East's top seed.",
+          "source": "CelticsBlog",
+          "published": "2026-12-28T00:20:22.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2265494256.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Payton Pritchard on Jayson Tatum: 'He's Playing at an MVP Level'",
+          "url": "https://www.masslive.com/celtics/2026/12/payton-pritchard-on-jayson-tatum-hes-playing-at-an-mvp-level.html",
+          "tldr": "Teammate Payton Pritchard says Jayson Tatum has put his second-half struggles behind him and is now playing at an MVP level during Boston's win streak. A teammate's read on form, not just the box score.",
+          "source": "MassLive",
+          "published": "2026-12-27T16:22:50.000Z",
+          "image": "https://www.masslive.com/resizer/v2/NQ2FY4T44FEIBMTAG5M52BBMXI.jpg?auth=077c0224500978b87b4ce64b9ed3a5d2aeb489d57dbf3e959869f9fd846d78ca&smart=true&height=1200"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots Postgame: New England Had No Answers for Jets in Embarrassing Loss",
+          "url": "https://www.masslive.com/patriots/2026/12/patriots-postgame-new-england-had-no-answers-for-jets-in-embarrassing-loss.html",
+          "tldr": "New England lost 34-0 to the Jets on Sunday, outgained 450 yards to 96 in the lopsided defeat. Their worst performance of the season, at the worst possible time of year.",
+          "source": "MassLive",
+          "published": "2026-12-27T22:32:08.000Z",
+          "image": "https://www.masslive.com/resizer/v2/75ADLOMAFZF2NHL3ZDYVNHEIWA.jpg?auth=1daeac6655a3efefc41a6c517608c15c1c392c98c1203d287d171ba9cd487e68&smart=true&height=1200"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Ravens' OT Win Over Browns Keeps Patriots in AFC's Seventh Seed",
+          "url": "https://www.masslive.com/patriots/2026/12/ravens-ot-win-over-browns-keeps-patriots-in-afcs-seventh-seed.html",
+          "tldr": "Despite the Patriots' blowout loss to the Jets, results elsewhere in the AFC kept them in the seventh playoff seed as Baltimore beat Cleveland in overtime. The wild-card race stays open on points, not performance.",
+          "source": "MassLive",
+          "published": "2026-12-28T01:47:23.000Z",
+          "image": "https://www.masslive.com/resizer/v2/T53YGPUL2JCTLC36RFGN464P6Q.jpg?auth=f3928e08f58e3f697730d38487a4121dda217d47c57cc313919ed5d2c6d7adc3&smart=true&height=1200"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Drake Maye Could Reportedly Return to Practice Next Week, Play in Week 18 vs. Dolphins",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/27/new-england-patriots-injury-update-drake-maye-nfl-football-ian-rapoport",
+          "tldr": "Drake Maye could be back at practice next week and play the Week 18 finale against Miami, with no quarterback competition planned if New England reach the postseason. The kind of injury update that actually matters.",
+          "source": "Boston.com",
+          "published": "2026-12-27T22:54:39.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Z2JUQ3YZFFKTUFV52GTU3JCSFU-6b319303f3ba4-850x638.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "F1 2026 Recap: Audi's Solid if Unspectacular Debut Season",
+          "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475",
+          "tldr": "Audi's first season in Formula 1 was respectable rather than spectacular, going from new-era optimism to what the sport is calling a transition year. A sober first chapter for a major manufacturer entry.",
+          "source": "Motorsport.com",
+          "published": "2026-12-27T15:00:04.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "This Is How Close Max Verstappen Really Came to Retiring From F1 in 2026",
+          "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130",
+          "tldr": "Max Verstappen says he was closer to walking away from Formula 1 altogether than to switching teams before signing his contract extension at Zandvoort. A reminder that even the sport's dominant driver has considered stopping.",
+          "source": "Motorsport.com",
+          "published": "2026-12-27T11:30:14.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Which Three Drivers Surprised Our Readers by Beating Their Team Mates in 2026?",
+          "url": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026",
+          "tldr": "RaceFans readers predicted which drivers would beat their team mates in 2026, and three results at top teams caught them out. A fan poll that doubled as a decent form guide for the season.",
+          "source": "RaceFans",
+          "published": "2026-12-27T07:15:26.000Z",
+          "image": "https://www.racefans.net/wp-content/uploads/2026/02/racefansdotnet-21-02-16-07-55-59-1.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox Hire WBC-Winning Manager as Special Assistant",
+          "url": "https://www.masslive.com/redsox/2026/12/red-sox-hire-wbc-winning-manager-ex-astros-bench-coach-as-special-assistant.html",
+          "tldr": "Boston have hired Omar Lopez, who managed Venezuela to the World Baseball Classic title and coached several current Red Sox there, as a special assistant. A quiet, specific front-office move in a slow week for baseball news.",
+          "source": "MassLive",
+          "published": "2026-12-27T11:00:01.000Z",
+          "image": "https://www.masslive.com/resizer/v2/WGJTHUUYONE5NBGBYWLVW224TI.jpg?auth=c26b5e43ac7a02019cb901be4109c089a889c3fb7ea257ff9924eacb50defe81&smart=true&height=1200"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "10 Moments That Defined Carlton Fisk's Career",
+          "url": "https://www.mlb.com/redsox/news/carlton-fisk-greatest-moments",
+          "tldr": "MLB.com runs through ten moments that defined Carlton Fisk's career, the Hall of Fame catcher most remembered in Boston for waving his 1975 World Series home run fair. A nice one for the off-season lull.",
+          "source": "MLB.com",
+          "published": "2026-12-26T05:00:00.000Z",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/lyaiiieyeriyknppsnuo.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/what-working-at-figma-taught-me-about",
+    "why": "Figma's Sho Kuwamoto on feel, service and staying close to customers reads like a companion piece to today's Disney box office story: the craft underneath the numbers.",
+    "title": "What working at Figma taught me about customer obsession",
+    "subtitle": "VP of Product Sho Kuwamoto on the importance of feel, service, and staying close to customers",
+    "published": "2023-06-02",
+    "words": 3053,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc84d66c3-49ab-4356-a503-1df2823ab4a2_1600x1065.png",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/346-how-walt-disney-built-himself/id1141877104?i=1000653210319&uo=4",
+      "why": "Walt Disney's own story, on the day his company crosses $6bn worldwide for the first time.",
+      "show": "Founders",
+      "title": "#346 How Walt Disney Built Himself",
+      "published": "2024-04-22",
+      "duration": "1h 47m",
+      "apple": "https://podcasts.apple.com/us/podcast/346-how-walt-disney-built-himself/id1141877104?i=1000653210319&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/bret-taylor",
+      "why": "Bret Taylor on building AI agents that talk directly to customers, a sharp follow-on from today's read about staying close to them.",
+      "show": "David Senra",
+      "title": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra",
+      "published": "2026-12-27",
+      "duration": "1h 09m",
+      "apple": "https://podcasts.apple.com/us/podcast/how-to-compete-win-in-the-age-of-ai-bret-taylor-sierra/id1836497887?i=1000809592628&uo=4",
+      "page": "https://www.davidsenra.com/episode/bret-taylor",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/72/ef/12/72ef12c4-8ef4-2fe9-e545-729f18889dc1/mza_15572116781054962601.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=SqWNNX5L-mA"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/coca-cola",
+      "why": "How Coca-Cola turned sugar water into an emotion, the kind of story Damian looks for inside every product.",
+      "show": "Acquired",
+      "title": "Coca-Cola",
+      "published": "2025-11-24",
+      "duration": "3h 54m",
+      "apple": "https://podcasts.apple.com/us/podcast/coca-cola/id1050462261?i=1000738059532&uo=4",
+      "page": "https://www.acquired.fm/episodes/coca-cola",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/14/8c/22148c4b-40c8-09ed-01ac-ad76f1bd8b3a/mza_16845767999812105218.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Glass Bricks Filter Daylight Into London House Extension by THISS Studio",
+    "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio",
+    "tldr": "THISS Studio extended a Victorian terrace in east London with a glass-brick facade that filters daylight into a new kitchen and dining space for a chef and his family. A small, well-made thing worth lingering on.",
+    "source": "Dezeen",
+    "published": "2026-12-27T11:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/crooks-kitchen-thiss-studio-extension-east-london-sq_dezeen_2364_col_1-1024x1024.jpg"
+  }
+}
