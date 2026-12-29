@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-29",
+  "front": [
+    {
+      "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+      "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users",
+      "tldr": "WhatsApp is rolling out post-quantum encryption for one-to-one chats, with some group chats starting to receive the upgrade too, WABetaInfo reports, a step to keep messages secure against future quantum computers.",
+      "source": "9to5Mac",
+      "published": "2026-12-28T18:29:12.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-06.jpg?quality=82&strip=all&w=1600"
+    },
+    {
+      "title": "Pritchard's 28 points lead Celtics over Cavaliers, 134-120",
+      "url": "https://www.celticsblog.com/celtics-scores-results/153353/pritchards-28-points-lead-celtics-over-cavaliers-134-120",
+      "tldr": "Payton Pritchard scored 28 as Boston beat Cleveland 134-120, their 12th straight win, matching then passing the streak from the 2023-24 title season.",
+      "source": "CelticsBlog",
+      "published": "2026-12-29T03:48:08.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2311088558.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Dune: Part Three fastest in franchise to pass Imax $100 million mark",
+      "url": "https://deadline.com/2026/12/dune-part-three-fastest-in-franchise-to-pass-imax-100-million-mark-1237259206",
+      "tldr": "Denis Villeneuve's Dune: Part Three has passed $100m at Imax after ten days, the fastest any film in the franchise has reached that mark, with the format now at $116m and counting.",
+      "source": "Deadline",
+      "published": "2026-12-28T17:15:00.000Z",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Dune-Three.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "AI's gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+          "tldr": "AI has not caused the feared jobs apocalypse, TechCrunch reports, but it is squeezing junior programmers' entry points while creating new demand for people who defend systems against AI-assisted threats.",
+          "source": "TechCrunch",
+          "published": "2026-12-28T22:30:28.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+          "tldr": "Perplexity has built a word-guessing benchmark meant to measure how capable frontier AI models really are, a harder problem than it sounds, which OpenAI thinks could help flag blind spots early.",
+          "source": "TechCrunch",
+          "published": "2026-12-28T21:27:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+        },
+        {
+          "title": "The end of coding, or not",
+          "url": "https://sixcolors.com/link/2026/12/the-end-of-coding-or-not",
+          "tldr": "Six Colors points to a developer's perspective on whether AI ends coding as a craft, arguing the job is shifting rather than disappearing as AI tools absorb more of the typing.",
+          "source": "Six Colors",
+          "published": "2026-12-28T18:32:38.000Z",
+          "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "How Hinge is courting an AI-wary Gen Z",
+          "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+          "tldr": "Hinge is still growing while the dating app market struggles, CEO Jackie Jantos tells TechCrunch, by going easy on AI features for Gen Z users and focusing on what they actually want.",
+          "source": "TechCrunch",
+          "published": "2026-12-28T19:08:14.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2218237573-e1748973248871.jpg?resize=1200,1035"
+        },
+        {
+          "title": "Energy storage had a big 2026. Its future looks even brighter.",
+          "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter",
+          "tldr": "Lithium-ion batteries have already reshaped the electricity grid, TechCrunch reports, and a new wave of energy-storage technology could push those changes further still in 2027.",
+          "source": "TechCrunch",
+          "published": "2026-12-28T14:04:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+          "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist",
+          "tldr": "The US Defense Department has removed Chinese memory maker CXMT from its list of blocked military-linked companies, a change that could ease Apple's access to the chipmaker's RAM supply.",
+          "source": "9to5Mac",
+          "published": "2026-12-28T22:15:19.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews",
+          "tldr": "OpenAI has added live iPhone and iPad app previews to Codex Cloud, so anyone can describe an app in ChatGPT on their phone, try it instantly and ask for changes without touching a Mac.",
+          "source": "9to5Mac",
+          "published": "2026-12-28T18:52:22.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Your AirPods Pro 3 might be eating your iPhone's storage",
+          "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug",
+          "tldr": "A bug in Apple's AirPods Pro 3 firmware catalogue is quietly filling up iPhone storage on some devices, MacRumors reports, caused by a malformed entry in Apple's own firmware listings.",
+          "source": "MacRumors",
+          "published": "2026-12-28T21:43:44.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg"
+        },
+        {
+          "title": "HomeView is still hard to find, but you might not have to wait until February",
+          "url": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas",
+          "tldr": "More than six weeks after launch, Apple is still quoting a February delivery date for its $299 HomeView smart display in all four colours, though Amazon may have stock sooner.",
+          "source": "9to5Mac",
+          "published": "2026-12-28T16:55:14.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-homeview-tabletop-four-colors.jpg?quality=82&strip=all&w=1500"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Avengers: Doomsday overtakes The Odyssey to become second-biggest domestic release of 2026",
+          "url": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631",
+          "tldr": "Avengers: Doomsday needed just ten days to pass Christopher Nolan's The Odyssey at the North American box office, making it the second-biggest domestic release of 2026.",
+          "source": "IndieWire",
+          "published": "2026-12-28T20:29:11.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/Avengers-Odyssey-Split.jpg?w=650"
+        },
+        {
+          "title": "Harry Potter TV series breaks HBO viewership records, surpassing House of the Dragon",
+          "url": "https://www.slashfilm.com/2358280/harry-potter-tv-series-hbo-viewership-records",
+          "tldr": "HBO's new Harry Potter series has brought in record viewing numbers for the network, surpassing House of the Dragon and adding new HBO Max subscribers, despite a mixed critical reception.",
+          "source": "/Film",
+          "published": "2026-12-28T21:12:00.000Z",
+          "image": "https://www.slashfilm.com/img/gallery/harry-potter-tv-series-breaks-hbo-viewership-records-surpassing-house-of-the-dragon/l-intro-1798492205.jpg"
+        },
+        {
+          "title": "Netflix Oscar hopeful 'La Bola Negra' will join Criterion Collection",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032",
+          "tldr": "La Bola Negra, which follows three gay men linked across generations by Federico García Lorca, will join the Criterion Collection on Blu-Ray and 4K in 2027, The Hollywood Reporter says.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-28T20:36:06.000Z",
+          "image": ""
+        },
+        {
+          "title": "Luca Guadagnino on the urgency of 'Artificial', why Amazon feared it, and making his first film based on real people",
+          "url": "https://deadline.com/video/luca-guadagnino-career-interview-artificial",
+          "tldr": "Luca Guadagnino talks to Deadline about the urgency behind his new film Artificial, his first based on real people, and why Amazon was initially wary of backing it.",
+          "source": "Deadline",
+          "published": "2026-12-28T19:01:08.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/Luca-Guadagnino-Behind-The-Lens.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Jayson Tatum's teammate believes he's playing at 'MVP level'",
+          "url": "https://www.boston.com/sports/boston-celtics/2026/12/28/jayson-tatum-boston-celtics-nba-basketball-payton-pritchard-mvp",
+          "tldr": "Payton Pritchard says Jayson Tatum is playing at an MVP level now that he's back to full health and strength, as the Celtics ride a 12-game winning streak into the new year.",
+          "source": "Boston.com",
+          "published": "2026-12-28T23:48:48.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/s3___bgmp-arc_arc-feeds_generic-photos_to-arc_LEE122526celticsheat8SPTS-6b32ed1ba1f25-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "How did Patriots' ugly loss to the Jets impact their playoff odds?",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/27/new-england-patriots-playoff-odds-jets-pittsburgh-steelers-cleveland-browns",
+          "tldr": "New England's playoff odds actually improved despite a 34-0 defeat to the Jets, Boston.com reports, after other results in the AFC went the Patriots' way over the weekend.",
+          "source": "Boston.com",
+          "published": "2026-12-28T01:04:36.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/LCQVPGUHLQRRJAMRFAVPFR33MY-6b31a5777299d-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Mike Vrabel disputes report, says Drake Maye is not expected to practice this week",
+          "url": "https://www.boston.com/sports/local-news/2026/12/28/patriots-drake-maye-injury-mike-vrabel-report-comments",
+          "tldr": "Head coach Mike Vrabel says quarterback Drake Maye, out since fracturing his fibula, is not expected to practice this week, pushing back on an earlier report that he would return.",
+          "source": "Boston.com",
+          "published": "2026-12-28T21:26:25.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/SJHVJLCYZLNH5BXXGLJKV5WQHY-6b32d38e8efd9-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Experts release early Patriots vs. Broncos SNF predictions",
+          "url": "https://www.masslive.com/betting/2026/12/experts-release-early-patriots-vs-broncos-snf-predictions-tommy-devito-patriots-try-to-protect-a-playoff-spot-after-jets-shutout.html",
+          "tldr": "Tommy DeVito and the Patriots head into Sunday Night Football against Denver still holding a wild-card spot, with early model picks and odds now out for the Week 17 matchup.",
+          "source": "MassLive",
+          "published": "2026-12-28T21:47:32.000Z",
+          "image": "https://www.masslive.com/resizer/v2/OZMLJJYP3ZC73O2SDSNTCTJPJA.jpg?auth=8e54c03bcb23b7505cd3eb18abfeaad6a7eb2f22171901c0faf20d43f9478e07&smart=true&height=1200"
+        },
+        {
+          "tag": "F1",
+          "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+          "url": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352",
+          "tldr": "Red Bull has extended contracts for two more key figures, Motorsport.com reports, continuing a run of stability after Max Verstappen and team principal Laurent Mekies both signed on through 2030.",
+          "source": "Motorsport.com",
+          "published": "2026-12-28T20:25:41.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Stefano Domenicali says F1 movie sequel is already being made",
+          "url": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291",
+          "tldr": "F1 CEO Stefano Domenicali says a sequel to the Brad Pitt-starring F1 movie is already in production, a year after first asking fans for patience on a follow-up.",
+          "source": "Motorsport.com",
+          "published": "2026-12-28T14:05:02.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6l9roDK0/s6/silvia-colombo-and-stefano-dom-a10885291-b708-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "McLaren 'all in' on keeping Mercedes as engine supplier in 2030",
+          "url": "https://www.skysports.com/f1/news/12433/13621248/mclaren-chief-zak-brown-all-in-on-keeping-mercedes-as-engine-supplier-if-f1-rules-reduce-power-unit-customers-in-2030",
+          "tldr": "McLaren boss Zak Brown says the team will push hard to remain a Mercedes customer if F1 rules force the manufacturer to cut the number of teams it supplies engines to from 2030.",
+          "source": "Sky Sports",
+          "published": "2026-12-28T07:00:00.000Z",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-george-russell-mercedes_7427180.jpg?20261207151955"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox hire ex-MLB pitcher Matt Carasiti as minor league coordinator",
+          "url": "https://www.masslive.com/redsox/2026/12/red-sox-hire-ex-mlb-pitcher-as-pitching-coordinator-in-minors.html",
+          "tldr": "Boston has hired former major leaguer Matt Carasiti, who had a brief stint with the organisation in 2021, as a pitching coordinator for its minor league system.",
+          "source": "MassLive",
+          "published": "2026-12-28T17:30:45.000Z",
+          "image": "https://www.masslive.com/resizer/v2/GQ34ZMHBBRGDXE57OLNTLQECTA.jpg?auth=f9ca73a15f67ffbb62ec2a13b14cb6bb746136d377a34f99305b826ef4baef68&smart=true&height=1200"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox sign front office scout and development specialist Omar Lopez",
+          "url": "https://www.overthemonster.com/red-sox-roster/112650/red-sox-sign-front-office-scout-and-development-specialist-omar-lopez",
+          "tldr": "The Red Sox have added Omar Lopez, a scout and development specialist who spent decades with the Astros dating back to their Bagwell and Biggio years, to their front office.",
+          "source": "Over the Monster",
+          "published": "2026-12-28T12:52:50.000Z",
+          "image": "https://platform.overthemonster.com/wp-content/uploads/sites/120/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY28525574596712937.jpg?quality=90&strip=all&crop=0,0,100,100"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/whats-in-your-stack-the-state-of",
+    "why": "A look at the tools builders actually reach for, worth weighing against whatever sits in your own stack for the side projects.",
+    "title": "What’s in your stack: The state of tech tools in 2025",
+    "subtitle": "Insights from 6,500 tech professionals on their favorite and least favorite tools",
+    "published": "2025-01-21",
+    "words": 4370,
+    "image": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41f1a808-8587-4451-a20e-f7757554647b_1457x1397.jpeg",
+    "paid": false
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/420-steve-jobs-in-exile/id1141877104?i=1000771074198&uo=4",
+      "why": "Jobs's NeXT years are the chapter least often told, and the one with the most to say about resilience after getting pushed out.",
+      "show": "Founders",
+      "title": "#420 Steve Jobs In Exile",
+      "published": "2026-06-04",
+      "duration": "54m",
+      "apple": "https://podcasts.apple.com/us/podcast/420-steve-jobs-in-exile/id1141877104?i=1000771074198&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/bret-taylor",
+      "why": "Taylor on building AI agents that talk directly to customers ties neatly into today's AI stories on agentic tools and benchmarks.",
+      "show": "David Senra",
+      "title": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra",
+      "published": "2026-12-27",
+      "duration": "1h 09m",
+      "apple": "https://podcasts.apple.com/us/podcast/how-to-compete-win-in-the-age-of-ai-bret-taylor-sierra/id1836497887?i=1000809592628&uo=4",
+      "page": "https://www.davidsenra.com/episode/bret-taylor",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/72/ef/12/72ef12c4-8ef4-2fe9-e545-729f18889dc1/mza_15572116781054962601.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/coca-cola",
+      "why": "A masterclass in branding and positioning from the most studied consumer brand in the world, straight from a product marketer's syllabus.",
+      "show": "Acquired",
+      "title": "Coca-Cola",
+      "published": "2025-11-24",
+      "duration": "3h 54m",
+      "apple": "https://podcasts.apple.com/us/podcast/coca-cola/id1050462261?i=1000738059532&uo=4",
+      "page": "https://www.acquired.fm/episodes/coca-cola",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/14/8c/22148c4b-40c8-09ed-01ac-ad76f1bd8b3a/mza_16845767999812105218.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Heirloom designs Ardan as a workplace robot \"you'll want to hug\"",
+    "url": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot",
+    "tldr": "London studio Heirloom and Silicon Valley start-up Verne Robotics have designed Ardan, a playful AI-powered workplace robot meant to feel huggable rather than creepy, Dezeen reports.",
+    "source": "Dezeen",
+    "published": "2026-12-28T06:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/verne-robotics-heirloom-ai-powered-robot-design-sq-1024x1024.jpg"
+  }
+}
