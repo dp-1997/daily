@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-30",
+  "front": [
+    {
+      "title": "Marvel Studios Is Developing a 'Canon Map' Database So MCU Screenwriters Can Reference Anything in the Franchise",
+      "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873",
+      "tldr": "Marvel is building an internal database screenwriters can use to pull up any character, plot point or storyline across its 39-film franchise, Variety reports, treating two decades of continuity as a problem to engineer around.",
+      "source": "Variety",
+      "published": "2026-12-30T03:35:28.000Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD042.jpg"
+    },
+    {
+      "title": "Simon Willison Voice-Designs a 3D-Printed Object With OpenAI's Skydive, Calls It His Tony Stark 'Jarvis' Moment",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "tldr": "Developer Simon Willison used OpenAI's Skydive to voice-control Bambu Studio, describing a simple 3D object out loud which the software modelled and sent straight to his printer.",
+      "source": "Simon Willison",
+      "published": "2026-12-30T01:28:11.000Z",
+      "image": ""
+    },
+    {
+      "title": "Celtics Continue Good Injury News Ahead of Bulls Game",
+      "url": "https://www.celticsblog.com/boston-celtics-news/153405/celtics-bulls-injury-reports",
+      "tldr": "The Celtics, winners of 12 straight, start a six-game road trip at Chicago on Wednesday with no fresh injury concerns. A win would make it 13 in a row.",
+      "source": "CelticsBlog",
+      "published": "2026-12-29T21:53:24.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/11/gettyimages-2302769376.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "XPeng CEO Says Humanoid Robots Could Become More Profitable Than Its Cars",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+          "tldr": "XPeng founder He Xiaopeng told TechCrunch he expects the company's humanoid robotics business to generate more profit than its car business within three to four years.",
+          "source": "TechCrunch",
+          "published": "2026-12-29T20:15:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+        },
+        {
+          "title": "AI Will Get Cheaper to Use, and Pricier to Build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+          "tldr": "Investors and founders expect cheaper everyday AI but pricier infrastructure in 2027, reshaping how AI companies compete and where money flows, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-29T15:45:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800"
+        },
+        {
+          "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+          "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware",
+          "tldr": "Anthropic removed an undisclosed fraud-detection test from its Claude desktop app that had been collecting extensive device data, after customer backlash, MacRumors reports.",
+          "source": "MacRumors",
+          "published": "2026-12-29T19:23:53.000Z",
+          "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg"
+        },
+        {
+          "title": "Datasette Video Advent Calendar: A Retrospective",
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+          "tldr": "Simon Willison made a short video each day from 1 to 25 December showcasing a feature added to the Datasette ecosystem of tools over 2026, recording 22 of them himself.",
+          "source": "Simon Willison",
+          "published": "2026-12-29T20:24:35.000Z",
+          "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Samsung Adds Hearing Aid Features to Some Galaxy Buds Models in the US",
+          "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us",
+          "tldr": "Samsung has switched on FDA-approved hearing aid functionality for select Galaxy Buds models in the US, after the software won approval earlier this year.",
+          "source": "Engadget",
+          "published": "2026-12-29T17:28:22.000Z",
+          "image": "https://www.engadget.com/img/gallery/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/l-intro-1798565248.jpg"
+        },
+        {
+          "title": "SpaceX Made Future Ventures' Investors a Lot of Money, Now They Want More",
+          "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+          "tldr": "Steve Jurvetson and Maryanna Saenko's Future Ventures has made its investors a fortune largely through SpaceX, and demand to get into its next fund is high, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-29T19:44:30.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826"
+        },
+        {
+          "title": "Why Nuclear Startups Are Supersizing Their Small Modular Reactors",
+          "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
+          "tldr": "Nuclear startups are scaling up small modular reactor designs to bring costs down, though it remains unclear whether bigger reactors beat conventional nuclear on cost, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-29T16:17:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Apple Rolls Out Age Confirmation for New Apple Accounts in California",
+          "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california",
+          "tldr": "Apple has published a support document confirming new Apple Accounts created in California must now verify their age, complying with the state's new age-assurance law.",
+          "source": "9to5Mac",
+          "published": "2026-12-30T00:14:24.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "watchOS 27 Has Three New Updates for Apple Watch Faces",
+          "url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces",
+          "tldr": "watchOS 27 brings three improvements to Apple Watch faces, part of a wider set of new features in the update, 9to5Mac reports.",
+          "source": "9to5Mac",
+          "published": "2026-12-29T20:11:12.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Bizarre AirPods Pro 3 Bug May Be Stealing Your iPhone Storage",
+          "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
+          "tldr": "A firmware bug affecting some AirPods Pro 3 units is filling iPhone storage with repeated downloads of an update that cannot install, 9to5Mac reports.",
+          "source": "9to5Mac",
+          "published": "2026-12-29T23:11:35.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/airpods-pro-3-table.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "What Some Developers Get Wrong About iOS Accessibility, and How to Fix It",
+          "url": "https://sixcolors.com/link/2026/12/what-some-developers-get-wrong-about-ios-accessibility-and-how-to-fix-it",
+          "tldr": "Developer Sushil Chauhan sets out practical advice for building iOS apps that work properly with VoiceOver, arguing broken accessibility is usually about care, not effort.",
+          "source": "Six Colors",
+          "published": "2026-12-29T19:20:03.000Z",
+          "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Inside the Deep Research and Legal Vetting Behind the OpenAI Biopic 'Artificial'",
+          "url": "https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660",
+          "tldr": "Director Luca Guadagnino worked with anonymous OpenAI insiders and navigated Amazon's legal restrictions to get the dialogue, faces and even Sam Altman's couch right, IndieWire reports.",
+          "source": "IndieWire",
+          "published": "2026-12-29T18:30:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDARTI_EC037_fd52c3.jpg?w=650"
+        },
+        {
+          "title": "'La Bola Negra' Will Be the 15th Netflix Title to Join the Criterion Collection",
+          "url": "https://www.indiewire.com/news/general-news/la-bola-negra-netflix-criterion-collection-1235239878",
+          "tldr": "Javier Ambrossi and Javier Calvo's Spanish-language epic will get a Blu-ray and 4K Criterion release in 2027, the 15th Netflix title to join the collection.",
+          "source": "IndieWire",
+          "published": "2026-12-29T18:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDLABO_ZX005.jpg?w=650"
+        },
+        {
+          "title": "IndieWire Announces Future of Filmmaking Video Contest Winners",
+          "url": "https://www.indiewire.com/news/events/indiewire-future-of-filmmaking-video-contest-winners-1235239777",
+          "tldr": "Winners of IndieWire's Future of Filmmaking contest receive scholarships to filmmaking intensives in Cannes, Venice, Austin or London, with applications still open for all four.",
+          "source": "IndieWire",
+          "published": "2026-12-29T23:09:48.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/IWFOF-2026-Video-Contest-Winners.png?w=650"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Payton Pritchard Heater Leads Celtics to 12th Straight Win",
+          "url": "https://www.masslive.com/celtics/2026/12/payton-pritchard-heater-leads-celtics-to-12th-straight-win-what-we-learned-from-cavs-victory.html",
+          "tldr": "Payton Pritchard scored 28 points, his best tally since October, as the Celtics ran their winning streak to 12 with a comeback win over Cleveland.",
+          "source": "MassLive",
+          "published": "2026-12-29T05:59:49.000Z",
+          "image": "https://www.masslive.com/resizer/v2/7A4DGRWFS5EJNPQ6EDBHOTYQQU.jpg?auth=2311dcde5daf3136d08176a2e646de0e45992abeb95a4b1dfc372a5412dfbf18&smart=true&height=1200"
+        },
+        {
+          "tag": "Celtics",
+          "title": "Why Anthony Davis Trade to Warriors Is Good News for Celtics Future",
+          "url": "https://www.masslive.com/celtics/2026/12/why-anthony-davis-trade-to-warriors-is-good-news-for-celtics-future.html",
+          "tldr": "Boston passed on trading for Anthony Davis, but the blockbuster deal that sent him to Golden State still works in the Celtics' favour on multiple fronts, MassLive reports.",
+          "source": "MassLive",
+          "published": "2026-12-29T21:49:24.000Z",
+          "image": "https://www.masslive.com/resizer/v2/M3QD5JXPHRDO7CGZNIPOGRROBA.jpg?auth=a40ea21f42eb22bbb20cbe958d47d348c19e30fc73f3e6a1fed8aa216cf28fb8&smart=true&height=1200"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Rob Gronkowski Named a Finalist for Pro Football Hall of Fame's Class of 2027",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/29/rob-gronkowski-bill-belichick-robert-kraft-nfl-football-hall-of-fame-vote",
+          "tldr": "Gronkowski joins Bill Belichick and Robert Kraft among 15 finalists for the Pro Football Hall of Fame's Class of 2027.",
+          "source": "Boston.com",
+          "published": "2026-12-29T22:27:32.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/s3___bgmp-arc_arc-feeds_generic-photos_to-arc_CHIN_110726_Gronk-HOF_SPT3-6b342de435aa5-850x638.jpg"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots Playoff Clinching Scenarios for Week 17",
+          "url": "https://www.patspulpit.com/new-england-patriots-nfl-playoffs/149087/patriots-playoff-clinching-scenarios-nfl-week-17",
+          "tldr": "Despite a blowout loss to the Jets, New England remains in position to clinch the AFC's final playoff spot, with several routes open in Week 17.",
+          "source": "Pats Pulpit",
+          "published": "2026-12-29T19:14:41.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30666181565112305.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "F1",
+          "title": "Ferrari Hold Talks With Horner and Other Candidates",
+          "url": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+          "tldr": "Ferrari have held talks with Christian Horner as they weigh up who replaces Fred Vasseur as team principal, Sky Sports understands.",
+          "source": "Sky Sports",
+          "published": "2026-12-29T17:42:00.000Z",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-christian-horner_7443817.jpg?20261229182037"
+        },
+        {
+          "tag": "F1",
+          "title": "Verstappen Jokes About Mastering F1's Yo-Yo Racing in 2026, Comparing Himself to Pogacar",
+          "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470",
+          "tldr": "Max Verstappen joked about mastering Formula 1's energy-management game this season, comparing his race-long swings in pace to cyclist Tadej Pogacar's.",
+          "source": "Autosport",
+          "published": "2026-12-29T15:34:20.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Red Bull Ties Down Two More Key F1 Figures After Verstappen and Mekies",
+          "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384",
+          "tldr": "Red Bull has prioritised stability, extending Max Verstappen through 2030 and signing two more key technical figures to new deals, Autosport reports.",
+          "source": "Autosport",
+          "published": "2026-12-29T08:56:45.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/interviewing-users-for-product-market",
+    "why": "A short, practical back-catalogue post on the exact questions to ask users to tell real product-market fit from polite enthusiasm, useful for any side project.",
+    "title": "What to ask your users about Product-Market Fit",
+    "published": "2020-06-02",
+    "words": 1451,
+    "image": "https://cdn.substack.com/image/fetch/h_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F13d140ed-05f7-4fc5-96d7-38628da30ded_480x362.gif",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/429-bob-dylans-autobiography/id1141877104?i=1000783536703&uo=4",
+      "why": "Dylan's constant reinvention of his own story is a useful lens for anyone who builds a career, or a brand, on narrative.",
+      "show": "Founders",
+      "title": "#429 Bob Dylan's Autobiography",
+      "published": "2026-08-16",
+      "duration": "1h 00m",
+      "apple": "https://podcasts.apple.com/us/podcast/429-bob-dylans-autobiography/id1141877104?i=1000783536703&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://davidsenra.com/episode/ronnie-fieg",
+      "why": "Fieg built Kith on taste, scarcity and storytelling rather than scale, close to how Damian thinks about launching products.",
+      "show": "David Senra",
+      "title": "Building the Streetwear Empire Kith | Ronnie Fieg",
+      "published": "2026-09-27",
+      "duration": "1h 30m",
+      "apple": "https://podcasts.apple.com/us/podcast/building-the-streetwear-empire-kith-ronnie-fieg/id1836497887?i=1000791842256&uo=4",
+      "page": "https://davidsenra.com/episode/ronnie-fieg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c1/6b/da/c16bdaee-42c1-42d2-0467-a63c32ee2263/mza_8354939668545325068.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=X_vTHe_23dc"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/alphabet-inc",
+      "why": "With AI industry moves all over today's edition, the inside story of how Google became Alphabet is useful background on one of the main players.",
+      "show": "Acquired",
+      "title": "Google Part II: Alphabet",
+      "published": "2025-08-26",
+      "duration": "4h 02m",
+      "apple": "https://podcasts.apple.com/us/podcast/google-part-ii-alphabet/id1050462261?i=1000723582204&uo=4",
+      "page": "https://www.acquired.fm/episodes/alphabet-inc",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/84/e2/9f/84e29f13-dc8c-7bab-e12d-326bd02a4875/mza_17192775422872785600.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Biodesign Meets Collectible Objects in the Insect Resin Lights of Ori Orisun Merhav",
+    "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav",
+    "tldr": "Designer Ori Orisun Merhav blows, shapes and 3D-prints insect-made lac polymer into collectible lighting, working between biomaterial research and craft.",
+    "source": "Dezeen",
+    "published": "2026-12-29T06:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_sq-1024x1024.jpg"
+  }
+}
