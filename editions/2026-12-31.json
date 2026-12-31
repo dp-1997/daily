@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-31",
+  "front": [
+    {
+      "title": "'Wallace & Gromit' Creator Nick Park Knighted in U.K.'s New Year Honors List",
+      "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581",
+      "tldr": "Aardman's Nick Park, creator of Wallace & Gromit, has been knighted in the King's New Year Honours list, recognising a career spent perfecting stop-motion craft.",
+      "source": "Variety",
+      "published": "2026-12-30T23:42:12.000Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-156420453.jpg"
+    },
+    {
+      "title": "Celtics complete undefeated December, beat Bulls 115-100",
+      "url": "https://www.celticsblog.com/celtics-scores-results/153489/boston-celtics-complete-perfect-december-beat-chicago-bulls-115-100-jayson-tatum-paul-george-payton-pritchard-joe-mazzulla-caleb-wilson",
+      "tldr": "The Celtics beat the Bulls 115-100 to finish December undefeated and extend their win streak to 13 games, with Paul George scoring 25 points on 60 percent shooting.",
+      "source": "CelticsBlog",
+      "published": "2026-12-31T03:31:34.000Z",
+      "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2311511979.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Dune: Part Three Hits $400M Globally at Faster Pace Than Second Movie",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-box-office-400-million-part-two-1236786852",
+      "tldr": "Dune: Part Three has passed $400 million worldwide faster than its predecessor, taking $180 million domestically in its first 13 days.",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-30T20:44:05.000Z",
+      "image": ""
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": []
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Mozilla says Europe's DMA helped Firefox gain 8 million users",
+          "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users",
+          "tldr": "Mozilla CEO Anthony Enzor-DeMeo told Fortune that the EU's Digital Markets Act has helped Firefox gain more than 8 million users, as the law forces more browser choice on users.",
+          "source": "9to5Mac",
+          "published": "2026-12-30T23:09:50.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "The TVs from CES 2027 that have been announced so far",
+          "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+          "tldr": "TV makers are doubling down on Micro RGB display technology ahead of CES 2027, according to Engadget's roundup of announcements so far.",
+          "source": "Engadget",
+          "published": "2026-12-30T23:04:48.000Z",
+          "image": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg"
+        },
+        {
+          "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+          "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces",
+          "tldr": "Samsung is bringing a new TV-sized OLED gaming monitor to CES, alongside a 57-inch ultrawide model for ultrawide fans.",
+          "source": "Engadget",
+          "published": "2026-12-30T20:13:55.000Z",
+          "image": "https://www.engadget.com/img/gallery/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/l-intro-1798661539.jpg"
+        },
+        {
+          "title": "Geothermal promises to start reshaping the grid in 2027",
+          "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
+          "tldr": "Geothermal power made significant progress in 2026 and is positioned for a bigger role in the US grid in 2027, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-30T16:45:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675"
+        },
+        {
+          "title": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
+          "url": "https://www.engadget.com/2359214/grado-gw200-review",
+          "tldr": "Engadget's review of Grado's GW200 open-back wireless headphones finds a rare in-the-room sound without wires, though everyone nearby can hear it too.",
+          "source": "Engadget",
+          "published": "2026-12-30T13:00:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+          "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+          "tldr": "37signals, maker of Basecamp and HEY, has confirmed that someone accessed details from about 76,000 accounts after the company mistakenly published an internal key in public code.",
+          "source": "9to5Mac",
+          "published": "2026-12-31T01:04:52.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+          "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning",
+          "tldr": "The NSA and four other US agencies have named cryptographic algorithms they want phased out faster because of AI advances, raising questions about where that leaves Apple's iMessage encryption.",
+          "source": "9to5Mac",
+          "published": "2026-12-30T22:56:06.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "title": "Apple Wallet's Digital ID feature now more useful in these US states",
+          "url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states",
+          "tldr": "Apple Wallet's Digital ID feature, introduced in iOS 26, has become more useful in several of the biggest US states this year.",
+          "source": "9to5Mac",
+          "published": "2026-12-30T18:26:34.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/apple-wallet-app-ios-26.jpg?quality=82&strip=all&w=1600"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "How Robert Eggers Transformed Aaron Taylor-Johnson Into the 'Werwulf'",
+          "url": "https://www.indiewire.com/features/craft/werwulf-aaron-taylor-johnson-transformed-animal-explained-1235240076",
+          "tldr": "Director Robert Eggers tells IndieWire how he built a prosthetic version of Aaron Taylor-Johnson's body so another performer could play the Werwulf breaking through it.",
+          "source": "IndieWire",
+          "published": "2026-12-30T19:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC007.jpg?w=650"
+        },
+        {
+          "title": "'Pendulum' Review: Joseph Gordon-Levitt and Phoebe Dynevor Go on a New Age Retreat in a Sinister Cult Thriller",
+          "url": "https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892",
+          "tldr": "Variety's review says Pendulum, starring Joseph Gordon-Levitt and Phoebe Dynevor, succeeds at creeping viewers out rather than making a grand statement about cults.",
+          "source": "Variety",
+          "published": "2026-12-30T20:00:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/timthumb.jpg"
+        },
+        {
+          "title": "By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for 'Hoppers'",
+          "url": "https://www.indiewire.com/features/podcast/daniel-chong-on-hoppers-filmmaker-toolkit-1235232972",
+          "tldr": "Hoppers director Daniel Chong tells IndieWire that a detour directing TV at Cartoon Network gave him a fresh perspective when he returned to Pixar for the film.",
+          "source": "IndieWire",
+          "published": "2026-12-30T22:30:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/02/MCDHOPP_WD006.jpg?w=650"
+        },
+        {
+          "title": "Sidney Kimmel Dies: Film Producer, Fashion Mogul & Philanthropist Was 98",
+          "url": "https://deadline.com/2026/12/sidney-kimmel-dead-crazy-rich-asians-1237260219",
+          "tldr": "Sidney Kimmel, the fashion executive turned film financier behind Crazy Rich Asians and Hell or High Water, has died at 98 after donating more than $1 billion to medical research, education and the arts.",
+          "source": "Deadline",
+          "published": "2026-12-30T19:30:05.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1457688925.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Patriots",
+          "title": "Patriots takeaways: Drake Maye misses practice again",
+          "url": "https://www.masslive.com/patriots/2026/12/patriots-takeaways-drake-maye-misses-practice-again-ahead-of-broncos-game.html",
+          "tldr": "Drake Maye has still not returned to practice six weeks after fracturing his fibula, with Tommy DeVito set to start Sunday night against Denver.",
+          "source": "MassLive",
+          "published": "2026-12-30T20:44:06.000Z",
+          "image": "https://www.masslive.com/resizer/v2/E7RR4BQ2NFDTDGSBJBCDO4FFEQ.jpg?auth=44cfd42046d66e44b1624b5ac6563e690daf00c1a84d12978e8f3556478e9b75&smart=true&height=1200"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Game Preview: Patriots vs. Broncos | NFL Week 17",
+          "url": "https://www.patriots.com/news/game-preview-patriots-vs-broncos-nfl-week-17",
+          "tldr": "The Patriots host the Broncos at Gillette Stadium on Sunday 3 January at 8:20pm ET in their Week 17 matchup.",
+          "source": "Patriots.com",
+          "published": "2026-12-30T14:19:00.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/sb6gaf0rzlk42qze7ckc.png"
+        },
+        {
+          "tag": "F1",
+          "title": "Norris, Bairstow feature on King's New Year's Honours list",
+          "url": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
+          "tldr": "Lando Norris and Jonny Bairstow are among several sports stars recognised in the King's New Year Honours list.",
+          "source": "Sky Sports",
+          "published": "2026-12-30T22:30:00.000Z",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lando-norris-mclaren_7444271.jpg?20261230100943"
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses' 2026 vote",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565",
+          "tldr": "Max Verstappen finished 101 points behind new champion Kimi Antonelli in 2026, but still topped Formula 1 team bosses' annual vote, extending his streak to six straight years.",
+          "source": "Motorsport.com",
+          "published": "2026-12-30T14:00:02.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0qgKRzEY/s6/max-verstappen-red-bull-racing-a10885565-b707-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
+          "url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417",
+          "tldr": "With F1 factories shut under the FIA's mandatory winter break until 2 January, the grid made the most of the time off before Bahrain pre-season testing.",
+          "source": "Motorsport.com",
+          "published": "2026-12-29T23:18:22.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0rVxZXW0/s6/the-2026-f1-drivers-photo-a10885417-b708-2.jpg"
+        },
+        {
+          "tag": "Red Sox",
+          "title": "Red Sox trades, signings have brought in 17 new prospects, minor leaguers",
+          "url": "https://www.masslive.com/redsox/2026/12/red-sox-trades-signings-have-brought-17-new-prospects-minor-leaguers-including-speedster.html",
+          "tldr": "The Red Sox have added 17 prospects and minor-league depth players this offseason through trades, free agency and the Rule 5 Draft.",
+          "source": "MassLive",
+          "published": "2026-12-30T11:00:01.000Z",
+          "image": "https://www.masslive.com/resizer/v2/XNCSK7HB5NCFJHB3VQXQZJ2H3U.jpg?auth=5ba3399853386a513c758be1d70c3e7dfde68fa6e20b63e9a1cb66a8fcede5aa&smart=true&height=1200"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/inspiration-for-the-year-ahead",
+    "why": "On the eve of a new year, this collects the life mottos Lenny's podcast guests live by, good fuel for setting intentions.",
+    "title": "Inspiration for the year ahead",
+    "subtitle": "Powerful life mottos shared by my podcast guests",
+    "published": "2024-01-02",
+    "words": 4310,
+    "image": "https://substackcdn.com/image/fetch/$s_!lHtE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2600a9e-c0d9-43fc-bc20-d7c46d8069a6_4032x3024.jpeg",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/435-mark-zuckerbergs-empire/id1141877104?i=1000791983762&uo=4",
+      "why": "Meta's AI leadership is making headlines again this week, so this profile of how Zuckerberg built his empire feels timely.",
+      "show": "Founders",
+      "title": "#435 Mark Zuckerberg's Empire",
+      "published": "2026-09-28",
+      "duration": "41m",
+      "apple": "https://podcasts.apple.com/us/podcast/435-mark-zuckerbergs-empire/id1141877104?i=1000791983762&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/jason-fried-2",
+      "why": "Jason Fried's 37signals is in today's Apple section after a data breach disclosure, and here he explains the product philosophy behind Basecamp and HEY.",
+      "show": "David Senra",
+      "title": "How to Build Products People Love | Jason Fried, 37signals",
+      "published": "2026-12-30",
+      "duration": "1h 11m",
+      "apple": "https://podcasts.apple.com/us/podcast/how-to-build-products-people-love-jason-fried-37signals/id1836497887?i=1000810089453&uo=4",
+      "page": "https://www.davidsenra.com/episode/jason-fried-2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/05/1a/2a/051a2adf-8fe7-0a7a-0771-e88dc4daeef6/mza_9123908426800861942.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/the-steve-ballmer-interview",
+      "why": "A deep, nearly three-hour conversation with one of the most relentlessly energetic operators in tech history, in the same vein as today's Jason Fried episode.",
+      "show": "Acquired",
+      "title": "The Steve Ballmer Interview",
+      "published": "2025-06-02",
+      "duration": "2h 49m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-steve-ballmer-interview/id1050462261?i=1000710802439&uo=4",
+      "page": "https://www.acquired.fm/episodes/the-steve-ballmer-interview",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/10/61/4910616b-6f78-522e-58dc-69520eed200a/mza_12071236440639884160.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "Wadhal and Max Radford revamp London home with recurring steel-mesh details",
+    "url": "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house",
+    "tldr": "Architecture studio Wadhal and interior designer Max Radford have transformed a Stoke Newington townhouse for an art collector, adding a sculptural outdoor staircase and recurring steel-mesh details.",
+    "source": "Dezeen",
+    "published": "2026-12-30T11:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_sq2-1024x1024.jpg"
+  }
+}
