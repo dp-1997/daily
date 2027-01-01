@@ -1,0 +1,255 @@
+{
+  "date": "2027-01-01",
+  "front": [
+    {
+      "title": "Celtics complete a perfect December, winning 13th straight, 115-100 over the Bulls",
+      "url": "https://www.boston.com/sports/boston-celtics/2026/12/30/celtics-complete-a-perfect-december-winning-13th-straight-115-100-over-the-bulls",
+      "tldr": "Boston beat Chicago 115-100 to finish December 13-0, the franchise's first perfect calendar month in more than six decades, and their 13th straight win of the season.",
+      "source": "Boston.com",
+      "published": "2026-12-31T04:09:33.000Z",
+      "image": "https://www.boston.com/wp-content/uploads/2026/12/celtics-6b35d4ea31284-850x638.jpg"
+    },
+    {
+      "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+      "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014",
+      "tldr": "Apple shares closed 2026 up 24 per cent, the best year since 2014 and the best performer among big tech peers, despite AI headwinds, component shortages and a CEO transition.",
+      "source": "9to5Mac",
+      "published": "2026-12-31T22:27:26.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-sep-2026-keynote.jpg?quality=82&strip=all&w=1600"
+    },
+    {
+      "title": "A24 buys Los Feliz Theatre in Los Angeles, will close for renovations in 2027",
+      "url": "https://variety.com/2026/film/news/a24-buys-los-feliz-theatre-los-angeles-1236987044",
+      "tldr": "A24 has bought the historic Los Feliz Theatre in Los Angeles, extending its push into cinema ownership after buying New York's Cherry Lane Theater in 2023. The venue closes for renovations in 2027.",
+      "source": "Variety",
+      "published": "2026-12-31T17:25:41.000Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1345427916.jpg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "unkernel: a real Linux kernel compiled to WebAssembly",
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+          "tldr": "A new open-source project called unkernel compiles a real Linux kernel to WebAssembly, built by Pooya Parsa, the developer behind the Nitro and H3 tools.",
+          "source": "Simon Willison",
+          "published": "2026-12-31T23:47:39.000Z",
+          "image": ""
+        },
+        {
+          "title": "Grok 5 and River-1-Base arrive as two AI labs race to close out 2026",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+          "tldr": "Two AI labs rushed out new models on the last day of 2026: SpaceX Super Intelligence's Grok 5 and a rival's River-1-Base, each racing to ship before the year closed.",
+          "source": "Simon Willison",
+          "published": "2026-12-31T23:33:36.000Z",
+          "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
+        },
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+          "tldr": "AI systems are reportedly producing original mathematical ideas, including a strange new kind of maths that has surprised experts, TechCrunch reports.",
+          "source": "TechCrunch",
+          "published": "2026-12-31T19:27:58.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "FCC grants second approval for an orbital AI data center",
+          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
+          "tldr": "The FCC has approved a second orbital AI data centre, granting the company permission to launch 88,000 satellites.",
+          "source": "Engadget",
+          "published": "2027-01-01T03:39:33.000Z",
+          "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg"
+        },
+        {
+          "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
+          "tldr": "A new wave of fusion power startups says AI is helping them make faster progress toward commercial power plants, promising cheaper, quicker reactors than earlier attempts.",
+          "source": "TechCrunch",
+          "published": "2026-12-31T16:10:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850"
+        },
+        {
+          "title": "Oura Ring 5 versus RingConn Gen 3: how the two smart rings compare",
+          "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare",
+          "tldr": "Oura Ring 5 and RingConn Gen 3 both have plenty to offer, but meaningful differences mean one may suit you better than the other, TechCrunch finds.",
+          "source": "TechCrunch",
+          "published": "2026-12-30T15:43:18.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?resize=1200,900"
+        },
+        {
+          "title": "Putting Googlebooks to the test as a daily laptop replacement",
+          "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop",
+          "tldr": "Engadget tests whether Google's Android-based Googlebooks, launched in late 2026, are capable enough to replace a Windows laptop or MacBook for daily use.",
+          "source": "Engadget",
+          "published": "2026-12-31T21:00:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "How to turn your 2026 photos into a movie on iPhone",
+          "url": "https://www.macrumors.com/2026/12/31/how-to-turn-2026-photos-into-a-movie",
+          "tldr": "With Apple Intelligence, iPhone users can describe the moments they want and have the Photos app assemble a short movie from their 2026 photos and videos, via Collections.",
+          "source": "MacRumors",
+          "published": "2027-01-01T01:00:17.000Z",
+          "image": "https://images.macrumors.com/article-new/2025/08/iOS-26-Glass-Photos-Feature.jpg"
+        },
+        {
+          "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+          "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands",
+          "tldr": "Apple Wallet's Car Keys feature is expanding to Chevrolet and GMC, the latest vehicle brands to support digital keys alongside Apple's existing roster.",
+          "source": "9to5Mac",
+          "published": "2026-12-31T19:26:08.000Z",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&strip=all&w=1600"
+        },
+        {
+          "title": "Mac app lets you pair different AirPlay speakers for stereo sound",
+          "url": "https://www.macrumors.com/2026/12/31/app-to-pair-airplay-speakers-with-stereo",
+          "tldr": "An update to the menu bar app Tutti lets you pair an original HomePod mini with a HomePod mini 2 as a stereo pair for your Mac.",
+          "source": "MacRumors",
+          "published": "2026-12-31T14:04:04.000Z",
+          "image": "https://images.macrumors.com/article-new/2023/01/HomePod-2-and-Mini-feature-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Caroline Thompson, 'Nightmare Before Christmas' and 'Edward Scissorhands' screenwriter, dies at 70",
+          "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097",
+          "tldr": "Screenwriter Caroline Thompson, who wrote Edward Scissorhands and The Nightmare Before Christmas for longtime collaborator Tim Burton, has died of ALS aged 70 at her California ranch.",
+          "source": "Variety",
+          "published": "2026-12-31T19:03:17.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/IMG_5806-rotated.jpeg"
+        },
+        {
+          "title": "Disney's Iger era ends as he exits the company's board",
+          "url": "https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913",
+          "tldr": "Bob Iger has formally exited Disney's board, closing out his long tenure at the company. He marked the moment with an Instagram post quoting Paul McCartney.",
+          "source": "Deadline",
+          "published": "2026-12-31T21:21:18.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/08/Iger-NBA.jpg"
+        },
+        {
+          "title": "'Pendulum' director Mark Heyman turned his New Age cult upbringing into psychological horror",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/pendulum-mark-heyman-horror-movie-1236787434",
+          "tldr": "Black Swan co-writer Mark Heyman draws on his own childhood in a New Age cult for his directorial debut, Pendulum, starring Joseph Gordon-Levitt and Phoebe Dynevor.",
+          "source": "The Hollywood Reporter",
+          "published": "2026-12-31T20:00:16.000Z",
+          "image": ""
+        },
+        {
+          "title": "Shakespeare's Globe taps Tina Gharavi to develop feature on the writer's 'lost' years",
+          "url": "https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587",
+          "tldr": "Shakespeare's Globe has appointed BAFTA-nominated filmmaker Tina Gharavi as its first screenwriter in residence, tasking her with developing a feature about Shakespeare's little-documented 'lost years'.",
+          "source": "Deadline",
+          "published": "2026-12-31T09:02:52.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/12/1A61B2C1-ED24-4009-B696-9FFA0A1E231F-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Patriots",
+          "title": "Mike Vrabel seems sick of answering questions about Drake Maye's health, availability",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/30/drake-maye-injury-update-health-practice-mike-vrabel-new-england-patriots-nfl-football",
+          "tldr": "Patriots coach Mike Vrabel declined to give a clear update on Drake Maye's health ahead of Sunday's game against Denver, saying he needs the team focused on the Broncos.",
+          "source": "Boston.com",
+          "published": "2026-12-31T02:09:21.000Z",
+          "image": "https://www.boston.com/wp-content/uploads/2026/12/Patriots_Jets_Football_597_1-6b35b3283db7f-850x638.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Lando Norris awarded MBE in King's New Year Honours",
+          "url": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours",
+          "tldr": "Formula 1 driver Lando Norris has been appointed MBE in King Charles III's New Year Honours for services to motorsport and charity.",
+          "source": "The Race",
+          "published": "2026-12-31T15:14:33.000Z",
+          "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1392331_HiRes.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
+          "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739",
+          "tldr": "Max Verstappen says racing on the Nurburgring Nordschleife helped keep him in Formula 1 during a difficult start to 2026, the four-time champion reveals in new documentary To The Max.",
+          "source": "Motorsport.com",
+          "published": "2026-12-31T14:00:04.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10885739-b707-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
+          "url": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659",
+          "tldr": "Red Bull made unexpected gains with its Formula 1 engine in 2026 without using its Additional Development and Upgrade Opportunities allowance, surprising the paddock when results emerged.",
+          "source": "Motorsport.com",
+          "published": "2026-12-31T12:00:03.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/the-art-of-the-pivot-part-1-the-definitive",
+    "why": "A New Year's Day read on when and how to change course, with 30-plus real pivot stories, useful if you're weighing direction for your own side projects.",
+    "title": "The art of the pivot, part 1: The definitive list of successful pivots",
+    "subtitle": "Details behind 30+ pivots, including how they knew it was time to pivot, how long it took them to pivot, and much more",
+    "published": "2024-05-07",
+    "words": 562,
+    "image": "https://substackcdn.com/image/fetch/$s_!S5sg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1946b95-673b-4233-bb5c-e20119376d6d_6486x6966.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/us/podcast/423-soichiro-honda/id1141877104?i=1000774523761&uo=4",
+      "why": "Honda's founder built an empire on relentless invention and engineering obsession, a fitting model for anyone starting something new this year.",
+      "show": "Founders",
+      "title": "#423 Soichiro Honda",
+      "published": "2026-06-28",
+      "duration": "48m",
+      "apple": "https://podcasts.apple.com/us/podcast/423-soichiro-honda/id1141877104?i=1000774523761&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://podcasts.apple.com/us/podcast/a-year-with-the-worlds-greatest-founders-2026/id1836497887?i=1000810284768&uo=4",
+      "why": "Senra's own new year reflection, rounding up his best founder conversations from 2026 before today's reset.",
+      "show": "David Senra",
+      "title": "A Year With The World’s Greatest Founders | 2026",
+      "published": "2026-12-31",
+      "duration": "4m",
+      "apple": "https://podcasts.apple.com/us/podcast/a-year-with-the-worlds-greatest-founders-2026/id1836497887?i=1000810284768&uo=4",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0e/9c/99/0e9c99a7-c949-aa1a-3b00-fd1ad6a4a67a/mza_2491376290508345683.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/tsmc-founder-morris-chang",
+      "why": "The story of the man behind the chips powering today's AI boom, told in Acquired's deep-dive style.",
+      "show": "Acquired",
+      "title": "TSMC Founder Morris Chang",
+      "published": "2025-01-27",
+      "duration": "2h 48m",
+      "apple": "https://podcasts.apple.com/us/podcast/tsmc-founder-morris-chang/id1050462261?i=1000685569822&uo=4",
+      "page": "https://www.acquired.fm/episodes/tsmc-founder-morris-chang",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/65/08/2d/65082d51-4c48-f604-a480-38839bf89028/mza_12588002078552567770.jpg/600x600bb.jpg"
+    }
+  ],
+  "finally": {
+    "title": "UNS designs Baku pedestrian bridge to bolster city's 'social life'",
+    "url": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge",
+    "tldr": "Dutch studio UNS has completed a pedestrian bridge in Baku's White City district, with a wide deck and seating designed to encourage people to linger rather than just cross.",
+    "source": "Dezeen",
+    "published": "2026-12-31T11:00:00.000Z",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge-sq_dezeen_2364_col_1-1024x1024.jpg"
+  }
+}
