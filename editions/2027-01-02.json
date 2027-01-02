@@ -1,0 +1,241 @@
+{
+  "date": "2027-01-02",
+  "front": [
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "tldr": "Simon Willison's year-end review says 2026 was the year AI agents became a genuinely useful category of software, with tool-calling loops reshaping how code gets written and Anthropic's valuation soaring on the back of it.",
+      "source": "Simon Willison",
+      "published": "2027-01-01T23:58:18.000Z",
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp"
+    },
+    {
+      "title": "Apple Just Broke a Tradition It Held for 19 Years",
+      "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years",
+      "tldr": "Apple did not release a new standard flagship iPhone in 2026, ending a 19-year run of annual releases that began with the original iPhone in 2007.",
+      "source": "MacRumors",
+      "published": "2027-01-01T08:01:11.000Z",
+      "image": "https://images.macrumors.com/article-new/2023/09/Apple-Logo-Spotlight.jpg"
+    },
+    {
+      "title": "Lando Norris appointed MBE in New Year Honours list",
+      "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
+      "tldr": "Lando Norris has been appointed MBE in the King's 2027 New Year Honours list for services to motorsport and charity, as Formula 1 teams prepare for pre-season testing.",
+      "source": "Formula1.com",
+      "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Netherlands/2291705163.webp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "stories": [
+        {
+          "title": "How to regain control of your feed if you're sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+          "tldr": "TechCrunch rounds up practical ways to take back control of a social feed rather than quitting outright, as more platforms add user-adjustable algorithm settings.",
+          "source": "TechCrunch",
+          "published": "2027-01-01T18:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "stories": [
+        {
+          "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "tldr": "Anthropic has disclosed that some Claude users' chat titles, page addresses and device locations were unintentionally shared with a fraud detection vendor.",
+          "source": "Engadget",
+          "published": "2027-01-01T22:36:00.000Z",
+          "image": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg"
+        },
+        {
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+          "tldr": "Special purpose acquisition companies, a favoured route to public markets in 2026, are now being used by a wave of robotics firms looking to go public.",
+          "source": "TechCrunch",
+          "published": "2027-01-01T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+        },
+        {
+          "title": "The FAA could take a 10 percent stake in an AI startup helping untangle air traffic",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+          "tldr": "The US government already pays an AI startup to help untangle air traffic, and a new deal could let it take a stake of up to 10 percent in the company.",
+          "source": "TechCrunch",
+          "published": "2027-01-01T00:27:13.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "stories": [
+        {
+          "title": "These Will Be Apple's First New Products of 2027",
+          "url": "https://www.macrumors.com/2027/01/01/apple-first-2027-products",
+          "tldr": "Bloomberg's Mark Gurman outlines what he expects Apple to launch first in 2027, in his Power On newsletter's look ahead at the year's product roadmap.",
+          "source": "MacRumors",
+          "published": "2027-01-01T14:59:19.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/Apple-Logo-Glow.jpg"
+        },
+        {
+          "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+          "url": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch",
+          "tldr": "Twenty years ago this week, Apple's website greeted visitors with an 11-word teaser, eight days before Steve Jobs unveiled the original iPhone in 2007.",
+          "source": "MacRumors",
+          "published": "2027-01-01T20:00:12.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/12/welcome-to-2007.png"
+        },
+        {
+          "title": "CarPlay Ultra's Rollout Stalled Completely in 2026",
+          "url": "https://www.macrumors.com/2027/01/01/carplay-ultra-disappointing-milestone",
+          "tldr": "Two years after Apple previewed CarPlay Ultra and nearly eight months after its May 2025 launch, the next-generation system remains limited to a small number of car brands and models.",
+          "source": "MacRumors",
+          "published": "2027-01-01T12:00:09.000Z",
+          "image": "https://images.macrumors.com/article-new/2026/02/Aston-Martin-CarPlay-Ultra-Screen.jpg"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "stories": [
+        {
+          "title": "Jack O'Connell and Guy Pearce on Danny Boyle and the birth of Fleet Street tabloid culture in 'Ink'",
+          "url": "https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433",
+          "tldr": "Jack O'Connell and Guy Pearce discuss working with Danny Boyle on Ink, which dramatises Larry Lamb's overhaul of The Sun and the birth of British tabloid culture.",
+          "source": "Deadline",
+          "published": "2027-01-01T14:30:00.000Z",
+          "image": "https://deadline.com/wp-content/uploads/2026/11/INK-02.jpg"
+        },
+        {
+          "title": "How 2026 showed Hollywood a way forward through Gen Z audiences and targeted marketing",
+          "url": "https://www.indiewire.com/news/analysis/2026-showed-forward-consolidating-film-industry-obsession-1235238537",
+          "tldr": "IndieWire talks to executives behind Hunger Games, Coyote vs. Acme and Hadestown about how Gen Z audiences and sharper marketing helped the film industry find its footing in 2026.",
+          "source": "IndieWire",
+          "published": "2027-01-01T15:00:00.000Z",
+          "image": "https://www.indiewire.com/wp-content/uploads/2026/10/MCDOBSE_UC005_eee509.jpg?w=650"
+        },
+        {
+          "title": "Anne Hathaway's 2026 box office haul neared $3 billion across five films",
+          "url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303",
+          "tldr": "Anne Hathaway's five 2026 releases, including The Odyssey and Devil Wears Prada 3, pushed her individual box office gross to nearly three billion dollars for the year.",
+          "source": "Variety",
+          "published": "2027-01-01T17:00:00.000Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/anne-hathaway-2026-movies.jpg"
+        },
+        {
+          "title": "The Unloved, Part 157: Sheep in the Box",
+          "url": "https://www.rogerebert.com/the-unloved/the-unloved-part-157-sheep-in-the-box",
+          "tldr": "RogerEbert.com's Unloved column argues Kore-eda's critically panned Sheep in the Box has more to say about our responsibilities around AI than audiences may be comfortable admitting.",
+          "source": "RogerEbert.com",
+          "published": "2027-01-01T14:00:00.000Z",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "stories": [
+        {
+          "tag": "Celtics",
+          "title": "Celtics could be without 2 key players against Utah Jazz",
+          "url": "https://www.celticsblog.com/boston-celtics-news/153605/celtics-could-be-without-2-key-players-against-utah-jazz",
+          "tldr": "The Celtics, chasing a 14th straight win against Utah, could be without Jayson Tatum and Mitchell Robinson for Friday's game against the Jazz.",
+          "source": "CelticsBlog",
+          "published": "2027-01-01T16:56:38.000Z",
+          "image": "https://platform.celticsblog.com/wp-content/uploads/sites/63/2026/12/gettyimages-2310620022.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots playoff picture: what Bengals beating Ravens means for the AFC outlook",
+          "url": "https://www.patspulpit.com/new-england-patriots-nfl-playoffs/149239/patriots-playoff-picture-what-bengals-win-over-ravens-means-afc-outlook",
+          "tldr": "Cincinnati's win over Baltimore in week 17 has reshaped New England's path to the playoffs, with the Patriots' own game against Denver now more consequential.",
+          "source": "Pats Pulpit",
+          "published": "2027-01-01T10:00:00.000Z",
+          "image": "https://platform.patspulpit.com/wp-content/uploads/sites/121/2027/01/gettyimages-2312191981.jpg?quality=90&strip=all&crop=0,0,100,100"
+        },
+        {
+          "tag": "Patriots",
+          "title": "Patriots rule out Drake Maye for Sunday Night Football vs. Broncos",
+          "url": "https://www.patriots.com/news/injury-report-analysis-christian-elliss-rhamondre-stevenson-among-seven-patriots-questionable-for-sunday-night-football-vs-broncos",
+          "tldr": "New England has ruled out quarterback Drake Maye with a fibula injury for Sunday night's game against Denver, along with three other players, leaving seven more questionable.",
+          "source": "Patriots.com",
+          "published": "2027-01-01T21:45:05.000Z",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/patriots/i9r5ye1znplzfhjkdtly.png"
+        },
+        {
+          "tag": "F1",
+          "title": "FIA: 2027 F1 tweaks will make 'noticeable difference'",
+          "url": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888",
+          "tldr": "The FIA says power unit tweaks for the 2027 Formula 1 season should make a noticeable difference, with early driver feedback pointing to more than 40 extra horsepower.",
+          "source": "Motorsport.com",
+          "published": "2027-01-01T16:59:59.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+          "url": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865",
+          "tldr": "Charles Leclerc reflects on sharing a Ferrari garage with childhood hero Lewis Hamilton after a difficult second season together, and why he still puts the team first.",
+          "source": "Motorsport.com",
+          "published": "2027-01-02T01:00:02.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/6AlvmAwY/s6/charles-leclerc-ferrari-lewis-a10885865-b704-2.jpg"
+        },
+        {
+          "tag": "F1",
+          "title": "How winning the F1 title early affected Kimi Antonelli's focus",
+          "url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916",
+          "tldr": "Kimi Antonelli explains how wrapping up the Formula 1 title with four races still to run affected his focus and approach in the closing stages of last season.",
+          "source": "Motorsport.com",
+          "published": "2027-01-01T20:37:31.000Z",
+          "image": "https://cdn-1.motorsport.com/images/amp/0o5A4GoY/s6/andrea-kimi-antonelli-mercedes.jpg"
+        }
+      ]
+    }
+  ],
+  "read": {
+    "url": "https://www.lennysnewsletter.com/p/why-youre-so-angry-at-work",
+    "why": "A timely one for the first working week of the year: a practical framework for turning workplace frustration into something useful rather than letting it curdle.",
+    "title": "Why you’re so angry at work (and what to do about it)",
+    "subtitle": "A practical framework for transforming big feelings into wisdom",
+    "published": "2025-03-11",
+    "words": 3993,
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/c86f237a-5163-4a2c-9fce-1fd78ae2f877_1456x970.png",
+    "paid": true
+  },
+  "listen": [
+    {
+      "url": "https://podcasts.apple.com/gb/podcast/founders/id1141877104",
+      "why": "The newest Founders episode, on what Cormac McCarthy's discipline and economy of language can teach anyone who builds or writes for a living.",
+      "show": "Founders",
+      "title": "#443 Cormac McCarthy",
+      "published": "2027-01-02",
+      "duration": "1h 08m",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/71/4f/ed714f67-f095-a4ef-f38e-d8c02300666a/mza_11432355988627368701.jpg/600x600bb.jpg"
+    },
+    {
+      "url": "https://www.davidsenra.com/episode/carl-pei",
+      "why": "Carl Pei on taking on Apple and building a cult following at Nothing is close to home for anyone obsessed with product storytelling and taste.",
+      "show": "David Senra",
+      "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
+      "published": "2026-11-29",
+      "duration": "1h 08m",
+      "apple": "https://podcasts.apple.com/us/podcast/taking-on-apple-building-a-cult-following-carl-pei-nothing/id1836497887?i=1000804650228&uo=4",
+      "page": "https://www.davidsenra.com/episode/carl-pei",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5c/d8/d4/5cd8d46e-e6d1-06e0-0cde-8ff22fc525bc/mza_14313758572216821388.jpg/600x600bb.jpg",
+      "youtube": "https://www.youtube.com/watch?v=pm3fH88zpMQ"
+    },
+    {
+      "url": "https://www.acquired.fm/episodes/the-jamie-dimon-interview",
+      "why": "An hour with JPMorgan's Jamie Dimon on running one of the world's most important institutions, good listening for anyone who studies great operators.",
+      "show": "Acquired",
+      "title": "The Jamie Dimon Interview",
+      "published": "2025-07-16",
+      "duration": "1h 00m",
+      "apple": "https://podcasts.apple.com/us/podcast/the-jamie-dimon-interview/id1050462261?i=1000717531260&uo=4",
+      "page": "https://www.acquired.fm/episodes/the-jamie-dimon-interview",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/62/a0/47/62a047f4-de09-b99a-2b07-70509da160dc/mza_6086578388801334015.jpg/600x600bb.jpg"
+    }
+  ]
+}
